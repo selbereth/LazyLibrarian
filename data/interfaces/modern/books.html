@@ -122,6 +122,26 @@
       </ul>
       <input type="search" id="llb-q" class="form-control " x-model.debounce.300ms="q"
              :placeholder="scopeObj.placeholder" autocomplete="off" aria-label="${_('Search') | h}">
+      %if len(languages) > 1:
+      <div class="dropdown llb-lang">
+        <button type="button" id="llb-lang" class="btn btn-sm btn-outline-secondary border-start-0 dropdown-toggle" data-bs-toggle="dropdown"
+                data-bs-auto-close="outside" aria-expanded="false" title="${_('Language') | h}" aria-label="${_('Language') | h}">
+          <i class="fa fa-language" aria-hidden="true"></i> <span x-text="langText"></span></button>
+        <ul class="dropdown-menu dropdown-menu-end">
+          <li><label class="dropdown-item d-flex align-items-center gap-2">
+            <input type="checkbox" class="form-check-input mt-0" :checked="langs.length === 0" @change="langs = []">
+            <span>${_('All')}</span>
+          </label></li>
+          <li><hr class="dropdown-divider"></li>
+          <template x-for="l in langOpts" :key="l.value">
+            <li><label class="dropdown-item d-flex align-items-center gap-2">
+              <input type="checkbox" class="form-check-input mt-0" :checked="langs.indexOf(l.value) >= 0" @change="toggleLang(l.value)">
+              <span x-text="l.label"></span>
+            </label></li>
+          </template>
+        </ul>
+      </div>
+      %endif
       <div class="dropdown llb-status">
         <button type="button" class="btn btn-sm btn-outline-secondary rounded-end-pill border-start-0" data-bs-toggle="dropdown" aria-expanded="false"
                 title="${_('Status') | h}" aria-label="${_('Status') | h}">
@@ -153,15 +173,6 @@
         </template>
       </ul>
     </div>
-    %if len(languages) > 1:
-    <select id="llb-lang" class="form-select form-select-sm w-auto rounded-pill" aria-label="${_('Language') | h}"
-            @change="window.location = '${'audio' if audio else 'books'}?booklang=' + encodeURIComponent($event.target.value)">
-      <option value="">${_('All')}</option>
-      %for language in languages:
-      <option value="${language['BookLang'] | h}" ${'selected' if language['BookLang'] == booklang else ''}>${language['label'] | h}</option>
-      %endfor
-    </select>
-    %endif
     %if perm&lazylibrarian.perm_status:
     <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill" @click="selecting ? stopSelect() : (selecting = true)"
             x-text="selecting ? T.done : T.select"></button>
@@ -299,10 +310,12 @@ document.addEventListener('alpine:init', function () {
     phAll: ${_js('Title, author, series')}, phTitle: ${_js('Search titles')},
     phAuthor: ${_js('Search authors')}, phSeries: ${_js('Search series')},
     selected: ${_jsn('%(count)s selected', '%(count)s selected')},
+    languages: ${_jsn('%(count)s language', '%(count)s languages')},
     books: ${_jsn('%(count)s book', '%(count)s books')},
     confirmDel: ${_jsn('Are you sure you want to permanently delete the selected book?', 'Are you sure you want to permanently delete the %(count)s selected books?')}
   };
   var booklang = ${js(booklang or '')};
+  var LANGS = ${js([{'value': lg['BookLang'], 'label': lg['label']} for lg in languages])};
   var LIB = ${js(lib)}, SOURCE = ${js('Audio' if audio else 'Books')}, PAGE_NAME = ${js('audio' if audio else 'books')};
   var SCANNING = ${js(scanning)};
 
@@ -335,6 +348,20 @@ document.addEventListener('alpine:init', function () {
       chips: [{f: '', label: T.all}].concat(['Open', 'Wanted', 'Snatched', 'Have', 'Skipped'].map(function (s) {
         return {f: s, label: llStatus(s)};
       })),
+      langs: booklang ? booklang.split(',').filter(Boolean) : [], langOpts: LANGS,
+      get langText() {
+        var l = this.langs;
+        if (!l.length) { return T.all; }
+        if (l.length === 1) {
+          var o = LANGS.filter(function (x) { return x.value === l[0]; })[0];
+          return o ? o.label : l[0];
+        }
+        return llNgettext(T.languages, l.length);
+      },
+      toggleLang: function (v) {
+        var i = this.langs.indexOf(v);
+        this.langs = i >= 0 ? this.langs.filter(function (x) { return x !== v; }) : this.langs.concat([v]);
+      },
       get countText() { return this.total || this.done ? llNgettext(T.books, this.total) : ''; },
       get selCount() { return Object.keys(this.sel).length; },
 
@@ -351,6 +378,14 @@ document.addEventListener('alpine:init', function () {
         var bf = getUrlVars()['book_filter'];
         // a genre link from another page searches every field, like the bookstrap table
         if (bf) { this.q = decodeURIComponent(bf); this.broad = true; }
+        this.$watch('langs', function () {
+          try {
+            var u = new URL(window.location.href);
+            if (self.langs.length) { u.searchParams.set('booklang', self.langs.join(',')); } else { u.searchParams.delete('booklang'); }
+            history.replaceState(null, '', u);
+          } catch (e) {}
+          self.reset();
+        });
         ['q', 'f', 'sort'].forEach(function (k) { self.$watch(k, function () { if (k === 'q') { self.broad = false; } self.reset(); }); });
         this.$watch('scope', function () { self.broad = false; if (self.q) { self.reset(); } else { self.save(); } });
         new IntersectionObserver(function (e) { if (e[0].isIntersecting) { self.load(); } }, {rootMargin: '400px'})
@@ -362,7 +397,7 @@ document.addEventListener('alpine:init', function () {
       url: function () {
         var p = this.sort.split(':');
         var src = this.f ? 'source=Manage&whichStatus=' + encodeURIComponent(this.f) : 'source=' + SOURCE;
-        return 'get_books?' + src + '&library=' + LIB + '&booklang=' + encodeURIComponent(booklang) +
+        return 'get_books?' + src + '&library=' + LIB + '&booklang=' + encodeURIComponent(this.langs.join(',')) +
           '&iDisplayStart=' + this.start_ + '&iDisplayLength=' + PAGE + '&iSortCol_0=' + p[0] + '&sSortDir_0=' + p[1] +
           '&sSearch=' + encodeURIComponent(this.q) + (this.broad ? '' : '&searchfield=' + this.scope) + '&_=' + Date.now();
       },
