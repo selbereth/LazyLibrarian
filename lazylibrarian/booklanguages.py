@@ -365,13 +365,15 @@ def language_filter_options(booklangs) -> list:
 
 
 def language_filter_sql(booklang: str, column: str = 'BookLang') -> tuple:
-    """ SQL condition and its args for books in the language chosen in a language filter:
-        BookLang is one of the codes of that language, or a comma separated list with one of them.
+    """ SQL condition and its args for books in the language(s) chosen in a language filter:
+        BookLang is one of the codes of one of the languages, or a comma separated list with one of them.
+        booklang is one language or several separated by commas.
         Returns (condition, args) """
-    _, codes = _book_language(booklang)
-    if not codes:
-        codes = [booklang]
-    wanted = sorted({code.strip().lower().replace(' ', '') for code in codes})
+    wanted = set()
+    for choice in get_list(booklang, ','):
+        _, codes = _book_language(choice)
+        wanted.update(code.strip().lower().replace(' ', '') for code in (codes or [choice]))
+    wanted = sorted(wanted) or [booklang.strip().lower().replace(' ', '')]
     value = f"',' || replace(lower({column}), ' ', '') || ','"
     condition = ' OR '.join(f"{value} LIKE ?" for _ in wanted)
     return f"({condition})", [f"%,{code},%" for code in wanted]

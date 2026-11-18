@@ -211,6 +211,26 @@ ${bk.headIncludes()}
       <span class="input-group-text rounded-start-pill bg-transparent"><i class="fa fa-filter" aria-hidden="true"></i></span>
       <input type="search" id="lau-q" class="form-control " x-model.debounce.300ms="q"
              placeholder="${_('Filter books') | h}" autocomplete="off" aria-label="${_('Filter books') | h}">
+      %if len(languages) > 1:
+      <div class="dropdown llb-lang" @hidden.bs.dropdown="applyLang()">
+        <button type="button" class="btn btn-sm btn-outline-secondary border-start-0 dropdown-toggle ${'rounded-end-pill' if not (len(types) > 1 and perm&lazylibrarian.perm_audio) else ''}" data-bs-toggle="dropdown"
+                data-bs-auto-close="outside" aria-expanded="false" title="${_('Language') | h}" aria-label="${_('Language') | h}">
+          <i class="fa fa-language" aria-hidden="true"></i> <span x-text="langText"></span></button>
+        <ul class="dropdown-menu dropdown-menu-end">
+          <li><label class="dropdown-item d-flex align-items-center gap-2">
+            <input type="checkbox" class="form-check-input mt-0" :checked="langs.length === 0" @change="langs = []">
+            <span>${_('All')}</span>
+          </label></li>
+          <li><hr class="dropdown-divider"></li>
+          <template x-for="l in langOpts" :key="l.value">
+            <li><label class="dropdown-item d-flex align-items-center gap-2">
+              <input type="checkbox" class="form-check-input mt-0" :checked="langs.indexOf(l.value) >= 0" @change="toggleLang(l.value)">
+              <span x-text="l.label"></span>
+            </label></li>
+          </template>
+        </ul>
+      </div>
+      %endif
       %if len(types) > 1 and perm&lazylibrarian.perm_audio:
       <%
         _next_lib = types[(types.index(library) + 1) % len(types)] if library in types else types[0]
@@ -239,16 +259,6 @@ ${bk.headIncludes()}
         </template>
       </ul>
     </div>
-    %if len(languages) > 1:
-    <select class="form-select form-select-sm w-auto rounded-pill" aria-label="${_('Language') | h}" onchange="window.location = this.value">
-      <option value="${page_url(lang='') | h}">${_('All')}</option>
-      %for lg in languages:
-        %if lg['BookLang']:
-      <option value="${page_url(lang=lg['BookLang']) | h}" ${'selected' if lg['BookLang'] == booklang else ''}>${lg['label'] | h}</option>
-        %endif
-      %endfor
-    </select>
-    %endif
     <a class="btn btn-sm rounded-pill ${'btn-secondary' if show_ignored else 'btn-outline-secondary'}" href="${page_url(ign=not show_ignored) | h}"
        title="${_('Show Ignored') | h}"><i class="fa fa-ban" aria-hidden="true"></i><span class="d-none d-sm-inline"> ${_('Ignored')}</span></a>
     %if perm&lazylibrarian.perm_status or CONFIG['USER_ACCOUNTS']:
@@ -351,6 +361,8 @@ document.addEventListener('alpine:init', function () {
   var PAGE = 30;
   var AUTHORID = ${js(str(author['AuthorID']))};
   var LIB = ${js(library)};
+  var BOOKLANG = ${js(str(booklang or '') if booklang != 'None' else '')};
+  var LANGS = ${js([{'value': lg['BookLang'], 'label': lg['label']} for lg in languages if lg['BookLang']])};
   var QUERY = 'source=Author&AuthorID=' + encodeURIComponent(AUTHORID) + '&booklang=' + encodeURIComponent(${js(str(booklang or ''))}) +
               '&library=' + encodeURIComponent(LIB) + '&ignored=' + encodeURIComponent(${js(str(ignored))});
   window.LIB = LIB;
@@ -360,7 +372,8 @@ document.addEventListener('alpine:init', function () {
     ebook: ${_js('eBook')}, audio: ${_js('AudioBook')},
     view: ${_js('View')}, grid: ${_js('Covers')}, compact: ${_js('Compact')}, list: ${_js('List')},
     selected: ${_jsn('%(count)s selected', '%(count)s selected')},
-    books: ${_jsn('%(count)s book', '%(count)s books')}
+    books: ${_jsn('%(count)s book', '%(count)s books')},
+    all: ${_js('All')}, languages: ${_jsn('%(count)s language', '%(count)s languages')}
   };
   function hue(s) { var h = 0; for (var i = 0; i < s.length; i++) { h = (h * 31 + s.charCodeAt(i)) % 360; } return h; }
 
@@ -384,6 +397,28 @@ document.addEventListener('alpine:init', function () {
       about: '', aboutLong: false, aboutClamp: true,
       views: [{id: 'grid', icon: 'fa-th-large', label: T.grid}, {id: 'compact', icon: 'fa-th', label: T.compact},
               {id: 'list', icon: 'fa-list', label: T.list}],
+      langs: BOOKLANG ? BOOKLANG.split(',').filter(Boolean) : [], langOpts: LANGS,
+      get langText() {
+        var l = this.langs;
+        if (!l.length) { return T.all; }
+        if (l.length === 1) {
+          var o = LANGS.filter(function (x) { return x.value === l[0]; })[0];
+          return o ? o.label : l[0];
+        }
+        return llNgettext(T.languages, l.length);
+      },
+      toggleLang: function (v) {
+        var i = this.langs.indexOf(v);
+        this.langs = i >= 0 ? this.langs.filter(function (x) { return x !== v; }) : this.langs.concat([v]);
+      },
+      // the author page is rendered for one language choice, so apply it by reloading once the menu closes
+      applyLang: function () {
+        var now = this.langs.join(',');
+        if (now === BOOKLANG) { return; }
+        var u = new URL(window.location.href);
+        if (now) { u.searchParams.set('book_lang', now); } else { u.searchParams.delete('book_lang'); }
+        window.location = u.toString();
+      },
       get countText() { return this.total || this.done ? llNgettext(T.books, this.total) : ''; },
       get selCount() { return Object.keys(this.sel).length; },
       cur: function (b) { return LIB === 'AudioBook' ? b.audio : b.ebook; },
