@@ -90,8 +90,7 @@ generator = ''
 # flickr needs an apikey and doesn't seem to have authors or book covers
 # baidu doesn't like bots, message: "Forbid spider access"
 # librarything currently gives 403 errors
-# googleimages and googleisbn now require a browser with javascript enabled
-# (both are switched off by googleapis)
+# googleimage now requires javascript
 # bing gives seemingly random results, some NSFW, sometimes based on first word of
 # search query, eg "Michael Agnew" returns lots of pictures of Michael Jackson
 force_ignore = 'flickr, baidu, librarything, googleapis, bing'
@@ -411,7 +410,7 @@ def get_book_cover(bookid=None, src=None, ignore=''):
              Goodreads search (if book was imported from goodreads)
              OpenLibrary image
              RanobeDB image (if book was imported from ranobedb)
-             Google isbn search (if google has a link to book for sale)
+             Google isbn search (if google has a link to book for sale and we have an apikey)
              Google images search (if lazylibrarian config allows)
 
         src = cache, cover, goodreads, librarything, googleisbn, openlibrary, googleimage, ranobedb
@@ -630,11 +629,12 @@ def get_book_cover(bookid=None, src=None, ignore=''):
             if src:
                 return None, src
 
-        if (not src or src == 'googleisbn') and 'googleapis' not in ignore and not BLOCKHANDLER.is_blocked('googleapis'):
+        if (not src or src == 'googleisbn') and 'googleisbn' not in ignore and (
+            not BLOCKHANDLER.is_blocked('googleapis') and not BLOCKHANDLER.is_blocked('ISBN')):
             # try a google isbn page search...
-            if item and item['BookISBN']:
-                url = f"https://www.googleapis.com/books/v1/volumes?q=isbn:{item['BookISBN']}"
-                result, success = fetch_url(url)
+            if item and item['BookISBN'] and CONFIG['GB_API']:
+                url = f"https://www.googleapis.com/books/v1/volumes?q=isbn:{item['BookISBN']}&key={CONFIG['GB_API']}"
+                result, success = fetch_url(url, impersonate='chrome')
                 if success:
                     img = ''
                     try:

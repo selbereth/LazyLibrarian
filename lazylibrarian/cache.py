@@ -74,7 +74,11 @@ def service_for_url(url: str) -> str:
     host = urlparse(url_lower).netloc
     for blk in service_blocked:
         if blk == 'ISBN':
-            if 'google.com/search' in url_lower and 'isbn' in url_lower:
+            if ('google.com/search' in url_lower and 'isbn' in url_lower) or \
+               ('googleapis.com' in url_lower and 'q=isbn:' in url_lower):
+                return blk
+        elif blk == 'googleapis':
+            if 'google.books.' in url_lower:
                 return blk
         elif blk.lower() in host:
             return blk
@@ -243,8 +247,9 @@ def fetch_url(url: str, headers: dict | None = None, retry=True, timeout=True,
         else:
             logger.debug(f"Error {r.status_code} url={url}")
 
-    elif 'googleapis' in url or 'google.com/search?q=ISBN' in url:
-        prov = 'googleapis' if 'googleapis' in url else 'ISBN'
+    elif 'googleapis' in url or 'google.com/search?q=isbn' in url.lower():
+        # could be search?q=isbn or googleapis?q=isbn
+        prov = 'ISBN' if 'q=isbn' in url else 'googleapis'
         # Google's actual wording for a daily-quota block is "Quota exceeded for quota metric
         # 'Queries' and limit 'Queries per day'" - "Limit Exceeded" alone never matched this in
         # practice, so a real daily-quota exhaustion fell through to the generic 429 branch below
@@ -401,13 +406,9 @@ class CacheRequest(ABC):
                 return None, False
         else:
             lazylibrarian.CACHE_MISS += 1
-            url_lower = self.url.lower()
-            if ('googleapis' in url_lower or 'books.google.' in url_lower or 'google.com/search' in url_lower) and \
-                    (BLOCKHANDLER.is_blocked('googleapis') or BLOCKHANDLER.is_blocked('ISBN')):
-                    return None, False
-
             blk = service_for_url(self.url)
             if blk and BLOCKHANDLER.is_blocked(blk):
+                self.logger.debug(f'Cache miss and {blk} is blocked')
                 return None, False
 
             result, success = self.fetch_data()
