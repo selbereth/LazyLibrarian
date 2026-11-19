@@ -78,11 +78,19 @@ try:
             self.filename = filename
             self.file = None
             self.my_dcc = None
+            self.basenick = nickname
+            self.nick_tries = 0
 
-        @staticmethod
-        def on_nicknameinuse(c, err):
-            # handle username conflicts
-            c.nick(f"{c.get_nickname()}_")
+        def on_nicknameinuse(self, c, err):
+            # handle username conflicts. Before registration get_nickname() still
+            # returns the first nick, so appending "_" to it retried one taken nick
+            # forever. Number the attempts instead, inside a 12-character NICKLEN.
+            self.nick_tries += 1
+            if self.nick_tries > 20:
+                self.logger.debug("No free IRC nick")
+                self.die()
+            suffix = str(self.nick_tries)
+            c.nick(f"{self.basenick[:12 - len(suffix)]}{suffix}")
 
         def on_welcome(self, c, err):
             self.dlcommslogger.debug("on_welcome")
