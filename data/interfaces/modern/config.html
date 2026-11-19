@@ -526,6 +526,15 @@
         window.scrollTo({top: 0});
       });
     }
+    // the section named in the address (config#providers); the hash is dropped once read, so a reload
+    // comes back to the section last seen and the same link works again
+    function hashTab() {
+      var id = window.location.hash.slice(1);
+      try { id = decodeURIComponent(id); } catch (e) {}
+      if (!id || !ul) { return null; }
+      history.replaceState(null, '', window.location.pathname + window.location.search);
+      return ul.querySelector('li[role="presentation"][aria-controls="' + CSS.escape(id) + '"]');
+    }
     function show(li) {
       var id = li.getAttribute('aria-controls');
       ul.querySelectorAll('li[role="presentation"]').forEach(function (x) { x.classList.toggle('active', x === li); x.setAttribute('aria-selected', x === li); });
@@ -1964,8 +1973,13 @@
       llcStart();
       var stored = null, back = null;
       try { stored = sessionStorage.getItem('llc-tab'); back = JSON.parse(sessionStorage.getItem('llc-scroll') || 'null'); sessionStorage.removeItem('llc-scroll'); } catch (e) {}
-      var active = ul && ((stored && ul.querySelector('li[aria-controls="' + stored + '"]')) || ul.querySelector('li.active'));
+      var active = ul && (hashTab() || (stored && ul.querySelector('li[aria-controls="' + CSS.escape(stored) + '"]')) || ul.querySelector('li.active'));
       if (active) { show(active); } else if (ul) { show(ul.querySelector('li[role="presentation"]')); }
+      // a link to config#providers (the provider status menu) opens that section, also when the page is already open
+      window.addEventListener('hashchange', function () {
+        var li = hashTab();
+        if (li) { show(li); window.scrollTo({top: 0}); }
+      });
       // a reload a moment ago (an info source switch) returns to where the page was
       if (back && Date.now() - back.t < 15000) { requestAnimationFrame(function () { window.scrollTo(0, back.y); }); }
       // help texts become (i) icons with a popover, next to their label or button, else next to the section heading
