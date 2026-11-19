@@ -55,7 +55,7 @@ def torrent_abb(book=None, test=False):
             search_url = f"{host}/page/{page}/?s={sterm}&cat=undefined%2Cundefined"
         else:
             search_url = f"{host}/?s={sterm}&cat=undefined%2Cundefined"
-        result, success = fetch_url(search_url)
+        result, success = fetch_url(search_url, impersonate='chrome')
         if not success:
             # may return 404 if no results, not really an error
             if '404' in result:
@@ -190,7 +190,7 @@ def torrent_tpb(book=None, test=False):
 
         search_url = f"{providerurl}{quote(make_utf8bytes(book['searchterm'])[0])}/{page}/99/{cat}"
         next_page = False
-        result, success = fetch_url(search_url)
+        result, success = fetch_url(search_url, impersonate='chrome')
 
         if not success:
             # may return 404 if no results, not really an error
@@ -241,7 +241,7 @@ def torrent_tpb(book=None, test=False):
                                 magurl = magnet
                             else:
                                 magurl = f'{host}/{magnet}'
-                            result, success = fetch_url(magurl)
+                            result, success = fetch_url(magurl, impersonate='chrome')
                             if not success:
                                 logger.debug(f'Error fetching url {magurl}, {result}')
                             else:
@@ -325,7 +325,7 @@ def torrent_kat(book=None, test=False):
 
     sterm = make_unicode(book['searchterm'])
 
-    result, success = fetch_url(search_url)
+    result, success = fetch_url(search_url, impersonate='chrome')
     if not success:
         # seems torrent_kat returns 404 if no results, not really an error
         if '404' in result:
@@ -393,7 +393,7 @@ def torrent_kat(book=None, test=False):
                         mode = 'magnet'
 
                     if prov_page and not url:
-                        prov_result, success = fetch_url(prov_page)
+                        prov_result, success = fetch_url(prov_page, impersonate='chrome')
                         if success:
                             try:
                                 url = 'magnet' + prov_result.split('href="magnet', 1)[1].split('"')[0]
@@ -454,7 +454,7 @@ def torrent_lime(book=None, test=False):
 
     sterm = make_unicode(book['searchterm'])
 
-    data, success = fetch_url(search_url)
+    data, success = fetch_url(search_url, impersonate='chrome')
     if not success:
         # may return 404 if no results, not really an error
         if '404' in data:
@@ -553,7 +553,7 @@ def torrent_tdl(book=None, test=False):
 
     sterm = make_unicode(book['searchterm'])
 
-    data, success = fetch_url(search_url)
+    data, success = fetch_url(search_url, impersonate='chrome')
     if not success:
         # may return 404 if no results, not really an error
         if '404' in data:
@@ -590,7 +590,7 @@ def torrent_tdl(book=None, test=False):
                     if link and minimumseeders < seeders:
                         # no point requesting the magnet link if not enough seeders
                         # torrent_tdl gives us a relative link
-                        result, success = fetch_url(providerurl + link)
+                        result, success = fetch_url(providerurl + link, impersonate='chrome')
                         if success:
                             new_soup = BeautifulSoup(result, 'html5lib')
                             for link in new_soup.find_all('a'):
