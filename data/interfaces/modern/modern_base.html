@@ -444,7 +444,7 @@
             <h6 class="dropdown-header">${_('Provider status')}</h6>
             <div class="ll-prov-list"></div>
             <div class="dropdown-divider"></div>
-            <a class="dropdown-item small" href="config" data-ll-prov-config><i class="fa fa-cog fa-fw me-1" aria-hidden="true"></i>${_('Providers')}</a>
+            <a class="dropdown-item small" href="config#providers"><i class="fa fa-cog fa-fw me-1" aria-hidden="true"></i>${_('Providers')}</a>
           </div>
         </div>
         <a class="nav-link ll-bell${' active' if current == 'whatsnew' else ''}" href="whats_new" title="${_("What's new") | h}" aria-label="${_("What's new") | h}">
@@ -817,12 +817,6 @@
         }).catch(function () {});
       }
       btn.addEventListener('show.bs.dropdown', load);
-      // the config page opens on its Providers section
-      box.querySelector('[data-ll-prov-config]').addEventListener('click', function (e) {
-        e.preventDefault();
-        var go = function () { window.location.href = 'config'; };
-        fetch('set_current_tabs?config_tab=4', {credentials: 'same-origin'}).then(go, go);
-      });
       load();
       setInterval(function () { if (!document.hidden) { load(); } }, 60000);
     })();
