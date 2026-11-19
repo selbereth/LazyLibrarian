@@ -212,7 +212,7 @@ ${bk.headIncludes()}
       <input type="search" id="lau-q" class="form-control " x-model.debounce.300ms="q"
              placeholder="${_('Filter books') | h}" autocomplete="off" aria-label="${_('Filter books') | h}">
       %if len(languages) > 1:
-      <div class="dropdown llb-lang" @hidden.bs.dropdown="applyLang()">
+      <div class="dropdown llb-lang" @hidden-bs-dropdown.dot="applyLang()">
         <button type="button" class="btn btn-sm btn-outline-secondary border-start-0 dropdown-toggle ${'rounded-end-pill' if not (len(types) > 1 and perm&lazylibrarian.perm_audio) else ''}" data-bs-toggle="dropdown"
                 data-bs-auto-close="outside" aria-expanded="false" title="${_('Language') | h}" aria-label="${_('Language') | h}">
           <i class="fa fa-language" aria-hidden="true"></i> <span x-text="langText"></span></button>
