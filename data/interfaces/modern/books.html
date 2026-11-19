@@ -36,6 +36,13 @@
   .llb-sub { font-size: .78rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .llb-sub a { color: inherit; }
   .llb-pill { font-size: .72rem; font-weight: 600; padding: 3px 9px; }
+  /* rating: muted row of stars with a gold row clipped to the score on top */
+  .llb-stars { position: relative; display: inline-block; font-size: .82rem; line-height: 1; letter-spacing: 1px; color: var(--bs-border-color); white-space: nowrap; }
+  .llb-stars::before { content: "\2605\2605\2605\2605\2605"; }
+  .llb-stars > i { position: absolute; inset: 0 auto 0 0; overflow: hidden; color: #e0a800; font-style: normal; }
+  .llb-stars > i::before { content: "\2605\2605\2605\2605\2605"; }
+  .llb-v-compact .llb-stars { font-size: .7rem; }
+  .llb-v-list .llb-stars { display: none; }
   .llb-act { font-size: .78rem; font-weight: 600; padding: 0; text-decoration: underline; text-underline-offset: 2px; color: inherit; }
   /* open the file: an icon, so it doesn't read like a second "Open" next to the status */
   .llb-open { width: 24px; height: 24px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; flex: none;
@@ -251,6 +258,9 @@
         <template x-if="b.series">
           <span class="llb-sub llb-series text-body-secondary"><a :href="'series_members?seriesid=' + encodeURIComponent(b.series.id)" x-text="b.series.name"></a></span>
         </template>
+        <template x-if="b.rate > 0">
+          <span class="llb-stars" :title="T.rating + ': ' + b.rate" :aria-label="T.rating + ': ' + b.rate"><i :style="'width:' + (b.rate * 20) + '%'"></i></span>
+        </template>
         <div class="llb-status d-flex align-items-center gap-2 flex-wrap mt-auto pt-1">
           <span class="badge rounded-pill llb-pill" :class="pillClass(b.status)" x-text="llStatus(b.status)"></span>
           <template x-for="fp in b.found" :key="fp.lib + fp.name"><span class="badge rounded-pill ll-found" :title="fp.tip"><i class="fa fa-exclamation-triangle me-1" aria-hidden="true"></i><span x-text="fp.name"></span></span></template>
@@ -303,7 +313,7 @@ document.addEventListener('alpine:init', function () {
     select: ${_js('Select')}, done: ${_js('Done')}, allShown: ${_js('That is all')},
     scanning: ${_js('Libraryscan in progress ...')},
     pickFirst: ${_js('Select at least one book first')}, searching: ${_js('Searching...')},
-    failed: ${_js('Something went wrong, try again')}, all: ${_js('All')},
+    failed: ${_js('Something went wrong, try again')}, all: ${_js('All')}, rating: ${_js('Rating')},
     grid: ${_js('Covers')}, compact: ${_js('Compact')}, list: ${_js('List')},
     searchIn: ${_js('Search in:')}, everything: ${_js('Title, author and series')},
     title: ${_js('Title')}, author: ${_js('Author')}, series: ${_js('Series')},
@@ -322,6 +332,8 @@ document.addEventListener('alpine:init', function () {
   function hue(s) { var h = 0; for (var i = 0; i < s.length; i++) { h = (h * 31 + s.charCodeAt(i)) % 360; } return h; }
 
   // get_books row: 1 cover, 2 author, 3 title html, 8 authorid, 9 bookid, 11 status, 12 series "id~name #n^..."
+  // r[5] is a 0-5 rating (rounded when RATESTARS is on)
+  function rate(v) { var n = parseFloat(v); return n > 0 ? Math.min(5, Math.round(n * 10) / 10) : 0; }
   function toBook(r) {
     var title = String(r[3] || '').split('<')[0].trim();
     var author = r[2] || '';
@@ -330,7 +342,7 @@ document.addEventListener('alpine:init', function () {
     var img = r[1] || '';
     return {
       id: String(r[9]), title: title, author: author, authorId: r[8], status: String(r[11] || ''), series: series,
-      found: llFound(r, LIB, r[11]),
+      found: llFound(r, LIB, r[11]), rate: rate(r[5]),
       cover: (img && !/nocover|no_cover|nophoto/i.test(img)) ? img : '', hue: hue(title + author)
     };
   }
