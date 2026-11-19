@@ -529,7 +529,8 @@
     // the section named in the address (config#providers); the hash is dropped once read, so a reload
     // comes back to the section last seen and the same link works again
     function hashTab() {
-      var id = decodeURIComponent(window.location.hash.slice(1));
+      var id = window.location.hash.slice(1);
+      try { id = decodeURIComponent(id); } catch (e) {}
       if (!id || !ul) { return null; }
       history.replaceState(null, '', window.location.pathname + window.location.search);
       return ul.querySelector('li[role="presentation"][aria-controls="' + CSS.escape(id) + '"]');
