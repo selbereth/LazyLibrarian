@@ -50,7 +50,7 @@ import lazylibrarian
 from lazylibrarian.blockhandler import BLOCKHANDLER
 from lazylibrarian.configtypes import ConfigDict
 from lazylibrarian.filesystem import DIRS, path_isfile, remove_file
-from lazylibrarian.formatter import check_int, md5_utf8, sanitize, size_in_bytes, today
+from lazylibrarian.formatter import check_int, md5_utf8, size_in_bytes, today
 
 # Prevents a common UnicodeDecodeError when downloading from many sources that don't use utf-8
 if irc_client:
@@ -126,8 +126,10 @@ try:
             if command != "SEND":
                 return
             self.logger.debug(f"peer sending file on port {str(peer_port)}")
-            self.filename = f"{self.localfolder}/{self.filename}"
-            self.filename = sanitize(self.filename, is_folder_or_file=True)
+            # Exactly where irc_results() and irc_dl_method() look. sanitize() on the
+            # whole path turned every '/' into '_' (a relative file in the working
+            # directory, usually unwritable), so no IRC search or download was saved.
+            self.filename = os.path.join(self.localfolder, self.filename)
             self.logger.debug(f"writing file {self.filename}")
             self.file = open(self.filename, "wb")
             peer_address = irc_client.ip_numstr_to_quad(peer_address)
