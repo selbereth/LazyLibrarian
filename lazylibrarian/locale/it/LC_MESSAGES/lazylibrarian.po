@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: LazyLibrarian VERSION\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/LazyLibrarian/LazyLibrarian/-/"
 "issues\n"
-"POT-Creation-Date: 2026-11-18 08:05+0000\n"
+"POT-Creation-Date: 2026-11-19 11:05+0000\n"
 "PO-Revision-Date: 2026-11-13 12:56+0000\n"
 "Last-Translator: misko903 <misko903@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Italian <https://hosted.weblate.org/projects/lazylibrarian/"
@@ -51,7 +51,7 @@ msgstr ""
 #: data/interfaces/modern/issues.html:152
 #: data/interfaces/modern/magazines.html:143
 #: data/interfaces/modern/magazines.html:188
-#: data/interfaces/modern/modern_base.html:1026
+#: data/interfaces/modern/modern_base.html:1028
 msgid "Search"
 msgstr "Cerca"
 
@@ -600,7 +600,7 @@ msgstr[1] ""
 #: data/interfaces/modern/author.html:345
 #: data/interfaces/modern/author_detail.html:341
 #: data/interfaces/modern/editseries.html:96
-#: data/interfaces/modern/modern_base.html:638
+#: data/interfaces/modern/modern_base.html:640
 #: data/interfaces/modern/users.html:228
 msgid "Yes"
 msgstr "Sì"
@@ -625,7 +625,7 @@ msgstr "Sì"
 #: data/interfaces/modern/author_detail.html:340
 #: data/interfaces/modern/editauthor.html:241
 #: data/interfaces/modern/editseries.html:95
-#: data/interfaces/modern/modern_base.html:637
+#: data/interfaces/modern/modern_base.html:639
 #: data/interfaces/modern/users.html:227
 msgid "No"
 msgstr "No"
@@ -724,7 +724,7 @@ msgstr "Segna libri come completati"
 #: data/interfaces/modern/config.html:397
 #: data/interfaces/modern/config.html:1236
 #: data/interfaces/modern/editmag.html:103
-#: data/interfaces/modern/modern_base.html:769
+#: data/interfaces/modern/modern_base.html:771
 #: data/interfaces/modern/searchresults.html:226
 msgid "OK"
 msgstr "OK"
@@ -849,10 +849,10 @@ msgstr "Si è verificato un errore:"
 #: data/interfaces/modern/magazines.html:206
 #: data/interfaces/modern/managebooks.html:199
 #: data/interfaces/modern/managebooks.html:209
-#: data/interfaces/modern/modern_base.html:512
-#: data/interfaces/modern/modern_base.html:626
-#: data/interfaces/modern/modern_base.html:849
-#: data/interfaces/modern/modern_base.html:1005
+#: data/interfaces/modern/modern_base.html:514
+#: data/interfaces/modern/modern_base.html:628
+#: data/interfaces/modern/modern_base.html:851
+#: data/interfaces/modern/modern_base.html:1007
 #: data/interfaces/modern/profile.html:126
 #: data/interfaces/modern/profile.html:130
 #: data/interfaces/modern/response.html:18
@@ -1596,7 +1596,7 @@ msgid "Last"
 msgstr "Ultima"
 
 #: data/interfaces/bookstrap/base.html:179
-#: data/interfaces/modern/modern_base.html:562
+#: data/interfaces/modern/modern_base.html:564
 msgid "Clear"
 msgstr "Cancella"
 
@@ -1658,7 +1658,7 @@ msgid "View:"
 msgstr "Vista:"
 
 #: data/interfaces/bookstrap/base.html:404
-#: data/interfaces/modern/modern_base.html:395
+#: data/interfaces/modern/modern_base.html:397
 msgid "Toggle navigation"
 msgstr "Mostra/nascondi navigazione"
 
@@ -1727,7 +1727,7 @@ msgstr "Gestisci"
 #: data/interfaces/bookstrap/base.html:477
 #: data/interfaces/bookstrap/config.html:226
 #: data/interfaces/modern/modern_base.html:28
-#: data/interfaces/modern/modern_base.html:584 lazylibrarian/webServe.py:8681
+#: data/interfaces/modern/modern_base.html:586 lazylibrarian/webServe.py:8681
 msgid "History"
 msgstr "Cronologia"
 
@@ -1739,7 +1739,7 @@ msgid "Logs"
 msgstr "Registri"
 
 #: data/interfaces/bookstrap/base.html:483
-#: data/interfaces/modern/modern_base.html:465
+#: data/interfaces/modern/modern_base.html:467
 msgid "Config"
 msgstr "Configurazione"
 
@@ -1747,21 +1747,21 @@ msgstr "Configurazione"
 #: data/interfaces/bookstrap/base.html:487
 #: data/interfaces/bookstrap/base.html:717
 #: data/interfaces/modern/modern_base.html:71
-#: data/interfaces/modern/modern_base.html:448 lazylibrarian/webServe.py:8242
+#: data/interfaces/modern/modern_base.html:450 lazylibrarian/webServe.py:8242
 msgid "What's new"
 msgstr "Novità"
 
 #: data/interfaces/bookstrap/base.html:494
 #: data/interfaces/bookstrap/base.html:496
-#: data/interfaces/modern/modern_base.html:471
 #: data/interfaces/modern/modern_base.html:473
+#: data/interfaces/modern/modern_base.html:475
 msgid "Help"
 msgstr "Aiuto"
 
 #: data/interfaces/bookstrap/base.html:498
 #: data/interfaces/bookstrap/config.html:4425
 #: data/interfaces/bookstrap/whatsnew.html:28
-#: data/interfaces/modern/modern_base.html:475
+#: data/interfaces/modern/modern_base.html:477
 #: data/interfaces/modern/whatsnew.html:96
 #, fuzzy
 msgid "Report an issue"
@@ -1769,8 +1769,8 @@ msgstr "Importa numeri"
 
 #: data/interfaces/bookstrap/base.html:503
 #: data/interfaces/bookstrap/base.html:504
-#: data/interfaces/modern/modern_base.html:412
-#: data/interfaces/modern/modern_base.html:416 lazylibrarian/setupwizard.py:331
+#: data/interfaces/modern/modern_base.html:414
+#: data/interfaces/modern/modern_base.html:418 lazylibrarian/setupwizard.py:331
 msgid "Interface language"
 msgstr "Lingua dell'interfaccia"
 
@@ -1791,17 +1791,17 @@ msgstr "Torna alla nuova interfaccia"
 #: data/interfaces/bookstrap/base.html:522
 #: data/interfaces/bookstrap/config.html:551
 #: data/interfaces/bookstrap/config.html:634
-#: data/interfaces/modern/modern_base.html:480
+#: data/interfaces/modern/modern_base.html:482
 msgid "User"
 msgstr "Utente"
 
 #: data/interfaces/bookstrap/base.html:525
-#: data/interfaces/modern/modern_base.html:483
+#: data/interfaces/modern/modern_base.html:485
 msgid "Logout"
 msgstr "Esci"
 
 #: data/interfaces/bookstrap/base.html:542
-#: data/interfaces/modern/modern_base.html:495
+#: data/interfaces/modern/modern_base.html:497
 msgid "Go to top"
 msgstr "Torna su"
 
@@ -1957,8 +1957,8 @@ msgstr "Traduci LazyLibrarian"
 #: data/interfaces/modern/managebooks.html:231
 #: data/interfaces/modern/manageissues.html:128
 #: data/interfaces/modern/members.html:226
-#: data/interfaces/modern/modern_base.html:835
-#: data/interfaces/modern/modern_base.html:849
+#: data/interfaces/modern/modern_base.html:837
+#: data/interfaces/modern/modern_base.html:851
 #: data/interfaces/modern/profile.html:146
 #: data/interfaces/modern/register.html:53
 #: data/interfaces/modern/searchresults.html:245
@@ -2015,7 +2015,7 @@ msgid "Check Version"
 msgstr "Controlla versione"
 
 #: data/interfaces/bookstrap/base.html:786
-#: data/interfaces/modern/modern_base.html:635
+#: data/interfaces/modern/modern_base.html:637
 msgid "Are you sure you want to logout?"
 msgstr "Vuoi davvero uscire?"
 
@@ -2450,7 +2450,7 @@ msgid "Downloaders"
 msgstr "Downloader"
 
 #: data/interfaces/bookstrap/config.html:65
-#: data/interfaces/modern/modern_base.html:445
+#: data/interfaces/modern/modern_base.html:447
 msgid "Providers"
 msgstr "Provider"
 
@@ -2459,7 +2459,7 @@ msgid "Processing"
 msgstr "Elaborazione"
 
 #: data/interfaces/bookstrap/config.html:67
-#: data/interfaces/modern/modern_base.html:590
+#: data/interfaces/modern/modern_base.html:592
 msgid "Notifications"
 msgstr "Notifiche"
 
@@ -8001,7 +8001,7 @@ msgstr "Completato"
 
 #: data/interfaces/bookstrap/history.html:179
 #: data/interfaces/modern/history.html:118
-#: data/interfaces/modern/modern_base.html:582
+#: data/interfaces/modern/modern_base.html:584
 msgid "No history found"
 msgstr "Nessuna cronologia trovata"
 
@@ -8027,13 +8027,13 @@ msgstr "Autore principale o tutti i collaboratori"
 #: data/interfaces/bookstrap/index.html:39
 #: data/interfaces/bookstrap/searchresults.html:17
 #: data/interfaces/bookstrap/series.html:46
-#: data/interfaces/modern/modern_base.html:1016
+#: data/interfaces/modern/modern_base.html:1018
 #: data/interfaces/modern/searchresults.html:123
 msgid "Title / Author / ISBN"
 msgstr "Titolo / autore / ISBN"
 
 #: data/interfaces/bookstrap/index.html:41
-#: data/interfaces/modern/modern_base.html:1014
+#: data/interfaces/modern/modern_base.html:1016
 msgid "Search for author/book"
 msgstr "Cerca autore/libro"
 
@@ -8065,7 +8065,7 @@ msgstr "Immagine"
 #: data/interfaces/bookstrap/index.html:101
 #: data/interfaces/bookstrap/index.html:121
 #: data/interfaces/modern/index.html:96
-#: data/interfaces/modern/modern_base.html:429
+#: data/interfaces/modern/modern_base.html:431
 msgid "Downloaded"
 msgstr "Scaricato"
 
@@ -8743,9 +8743,9 @@ msgstr "Numero di valutazioni"
 #: data/interfaces/modern/comicresults.html:76
 #: data/interfaces/modern/comics.html:124
 #: data/interfaces/modern/magazines.html:133
-#: data/interfaces/modern/modern_base.html:995
-#: data/interfaces/modern/modern_base.html:1004
-#: data/interfaces/modern/modern_base.html:1024
+#: data/interfaces/modern/modern_base.html:997
+#: data/interfaces/modern/modern_base.html:1006
+#: data/interfaces/modern/modern_base.html:1026
 msgid "Add"
 msgstr "Aggiungi"
 
@@ -8959,8 +8959,8 @@ msgid "Logins"
 msgstr "Accessi"
 
 #: data/interfaces/bookstrap/users.html:109
-#: data/interfaces/modern/modern_base.html:426
-#: data/interfaces/modern/modern_base.html:510
+#: data/interfaces/modern/modern_base.html:428
+#: data/interfaces/modern/modern_base.html:512
 #: data/interfaces/modern/users.html:179
 msgid "Downloads"
 msgstr "Download"
@@ -9302,7 +9302,7 @@ msgid "Update book from the web"
 msgstr ""
 
 #: data/interfaces/modern/book_detail.html:202
-#: data/interfaces/modern/modern_base.html:372 lazylibrarian/webServe.py:4118
+#: data/interfaces/modern/modern_base.html:374 lazylibrarian/webServe.py:4118
 msgid "Found, but not downloaded"
 msgstr "Trovato, ma non scaricato"
 
@@ -9482,7 +9482,7 @@ msgid "Basics"
 msgstr "Di base"
 
 #: data/interfaces/modern/config.html:562
-#: data/interfaces/modern/modern_base.html:515
+#: data/interfaces/modern/modern_base.html:517
 msgid "Downloading"
 msgstr "Download"
 
@@ -9695,7 +9695,7 @@ msgid "Blocked"
 msgstr "Bloccato"
 
 #: data/interfaces/modern/config.html:1236
-#: data/interfaces/modern/modern_base.html:769
+#: data/interfaces/modern/modern_base.html:771
 msgid "Unblock"
 msgstr "Sblocca"
 
@@ -9704,13 +9704,13 @@ msgid "Other blocked sources"
 msgstr "Altre fonti bloccate"
 
 #: data/interfaces/modern/config.html:1237
-#: data/interfaces/modern/modern_base.html:769
+#: data/interfaces/modern/modern_base.html:771
 #, python-format
 msgid "Blocked for %(time)s"
 msgstr "Bloccato per %(time)s"
 
 #: data/interfaces/modern/config.html:1238
-#: data/interfaces/modern/modern_base.html:771
+#: data/interfaces/modern/modern_base.html:773
 #, python-format
 msgid "%(count)s minute"
 msgid_plural "%(count)s minutes"
@@ -9718,7 +9718,7 @@ msgstr[0] "%(count)s minuto"
 msgstr[1] "%(count)s minuti"
 
 #: data/interfaces/modern/config.html:1238
-#: data/interfaces/modern/modern_base.html:771
+#: data/interfaces/modern/modern_base.html:773
 #, python-format
 msgid "%(count)s hour"
 msgid_plural "%(count)s hours"
@@ -9887,14 +9887,14 @@ msgid "Oldest"
 msgstr "Meno recenti"
 
 #: data/interfaces/modern/history.html:75
-#: data/interfaces/modern/modern_base.html:520
+#: data/interfaces/modern/modern_base.html:522
 #, fuzzy
 msgid "Stop all seeding"
 msgstr "Mostra tutte le serie"
 
 #: data/interfaces/modern/history.html:111
 #: data/interfaces/modern/history.html:144
-#: data/interfaces/modern/modern_base.html:551
+#: data/interfaces/modern/modern_base.html:553
 #, fuzzy
 msgid "Stop seeding"
 msgstr "In seeding"
@@ -10163,63 +10163,63 @@ msgstr "Ho capito"
 msgid "Back to classic"
 msgstr "Torna alla classica"
 
-#: data/interfaces/modern/modern_base.html:404
+#: data/interfaces/modern/modern_base.html:406
 msgid "Switch theme"
 msgstr "Cambia tema"
 
-#: data/interfaces/modern/modern_base.html:436
-#: data/interfaces/modern/modern_base.html:442
+#: data/interfaces/modern/modern_base.html:438
+#: data/interfaces/modern/modern_base.html:444
 msgid "Provider status"
 msgstr "Stato dei provider"
 
-#: data/interfaces/modern/modern_base.html:468
+#: data/interfaces/modern/modern_base.html:470
 msgid "Classic interface"
 msgstr "Interfaccia classica"
 
-#: data/interfaces/modern/modern_base.html:557
+#: data/interfaces/modern/modern_base.html:559
 msgid "Nothing is downloading"
 msgstr "Nessun download in corso"
 
-#: data/interfaces/modern/modern_base.html:560
+#: data/interfaces/modern/modern_base.html:562
 msgid "Finished recently"
 msgstr "Completati di recente"
 
-#: data/interfaces/modern/modern_base.html:608
+#: data/interfaces/modern/modern_base.html:610
 #, python-format
 msgid "and %(count)s more"
 msgstr "e altri %(count)s"
 
-#: data/interfaces/modern/modern_base.html:651
+#: data/interfaces/modern/modern_base.html:653
 msgid "Download client not reachable"
 msgstr "Client di download non raggiungibile"
 
-#: data/interfaces/modern/modern_base.html:770
+#: data/interfaces/modern/modern_base.html:772
 #, python-format
 msgid "%(count)s provider blocked"
 msgid_plural "%(count)s providers blocked"
 msgstr[0] "%(count)s provider bloccato"
 msgstr[1] "%(count)s provider bloccati"
 
-#: data/interfaces/modern/modern_base.html:850
+#: data/interfaces/modern/modern_base.html:852
 #, python-format
 msgid "%(count)s more notification"
 msgid_plural "%(count)s more notifications"
 msgstr[0] "%(count)s altra notifica"
 msgstr[1] "altre %(count)s notifiche"
 
-#: data/interfaces/modern/modern_base.html:1004 lazylibrarian/webServe.py:2227
+#: data/interfaces/modern/modern_base.html:1006 lazylibrarian/webServe.py:2227
 msgid "Add series"
 msgstr "Aggiungi serie"
 
-#: data/interfaces/modern/modern_base.html:1009
+#: data/interfaces/modern/modern_base.html:1011
 msgid "Series ID or link"
 msgstr "ID o collegamento della serie"
 
-#: data/interfaces/modern/modern_base.html:1011
+#: data/interfaces/modern/modern_base.html:1013
 msgid "HC12345 / GR12345 / OL12345"
 msgstr "HC12345 / GR12345 / OL12345"
 
-#: data/interfaces/modern/modern_base.html:1012
+#: data/interfaces/modern/modern_base.html:1014
 msgid ""
 "A Hardcover, Goodreads or LibraryThing series ID, or a Goodreads or "
 "LibraryThing series link."
