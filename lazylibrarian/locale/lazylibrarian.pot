@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: LazyLibrarian VERSION\n"
 "Report-Msgid-Bugs-To: "
 "https://gitlab.com/LazyLibrarian/LazyLibrarian/-/issues\n"
-"POT-Creation-Date: 2026-11-19 11:05+0000\n"
+"POT-Creation-Date: 2026-11-19 20:58+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -41,7 +41,7 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:110
 #: data/interfaces/bookstrap/searchresults.html:15
 #: data/interfaces/bookstrap/series.html:44
-#: data/interfaces/modern/books.html:124 data/interfaces/modern/comics.html:133
+#: data/interfaces/modern/books.html:131 data/interfaces/modern/comics.html:133
 #: data/interfaces/modern/comics.html:178
 #: data/interfaces/modern/editbook.html:67
 #: data/interfaces/modern/issues.html:139
@@ -58,7 +58,7 @@ msgstr ""
 #: data/interfaces/bookstrap/comics.html:13
 #: data/interfaces/bookstrap/issues.html:11
 #: data/interfaces/bookstrap/magazines.html:13
-#: data/interfaces/modern/books.html:210 data/interfaces/modern/comics.html:134
+#: data/interfaces/modern/books.html:217 data/interfaces/modern/comics.html:134
 #: data/interfaces/modern/issues.html:140
 #: data/interfaces/modern/magazines.html:144
 msgid "Run Post-Processor"
@@ -113,7 +113,7 @@ msgstr ""
 #: data/interfaces/bookstrap/books.html:30
 #: data/interfaces/bookstrap/editauthor.html:54
 #: data/interfaces/bookstrap/editauthor.html:56
-#: data/interfaces/modern/books.html:217
+#: data/interfaces/modern/books.html:224
 msgid "Primary Author, or Contributor"
 msgstr ""
 
@@ -122,7 +122,7 @@ msgstr ""
 #: data/interfaces/bookstrap/config.html:4027
 #: data/interfaces/modern/author.html:217
 #: data/interfaces/modern/book_detail.html:83
-#: data/interfaces/modern/books.html:128
+#: data/interfaces/modern/books.html:135
 #: data/interfaces/modern/config.html:1823 lazylibrarian/setupwizard.py:597
 msgid "Language"
 msgstr ""
@@ -148,8 +148,8 @@ msgstr ""
 #: data/interfaces/bookstrap/series.html:75
 #: data/interfaces/bookstrap/series.html:251
 #: data/interfaces/modern/author.html:222
-#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:133
-#: data/interfaces/modern/books.html:306 data/interfaces/modern/issues.html:116
+#: data/interfaces/modern/author.html:379 data/interfaces/modern/books.html:140
+#: data/interfaces/modern/books.html:316 data/interfaces/modern/issues.html:116
 #: data/interfaces/modern/manualsearch.html:71
 #: data/interfaces/modern/members.html:132
 #: data/interfaces/modern/series.html:82 lazylibrarian/i18n.py:401
@@ -162,7 +162,7 @@ msgstr ""
 #: data/interfaces/bookstrap/comics.html:52
 #: data/interfaces/bookstrap/issues.html:35
 #: data/interfaces/bookstrap/magazines.html:55
-#: data/interfaces/modern/books.html:304 data/interfaces/modern/comics.html:153
+#: data/interfaces/modern/books.html:314 data/interfaces/modern/comics.html:153
 #: data/interfaces/modern/issues.html:167
 #: data/interfaces/modern/magazines.html:164
 msgid "Libraryscan in progress ..."
@@ -344,7 +344,7 @@ msgstr ""
 #: data/interfaces/bookstrap/searchresults.html:48
 #: data/interfaces/bookstrap/series.html:91
 #: data/interfaces/bookstrap/series.html:110
-#: data/interfaces/modern/books.html:158 data/interfaces/modern/books.html:309
+#: data/interfaces/modern/books.html:165 data/interfaces/modern/books.html:319
 #: data/interfaces/modern/config.html:1822
 #: data/interfaces/modern/editauthor.html:80
 #: data/interfaces/modern/history.html:96
@@ -379,8 +379,8 @@ msgstr ""
 #: data/interfaces/bookstrap/members.html:92
 #: data/interfaces/bookstrap/members.html:108
 #: data/interfaces/bookstrap/searchresults.html:49
-#: data/interfaces/modern/author.html:246 data/interfaces/modern/books.html:159
-#: data/interfaces/modern/books.html:309
+#: data/interfaces/modern/author.html:246 data/interfaces/modern/books.html:166
+#: data/interfaces/modern/books.html:319
 #: data/interfaces/modern/comicresults.html:55
 #: data/interfaces/modern/comics.html:78
 #: data/interfaces/modern/config.html:1822
@@ -412,7 +412,7 @@ msgstr ""
 #: data/interfaces/bookstrap/series.html:92
 #: data/interfaces/modern/author.html:153
 #: data/interfaces/modern/author_detail.html:139
-#: data/interfaces/modern/books.html:309
+#: data/interfaces/modern/books.html:319
 #: data/interfaces/modern/editbook.html:138
 #: data/interfaces/modern/editseries.html:49
 #: data/interfaces/modern/members.html:81
@@ -434,6 +434,7 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:129
 #: data/interfaces/bookstrap/managebooks.html:567
 #: data/interfaces/bookstrap/searchresults.html:51
+#: data/interfaces/modern/author.html:375 data/interfaces/modern/books.html:316
 #: data/interfaces/modern/searchresults.html:143
 #: data/interfaces/modern/searchresults.html:247
 msgid "Rating"
@@ -450,7 +451,7 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:106
 #: data/interfaces/bookstrap/managebooks.html:130
 #: data/interfaces/bookstrap/searchresults.html:50
-#: data/interfaces/modern/author.html:245 data/interfaces/modern/books.html:161
+#: data/interfaces/modern/author.html:245 data/interfaces/modern/books.html:168
 #: data/interfaces/modern/managebooks.html:78
 #: data/interfaces/modern/searchresults.html:142
 #: data/interfaces/modern/searchresults.html:247
@@ -475,7 +476,7 @@ msgstr ""
 #: data/interfaces/bookstrap/magazines.html:113
 #: data/interfaces/modern/author.html:247
 #: data/interfaces/modern/book_detail.html:92
-#: data/interfaces/modern/books.html:160 data/interfaces/modern/comics.html:80
+#: data/interfaces/modern/books.html:167 data/interfaces/modern/comics.html:80
 #: data/interfaces/modern/index.html:94 data/interfaces/modern/issues.html:224
 #: data/interfaces/modern/magazines.html:87
 msgid "Added"
@@ -504,7 +505,7 @@ msgstr ""
 #: data/interfaces/bookstrap/series.html:113
 #: data/interfaces/modern/author.html:143
 #: data/interfaces/modern/author_detail.html:129
-#: data/interfaces/modern/books.html:147 data/interfaces/modern/books.html:183
+#: data/interfaces/modern/books.html:154 data/interfaces/modern/books.html:190
 #: data/interfaces/modern/managebooks.html:65
 #: data/interfaces/modern/manageissues.html:52
 #: data/interfaces/modern/series.html:107
@@ -525,7 +526,7 @@ msgstr ""
 #: data/interfaces/bookstrap/magazines.html:181
 #: data/interfaces/bookstrap/members.html:151
 #: data/interfaces/bookstrap/members.html:167
-#: data/interfaces/modern/author.html:319
+#: data/interfaces/modern/author.html:322
 #: data/interfaces/modern/issues.html:185
 #: data/interfaces/modern/members.html:191
 msgid "Send"
@@ -537,7 +538,7 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:589
 #: data/interfaces/bookstrap/members.html:198
 #: data/interfaces/bookstrap/searchresults.html:238
-#: data/interfaces/modern/author.html:334 data/interfaces/modern/books.html:277
+#: data/interfaces/modern/author.html:337 data/interfaces/modern/books.html:287
 #: data/interfaces/modern/managebooks.html:190
 #: data/interfaces/modern/members.html:208
 #: data/interfaces/modern/searchresults.html:246
@@ -593,7 +594,7 @@ msgstr[1] ""
 #: data/interfaces/bookstrap/issues.html:207
 #: data/interfaces/bookstrap/magazines.html:271
 #: data/interfaces/bookstrap/users.html:276
-#: data/interfaces/modern/author.html:345
+#: data/interfaces/modern/author.html:348
 #: data/interfaces/modern/author_detail.html:341
 #: data/interfaces/modern/editseries.html:96
 #: data/interfaces/modern/modern_base.html:640
@@ -617,7 +618,7 @@ msgstr ""
 #: data/interfaces/bookstrap/issues.html:211
 #: data/interfaces/bookstrap/magazines.html:275
 #: data/interfaces/bookstrap/users.html:280
-#: data/interfaces/modern/author.html:344
+#: data/interfaces/modern/author.html:347
 #: data/interfaces/modern/author_detail.html:340
 #: data/interfaces/modern/editauthor.html:241
 #: data/interfaces/modern/editseries.html:95
@@ -1215,7 +1216,7 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:165
 #: data/interfaces/bookstrap/members.html:80
 #: data/interfaces/bookstrap/series.html:130
-#: data/interfaces/modern/books.html:189
+#: data/interfaces/modern/books.html:196
 #: data/interfaces/modern/managebooks.html:41
 msgid "Unread"
 msgstr ""
@@ -1226,7 +1227,7 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:166
 #: data/interfaces/bookstrap/members.html:81
 #: data/interfaces/bookstrap/series.html:131
-#: data/interfaces/modern/books.html:190
+#: data/interfaces/modern/books.html:197
 #: data/interfaces/modern/managebooks.html:35
 #: data/interfaces/modern/managebooks.html:41
 msgid "Read"
@@ -1238,7 +1239,7 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:167
 #: data/interfaces/bookstrap/members.html:82
 #: data/interfaces/bookstrap/series.html:132
-#: data/interfaces/modern/books.html:191
+#: data/interfaces/modern/books.html:198
 #: data/interfaces/modern/managebooks.html:35
 #: data/interfaces/modern/managebooks.html:41
 msgid "To Read"
@@ -1250,7 +1251,7 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:168
 #: data/interfaces/bookstrap/members.html:83
 #: data/interfaces/bookstrap/series.html:133
-#: data/interfaces/modern/books.html:192
+#: data/interfaces/modern/books.html:199
 #: data/interfaces/modern/managebooks.html:35
 #: data/interfaces/modern/managebooks.html:41
 msgid "Reading"
@@ -1262,7 +1263,7 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:169
 #: data/interfaces/bookstrap/members.html:84
 #: data/interfaces/bookstrap/series.html:134
-#: data/interfaces/modern/books.html:193
+#: data/interfaces/modern/books.html:200
 #: data/interfaces/modern/managebooks.html:35
 #: data/interfaces/modern/managebooks.html:41
 msgid "Abandoned"
@@ -1271,7 +1272,7 @@ msgstr ""
 #: data/interfaces/bookstrap/author.html:352
 #: data/interfaces/bookstrap/author_detail.html:78
 #: data/interfaces/bookstrap/editauthor.html:264
-#: data/interfaces/modern/author.html:342
+#: data/interfaces/modern/author.html:345
 #: data/interfaces/modern/author_detail.html:338
 msgid "Are you sure you want to permanently delete the author?"
 msgstr ""
@@ -1283,7 +1284,7 @@ msgstr ""
 #: data/interfaces/bookstrap/books.html:216
 #: data/interfaces/bookstrap/books.html:225
 #: data/interfaces/bookstrap/books.html:232
-#: data/interfaces/modern/books.html:261 data/interfaces/modern/books.html:268
+#: data/interfaces/modern/books.html:271 data/interfaces/modern/books.html:278
 msgid "Request"
 msgstr ""
 
@@ -1615,7 +1616,7 @@ msgid "Detailed"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:231
-#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:307
+#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:317
 #: data/interfaces/modern/comics.html:94 data/interfaces/modern/index.html:108
 #: data/interfaces/modern/issues.html:102
 #: data/interfaces/modern/magazines.html:100
@@ -1630,7 +1631,7 @@ msgid "Grid"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:232
-#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:307
+#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:317
 #: data/interfaces/modern/comics.html:97 data/interfaces/modern/index.html:111
 #: data/interfaces/modern/issues.html:105
 #: data/interfaces/modern/magazines.html:103
@@ -1916,10 +1917,10 @@ msgid "Translate LazyLibrarian"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:654
-#: data/interfaces/modern/author.html:371
+#: data/interfaces/modern/author.html:374
 #: data/interfaces/modern/author_detail.html:361
 #: data/interfaces/modern/book_detail.html:280
-#: data/interfaces/modern/books.html:306 data/interfaces/modern/comics.html:225
+#: data/interfaces/modern/books.html:316 data/interfaces/modern/comics.html:225
 #: data/interfaces/modern/dlresult.html:48
 #: data/interfaces/modern/editauthor.html:241
 #: data/interfaces/modern/editbook.html:245
@@ -2101,7 +2102,7 @@ msgid "Snatched"
 msgstr ""
 
 #: data/interfaces/bookstrap/books.html:310
-#: data/interfaces/modern/books.html:315
+#: data/interfaces/modern/books.html:325
 #, python-format
 msgid "Are you sure you want to permanently delete the selected book?"
 msgid_plural "Are you sure you want to permanently delete the %(count)s selected books?"
@@ -2149,7 +2150,7 @@ msgstr ""
 #: data/interfaces/bookstrap/issues.html:74
 #: data/interfaces/bookstrap/magazines.html:92
 #: data/interfaces/bookstrap/magazines.html:116
-#: data/interfaces/modern/author.html:370 data/interfaces/modern/books.html:303
+#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:313
 #: data/interfaces/modern/comics.html:224 data/interfaces/modern/index.html:234
 #: data/interfaces/modern/issues.html:224
 #: data/interfaces/modern/magazines.html:234
@@ -2166,7 +2167,7 @@ msgstr ""
 #: data/interfaces/bookstrap/magazines.html:178
 #: data/interfaces/bookstrap/members.html:149
 #: data/interfaces/bookstrap/members.html:165
-#: data/interfaces/modern/author.html:316
+#: data/interfaces/modern/author.html:319
 #: data/interfaces/modern/config.html:1455
 #: data/interfaces/modern/issues.html:183
 #: data/interfaces/modern/members.html:188 lazylibrarian/i18n.py:402
@@ -8210,7 +8211,7 @@ msgstr ""
 
 #: data/interfaces/bookstrap/members.html:51
 #: data/interfaces/bookstrap/members.html:61
-#: data/interfaces/modern/author.html:372
+#: data/interfaces/modern/author.html:375
 #: data/interfaces/modern/book_detail.html:61
 #: data/interfaces/modern/history.html:177
 #: data/interfaces/modern/managebooks.html:105
@@ -8221,7 +8222,7 @@ msgstr ""
 
 #: data/interfaces/bookstrap/members.html:51
 #: data/interfaces/bookstrap/members.html:67
-#: data/interfaces/modern/author.html:372
+#: data/interfaces/modern/author.html:375
 #: data/interfaces/modern/book_detail.html:61
 #: data/interfaces/modern/book_detail.html:135
 #: data/interfaces/modern/history.html:177
@@ -8689,7 +8690,7 @@ msgstr ""
 #: data/interfaces/modern/author.html:164
 #: data/interfaces/modern/author_detail.html:150
 #: data/interfaces/modern/book_detail.html:169
-#: data/interfaces/modern/books.html:206 data/interfaces/modern/comics.html:128
+#: data/interfaces/modern/books.html:213 data/interfaces/modern/comics.html:128
 #: data/interfaces/modern/history.html:68 data/interfaces/modern/index.html:140
 #: data/interfaces/modern/issues.html:133 data/interfaces/modern/logs.html:69
 #: data/interfaces/modern/magazines.html:137
@@ -8737,7 +8738,7 @@ msgstr ""
 msgid "Switch to"
 msgstr ""
 
-#: data/interfaces/modern/author.html:244 data/interfaces/modern/books.html:157
+#: data/interfaces/modern/author.html:244 data/interfaces/modern/books.html:164
 #: data/interfaces/modern/comicresults.html:53
 #: data/interfaces/modern/comics.html:77 data/interfaces/modern/history.html:55
 #: data/interfaces/modern/index.html:92 data/interfaces/modern/issues.html:87
@@ -8750,22 +8751,22 @@ msgstr ""
 msgid "Sort"
 msgstr ""
 
-#: data/interfaces/modern/author.html:325 data/interfaces/modern/books.html:259
+#: data/interfaces/modern/author.html:328 data/interfaces/modern/books.html:269
 #: data/interfaces/modern/members.html:202
 msgid "Search now"
 msgstr ""
 
-#: data/interfaces/modern/author.html:370
+#: data/interfaces/modern/author.html:373
 #: data/interfaces/modern/book_detail.html:279
 msgid "Show more"
 msgstr ""
 
-#: data/interfaces/modern/author.html:370
+#: data/interfaces/modern/author.html:373
 #: data/interfaces/modern/book_detail.html:279
 msgid "Show less"
 msgstr ""
 
-#: data/interfaces/modern/author.html:370 data/interfaces/modern/books.html:303
+#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:313
 #: data/interfaces/modern/comics.html:224
 #: data/interfaces/modern/editauthor.html:241
 #: data/interfaces/modern/history.html:172
@@ -8780,7 +8781,7 @@ msgstr ""
 msgid "Done"
 msgstr ""
 
-#: data/interfaces/modern/author.html:370 data/interfaces/modern/books.html:303
+#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:313
 #: data/interfaces/modern/comics.html:224
 #: data/interfaces/modern/history.html:171
 #: data/interfaces/modern/index.html:234 data/interfaces/modern/issues.html:224
@@ -8792,21 +8793,21 @@ msgstr ""
 msgid "That is all"
 msgstr ""
 
-#: data/interfaces/modern/author.html:371
+#: data/interfaces/modern/author.html:374
 #: data/interfaces/modern/book_detail.html:279
-#: data/interfaces/modern/books.html:305 data/interfaces/modern/comics.html:226
+#: data/interfaces/modern/books.html:315 data/interfaces/modern/comics.html:226
 #: data/interfaces/modern/magazines.html:236
 #: data/interfaces/modern/members.html:226
 msgid "Searching..."
 msgstr ""
 
-#: data/interfaces/modern/author.html:371 data/interfaces/modern/books.html:305
+#: data/interfaces/modern/author.html:374 data/interfaces/modern/books.html:315
 #: data/interfaces/modern/managebooks.html:231
 #: data/interfaces/modern/members.html:225
 msgid "Select at least one book first"
 msgstr ""
 
-#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:165
+#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:172
 #: data/interfaces/modern/comics.html:86 data/interfaces/modern/index.html:100
 #: data/interfaces/modern/issues.html:94
 #: data/interfaces/modern/magazines.html:92
@@ -8816,7 +8817,7 @@ msgstr ""
 msgid "View"
 msgstr ""
 
-#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:307
+#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:317
 #: data/interfaces/modern/comics.html:91
 #: data/interfaces/modern/config.html:1743
 #: data/interfaces/modern/issues.html:99
@@ -8827,7 +8828,7 @@ msgstr ""
 msgid "Covers"
 msgstr ""
 
-#: data/interfaces/modern/author.html:374 data/interfaces/modern/books.html:312
+#: data/interfaces/modern/author.html:377 data/interfaces/modern/books.html:322
 #: data/interfaces/modern/comics.html:227 data/interfaces/modern/index.html:237
 #: data/interfaces/modern/issues.html:227
 #: data/interfaces/modern/magazines.html:237
@@ -8842,7 +8843,7 @@ msgid_plural "%(count)s selected"
 msgstr[0] ""
 msgstr[1] ""
 
-#: data/interfaces/modern/author.html:375 data/interfaces/modern/books.html:314
+#: data/interfaces/modern/author.html:378 data/interfaces/modern/books.html:324
 #: data/interfaces/modern/managebooks.html:237
 #: data/interfaces/modern/members.html:228
 #, python-format
@@ -8851,7 +8852,7 @@ msgid_plural "%(count)s books"
 msgstr[0] ""
 msgstr[1] ""
 
-#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:313
+#: data/interfaces/modern/author.html:379 data/interfaces/modern/books.html:323
 #, python-format
 msgid "%(count)s language"
 msgid_plural "%(count)s languages"
@@ -8918,52 +8919,52 @@ msgstr ""
 msgid "Found, but not downloaded"
 msgstr ""
 
-#: data/interfaces/modern/books.html:196 data/interfaces/modern/comics.html:112
+#: data/interfaces/modern/books.html:203 data/interfaces/modern/comics.html:112
 #: data/interfaces/modern/index.html:125 data/interfaces/modern/issues.html:125
 #: data/interfaces/modern/magazines.html:121
 msgid "Remove from library"
 msgstr ""
 
-#: data/interfaces/modern/books.html:197 data/interfaces/modern/comics.html:114
+#: data/interfaces/modern/books.html:204 data/interfaces/modern/comics.html:114
 #: data/interfaces/modern/index.html:127 data/interfaces/modern/issues.html:127
 #: data/interfaces/modern/magazines.html:123
 msgid "Delete from disk"
 msgstr ""
 
-#: data/interfaces/modern/books.html:209
+#: data/interfaces/modern/books.html:216
 msgid "Search wanted"
 msgstr ""
 
-#: data/interfaces/modern/books.html:211
+#: data/interfaces/modern/books.html:218
 msgid "Scan library folder"
 msgstr ""
 
-#: data/interfaces/modern/books.html:266
+#: data/interfaces/modern/books.html:276
 #: data/interfaces/modern/members.html:197
 msgid "Want"
 msgstr ""
 
-#: data/interfaces/modern/books.html:308
+#: data/interfaces/modern/books.html:318
 msgid "Search in:"
 msgstr ""
 
-#: data/interfaces/modern/books.html:308
+#: data/interfaces/modern/books.html:318
 msgid "Title, author and series"
 msgstr ""
 
-#: data/interfaces/modern/books.html:310
+#: data/interfaces/modern/books.html:320
 msgid "Title, author, series"
 msgstr ""
 
-#: data/interfaces/modern/books.html:310
+#: data/interfaces/modern/books.html:320
 msgid "Search titles"
 msgstr ""
 
-#: data/interfaces/modern/books.html:311
+#: data/interfaces/modern/books.html:321
 msgid "Search authors"
 msgstr ""
 
-#: data/interfaces/modern/books.html:311
+#: data/interfaces/modern/books.html:321
 msgid "Search series"
 msgstr ""
 
