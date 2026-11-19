@@ -89,11 +89,10 @@ generator = ''
 # these are currently blocked, broken, or need api key
 # flickr needs an apikey and doesn't seem to have authors or book covers
 # baidu doesn't like bots, message: "Forbid spider access"
-# librarything currently gives 403 errors
 # googleimage now requires javascript
 # bing gives seemingly random results, some NSFW, sometimes based on first word of
 # search query, eg "Michael Agnew" returns lots of pictures of Michael Jackson
-force_ignore = 'flickr, baidu, librarything, googleapis, bing'
+force_ignore = 'flickr, baidu, googleapis, bing'
 
 
 def img_id(length=10):
@@ -406,7 +405,7 @@ def get_book_cover(bookid=None, src=None, ignore=''):
     """ Return link to a local file containing a book cover image for a bookid, and which source used.
         Try  Local file cached from goodreads/googlebooks when book was imported
              cover.jpg if we have the book
-             LibraryThing cover image (if you have a dev key)
+             LibraryThing cover image (if you have a librarything workid)
              Goodreads search (if book was imported from goodreads)
              OpenLibrary image
              RanobeDB image (if book was imported from ranobedb)
@@ -488,16 +487,30 @@ def get_book_cover(bookid=None, src=None, ignore=''):
 
         # see if librarything has a cover
         if (not src or src == 'librarything') and 'librarything' not in ignore:
-            if CONFIG['LT_DEVKEY']:
-                cmd = "select BookISBN from books where bookID=?"
-                item = db.match(cmd, (bookid,))
-                if item and item['BookISBN']:
-                    img = '/'.join([CONFIG['LT_URL'], f"devkey/{CONFIG['LT_DEVKEY']}/large/isbn/{item['BookISBN']}"])
-                    coverlink = cache_bookimg(img, bookid, src, suffix='_lt', imgid=imgid)
-                    if coverlink:
-                        return coverlink, 'librarything'
+            cmd = "select BookISBN,lt_workid from books where bookID=?"
+            item = db.match(cmd, (bookid,))
+            # Librarything devkey no longer works for cover images
+            # if CONFIG['LT_DEVKEY'] and item and item['BookISBN']:
+            #     img = '/'.join([CONFIG['LT_URL'], f"devkey/{CONFIG['LT_DEVKEY']}/large/isbn/{item['BookISBN']}"])
+            #     coverlink = cache_bookimg(img, bookid, src, suffix='_lt', imgid=imgid)
+            #     if coverlink:
+            #          return coverlink, 'librarything'
+            # use anonymous page scraping if we have a workid
+            if item and item['lt_workid']:
+                result, success = fetch_url(f"{CONFIG['LT_URL']}/work/{item['lt_workid']}", impersonate='chrome')
+                if success:
+                    try:
+                        img = result.split('<div id="lt2_mainimage_container">')[1].split('src="')[1].split('"')[0]
+                    except IndexError:
+                        img = None
+                    if img and img.startswith('http') and 'nocover' not in img and 'nophoto' not in img:
+                        coverlink = cache_bookimg(img, bookid, src, suffix='_lt', imgid=imgid)
+                        if coverlink:
+                            return coverlink, 'librarything'
+                    else:
+                        logger.debug(f"No image found in librarything workpage for {bookid}")
                 else:
-                    logger.debug(f"No isbn for {bookid}")
+                    logger.debug(f"Error getting librarything workpage for {item['lt_workid']}, [{result}]")
             if src:
                 return None, src
 
