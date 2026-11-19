@@ -97,7 +97,7 @@ from lazylibrarian.postprocess import (
     is_valid_type,
     process_book,
 )
-from lazylibrarian.postprocess_metadata import BookType
+from lazylibrarian.postprocess_metadata import BookType, prepare_magazine_metadata
 from lazylibrarian.telemetry import TELEMETRY
 
 
@@ -158,9 +158,13 @@ def process_mag_from_file(source_file, title, issuenum):
         except Exception as e:
             logger.warning(f"Failed to copy source file: {str(e)}")
             return False
-        data = {"IssueDate": issuenum, "Title": title}
+        # process_destination takes a BookMetadata; the magazine row exists by now
+        book_metadata = prepare_magazine_metadata(title, issuenum, db)
+        if not book_metadata:
+            logger.error(f"No magazine entry for {title}, cannot import {source_file}")
+            return False
         success, dest_file, _ = process_destination(
-            tempdir, dest_path, global_name, data, "magazine"
+            book_metadata=book_metadata, book_path=tempdir, logger=logger
         )
         shutil.rmtree(tempdir, ignore_errors=True)
         if not success:

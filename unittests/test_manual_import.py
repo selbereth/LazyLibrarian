@@ -15,6 +15,7 @@
 
 # Purpose:
 #   Test the library-parameter normalization in manual_import.process_book_from_dir()
+#   and the importMag path, manual_import.process_mag_from_file()
 
 import shutil
 import tempfile
@@ -117,3 +118,63 @@ class ProcessBookFromDirLibraryParamTest(LLTestCaseWithStartup):
                 result, called_with = self._call_and_capture_library(library)
                 self.assertFalse(result)
                 self.assertIsNone(called_with)
+
+
+class ProcessMagFromFileTest(LLTestCaseWithStartup):
+    """process_mag_from_file() (the importMag API) still called process_destination()
+    with the arguments it took before the postprocess refactor (source dir, dest path,
+    global name, data dict, "magazine"), so every import failed with
+    AttributeError: 'str' object has no attribute 'book_type'.
+    """
+
+    TITLE = "Test Magazine Import"
+
+    def setUp(self):
+        super().setUp()
+        self.source_dir = tempfile.mkdtemp()
+        self.source_file = f"{self.source_dir}/issue.pdf"
+        with open(self.source_file, "wb") as f:
+            f.write(b"%PDF-1.4\n")
+
+    def tearDown(self):
+        shutil.rmtree(self.source_dir, ignore_errors=True)
+        db = DBConnection()
+        try:
+            db.action("DELETE FROM issues WHERE Title=?", (self.TITLE,))
+            db.action("DELETE FROM magazines WHERE Title=?", (self.TITLE,))
+        finally:
+            db.close()
+        super().tearDown()
+
+    def test_passes_magazine_metadata_to_process_destination(self):
+        from lazylibrarian.manual_import import process_mag_from_file
+        from lazylibrarian.postprocess_metadata import MagazineMetadata
+
+        dest_file = f"{self.source_dir}/dest.pdf"
+        with open(dest_file, "wb") as f:  # where the mocked process_destination "put" it
+            f.write(b"%PDF-1.4\n")
+        with (
+            mock.patch(
+                "lazylibrarian.manual_import.process_destination",
+                return_value=(True, dest_file, ""),
+            ) as mock_destination,
+            mock.patch("lazylibrarian.manual_import.create_mag_cover", return_value=""),
+            mock.patch("lazylibrarian.manual_import.make_dirs", return_value=True),
+        ):
+            result = process_mag_from_file(self.source_file, self.TITLE, "2026-11-01")
+
+        self.assertTrue(result)
+        _, kwargs = mock_destination.call_args
+        metadata = kwargs["book_metadata"]
+        self.assertIsInstance(metadata, MagazineMetadata)
+        self.assertEqual(metadata.title, self.TITLE)
+        self.assertEqual(metadata.issue_date, "2026-11-01")
+        db = DBConnection()
+        try:
+            row = db.match(
+                "SELECT IssueFile FROM issues WHERE Title=? AND IssueDate=?",
+                (self.TITLE, "2026-11-01"),
+            )
+        finally:
+            db.close()
+        self.assertEqual(row["IssueFile"], dest_file)
