@@ -211,10 +211,12 @@
     }
     /* on a wide screen (the page is 1296px wide from 1400px) the filter sits exactly in the middle of the toolbar,
        whatever the title and the buttons are; a toolbar with too many controls to leave room for it opts out with .ll-flow */
+    /* centred with calc(), not transform: a transform would trap the filter's menus (language, status)
+       in their own stacking context, under the book covers */
     @media (min-width: 1400px) {
       .ll-main .d-flex.flex-wrap:not(.ll-flow):has(> :is(h1, h2)):has(> .flex-grow-1) { position: relative; }
       .ll-main .d-flex.flex-wrap:not(.ll-flow):has(> :is(h1, h2)):has(> .flex-grow-1) > .flex-grow-1 { display: block; }
-      .ll-main .d-flex.flex-wrap:not(.ll-flow):has(> :is(h1, h2)):has(> .flex-grow-1) > .input-group { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: var(--ll-fw, 460px); margin: 0; }
+      .ll-main .d-flex.flex-wrap:not(.ll-flow):has(> :is(h1, h2)):has(> .flex-grow-1) > .input-group { position: absolute; top: 0; left: calc(50% - var(--ll-fw, 460px) / 2); width: var(--ll-fw, 460px); margin: 0; }
     }
     /* the "Selected: N" menu stays put in the corner while the books scroll underneath */
     .ll-main .ll-selmenu { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 1040; order: 0; }
