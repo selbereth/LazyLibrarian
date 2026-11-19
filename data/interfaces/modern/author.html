@@ -301,6 +301,9 @@ ${bk.headIncludes()}
         <template x-if="b.series">
           <span class="llb-sub llb-series text-body-secondary"><a :href="'series_members?seriesid=' + encodeURIComponent(b.series.id)" x-text="b.series.name"></a></span>
         </template>
+        <template x-if="b.rate > 0">
+          <span class="llb-stars" :title="T.rating + ': ' + b.rate" :aria-label="T.rating + ': ' + b.rate"><i :style="'width:' + (b.rate * 20) + '%'"></i></span>
+        </template>
         <div class="llb-status d-flex align-items-center gap-1 flex-wrap mt-auto pt-1">
           %if ebook_on:
           <span class="badge rounded-pill llb-pill lau-st" :class="pillClass(b.ebook)" :title="T.ebook"><i class="fa fa-book" aria-hidden="true"></i><span x-text="llStatus(b.ebook)"></span></span>
@@ -369,7 +372,7 @@ document.addEventListener('alpine:init', function () {
   var T = {
     select: ${_js('Select')}, done: ${_js('Done')}, allShown: ${_js('That is all')}, more: ${_js('Show more')}, less: ${_js('Show less')},
     pickFirst: ${_js('Select at least one book first')}, searching: ${_js('Searching...')}, failed: ${_js('Something went wrong, try again')},
-    ebook: ${_js('eBook')}, audio: ${_js('AudioBook')},
+    ebook: ${_js('eBook')}, audio: ${_js('AudioBook')}, rating: ${_js('Rating')},
     view: ${_js('View')}, grid: ${_js('Covers')}, compact: ${_js('Compact')}, list: ${_js('List')},
     selected: ${_jsn('%(count)s selected', '%(count)s selected')},
     books: ${_jsn('%(count)s book', '%(count)s books')},
@@ -378,6 +381,7 @@ document.addEventListener('alpine:init', function () {
   function hue(s) { var h = 0; for (var i = 0; i < s.length; i++) { h = (h * 31 + s.charCodeAt(i)) % 360; } return h; }
 
   // get_books (source=Author) row: 1 cover, 3 title html, 6 released, 9 bookid, 11 ebook status, 12 series, 14 audio status
+  function rate(v) { var n = parseFloat(v); return n > 0 ? Math.min(5, Math.round(n * 10) / 10) : 0; }
   function toBook(r) {
     var title = String(r[3] || '').split('<')[0].trim();
     var series = null;
@@ -385,7 +389,7 @@ document.addEventListener('alpine:init', function () {
     var img = r[1] || '';
     return {
       id: String(r[9]), title: title, date: r[6] || '', ebook: String(r[11] || ''), audio: String(r[14] || ''), series: series,
-      found: llFound(r, 'eBook', r[11]).concat(llFound(r, 'AudioBook', r[14])),
+      found: llFound(r, 'eBook', r[11]).concat(llFound(r, 'AudioBook', r[14])), rate: rate(r[5]),
       cover: (img && !/nocover|no_cover|nophoto/i.test(img)) ? img : '', hue: hue(title)
     };
   }
