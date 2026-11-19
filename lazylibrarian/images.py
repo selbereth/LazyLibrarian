@@ -18,13 +18,14 @@ import os
 import string
 import subprocess
 import tempfile
+import time
 import traceback
 import zipfile
 from secrets import choice
 from shutil import rmtree
 from urllib.parse import quote_plus
 
-from curl_cffi import requests
+import requests
 
 import lazylibrarian
 from lazylibrarian import database
@@ -88,7 +89,7 @@ generator = ''
 # these are currently blocked, broken, or need api key
 # flickr needs an apikey and doesn't seem to have authors or book covers
 # baidu doesn't like bots, message: "Forbid spider access"
-# librarything currently gived 403 errors
+# librarything currently gives 403 errors
 # googleimages and googleisbn now require a browser with javascript enabled
 # (both are switched off by googleapis)
 # bing gives seemingly random results, some NSFW, sometimes based on first word of
@@ -232,8 +233,53 @@ def coverswap(sourcefile, coverpage=2):
         return False
 
 
+def fetch_with_retry(session, url, params=None, max_retries=4):
+    logger = logging.getLogger(__name__)
+    for attempt in range(max_retries):
+        resp = session.get(url, params=params, timeout=15)
+        if resp.status_code == 429:
+            # Honor Wikipedia's Retry-After header, or use exponential backoff
+            wait_time = int(resp.headers.get("Retry-After", 5 * (2 ** attempt)))
+            logger.debug(f"[429 Rate Limit] Pausing for {wait_time}s...")
+            time.sleep(wait_time)
+        elif resp.status_code == 200:
+            return resp
+    logger.error("Exceeded max retries due to 429 rate limiting.")
+    return None
+
+
+def download_wikipedia_image(session, author_name, authorid):
+    api_url = "https://en.wikipedia.org/w/api.php"
+    params = {
+        "action": "query",
+        "format": "json",
+        "generator": "search",
+        "gsrsearch": f"{author_name} writer",
+        "gsrlimit": 1,
+        "prop": "pageimages",
+        "piprop": "original"  # Fetches original file to avoid thumbnail generation limits
+    }
+
+    response = fetch_with_retry(session, api_url, params=params)
+    data = response.json()
+    pages = data.get("query", {}).get("pages", {})
+    for page_data in pages.values():
+        img_url = page_data.get("original", {}).get("source")
+        if img_url:
+            img_resp = fetch_with_retry(session, img_url)
+            if img_resp:
+                icrawlerdir = os.path.join(DIRS.CACHEDIR, 'icrawler', str(authorid))
+                img_file = os.path.join(icrawlerdir, "wikipedia.jpg")
+                with open(img_file, 'wb') as f:
+                    f.write(img_resp.content)
+                return img_file
+    return None
+
+
 def get_author_images():
-    """ Try to get an author image for all authors without one"""
+    """ Try to get an author image from wikipedia for all authors without one.
+        This search uses an idintifier with a valid email address and a session
+        with pauses between authors to avoid being blocked """
     logger = logging.getLogger(__name__)
     db = database.DBConnection()
     msg = ''
@@ -242,26 +288,41 @@ def get_author_images():
                "AuthorImg is null) and Manual is not '1'")
         authors = db.select(cmd)
         if authors:
-            logger.info(f'Checking images for {len(authors)} {plural(len(authors), "author")}')
-            counter = 0
-            for author in authors:
-                authorid = author['AuthorID']
-                imagelink = get_author_image(authorid)
-                new_value_dict = {}
-                if not imagelink:
-                    logger.debug(f"No image found for {author['AuthorName']}")
-                    new_value_dict = {"AuthorImg": 'images/nophoto.png'}
-                elif 'nophoto' not in imagelink:
-                    logger.debug(f"Updating {author['AuthorName']} image to {imagelink}")
-                    new_value_dict = {"AuthorImg": imagelink}
+            wiki_headers = {
+                "User-Agent": f"LazyLibrarian/{CONFIG['CURRENT_VERSION']} (mailto:{CONFIG['ADMIN_EMAIL']})",
+                "Accept": "application/json"
+            }
 
-                if new_value_dict:
-                    counter += 1
-                    control_value_dict = {"AuthorID": authorid}
-                    db.upsert("authors", new_value_dict, control_value_dict)
+            with requests.Session() as session:
+                session.headers.update(wiki_headers)
 
-            msg = f"Updated {counter} {plural(counter, 'image')}"
-            logger.info(f"Author Image check complete: {msg}")
+                logger.info(f'Checking images for {len(authors)} {plural(len(authors), "author")}')
+                counter = 0
+                for author in authors:
+                    authorid = author['AuthorID']
+                    authorname = author['AuthorName']
+                    img_file = download_wikipedia_image(session, authorname, authorid)
+                    new_value_dict = {}
+                    if not img_file:
+                        logger.debug(f"No image found at wikipedia for {author['AuthorName']}")
+                        # try the other sources
+                        img_file = get_author_image(authorid=authorid, ignore='wikipedia')
+
+                        new_value_dict = {"AuthorImg": 'images/nophoto.png'}
+                    else:
+                        coverlink, success, _ = cache_img(ImageType.AUTHOR, authorid, img_file, refresh=True)
+                        logger.debug(f"Updating {author['AuthorName']} image to {coverlink}")
+                        new_value_dict = {"AuthorImg": coverlink}
+                        # tidy up after caching
+                        icrawlerdir = os.path.join(DIRS.CACHEDIR, 'icrawler', str(authorid))
+                        rmtree(icrawlerdir, ignore_errors=True)
+                    if new_value_dict:
+                        counter += 1
+                        control_value_dict = {"AuthorID": authorid}
+                        db.upsert("authors", new_value_dict, control_value_dict)
+                    time.sleep(1)  # Short pause between authors for rate limiting
+                msg = f"Updated {counter} {plural(counter, 'image')}"
+                logger.info(f"Author Image check complete: {msg}")
         else:
             msg = 'No missing author images'
             logger.debug(msg)
@@ -686,7 +747,6 @@ def crawl_image(crawler_name, src, cachedir, bookid, safeparams, imgid=None):
             return coverlink, crawler_name
     else:
         logger.debug(f"No images found in {crawler_name} page for {bookid}")
-    # rmtree(icrawlerdir, ignore_errors=True)
     return None, src
 
 
@@ -756,7 +816,7 @@ def get_author_image(authorid=None, refresh=False, max_num=1, ignore=''):
                 book_api = book_api()
                 img = book_api.get_author_image(authorname=authorname, authorid=author[this_source['author_key']])
                 if img.startswith('http'):
-                    img_data = requests.get(img, headers=headers, impersonate='chrome')
+                    img_data = requests.get(img, headers=headers)
                     if img_data.status_code == 200:
                         img_file = os.path.join(icrawlerdir, f"{api_source}.jpg")
                         with open(img_file, 'wb') as f:
@@ -772,26 +832,18 @@ def get_author_image(authorid=None, refresh=False, max_num=1, ignore=''):
             crawler_name = 'wikipedia'
             if crawler_name not in ignore:
                 try:
-                    url = f"https://en.wikipedia.org/wiki/{safeparams}"
-                    response = requests.get(url, headers=headers, impersonate='chrome')
-                    if response.status_code == 200:
-                        try:
-                            img_name = make_unicode(response.content.split(b"infobox-image")[1].split(b'src="')[1].split(b'"')[0])
-                        except IndexError:
-                            logger.debug(f"No image from wikipedia for {safeparams}")
-                            img_name = None
-                        if img_name:
-                            img_data = requests.get(f"https:{img_name}", headers=headers, impersonate='chrome')
-                            if img_data.status_code == 200:
-                                img_file = os.path.join(icrawlerdir, f'{crawler_name}.jpg')
-                                with open(img_file, 'wb') as f:
-                                    f.write(img_data.content)
-                                    got_images += 1
-                                    logger.debug(f"{crawler_name} found an image")
-                            else:
-                                logger.debug(f"Got a {img_data.status_code} from {crawler_name} image {img_name}")
-                    else:
-                        logger.debug(f"Got a {response.status_code} from {crawler_name} search {url}")
+                    with requests.Session() as session:
+                        wiki_headers = {
+                            "User-Agent": f"LazyLibrarian/{CONFIG['CURRENT_VERSION']} (mailto:{CONFIG['ADMIN_EMAIL']})",
+                            "Accept": "application/json"
+                        }
+                        session.headers.update(wiki_headers)
+                        imagefile = download_wikipedia_image(session, authorname, authorid)
+                        if imagefile:
+                            got_images += 1
+                            logger.debug(f"{crawler_name} found an image")
+                        else:
+                            logger.debug(f"No image from {crawler_name} for {authorname}")
                 except Exception as e:
                     logger.debug(str(e))
 
