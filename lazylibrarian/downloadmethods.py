@@ -303,10 +303,6 @@ def direct_dl_method(bookid=None, dl_title=None, dl_url=None, library='eBook', p
     auxinfo = library if library not in ['eBook', 'AudioBook', 'Comic'] else ''
     if auxinfo:
         library = 'magazine'
-    # the wanted row this download belongs to. Matching on BookID and NZBprov instead would also
-    # overwrite other results of the same book from the same provider, and the libgen code below
-    # follows redirects by changing dl_url
-    wanted_url = dl_url
     if provider == 'soulseek':
         slsk = SLSKD()
         if not slsk.slskd:
@@ -342,8 +338,8 @@ def direct_dl_method(bookid=None, dl_title=None, dl_url=None, library='eBook', p
                 db.action(cmd, (source, dl_url, int(time.time()), dl_url))
             else:
                 cmd = ("UPDATE wanted SET status='Snatched', Source=?, DownloadID=?, completed=? "
-                       "WHERE NZBurl=? and BookID=?")
-                db.action(cmd, (source, hashid, int(time.time()), wanted_url, bookid))
+                       "WHERE BookID=? and NZBProv=?")
+                db.action(cmd, (source, hashid, int(time.time()), bookid, provider))
             db.close()
             record_usage_data(f'Download/Direct/{provider}/Success')
             return True, ''
@@ -354,8 +350,8 @@ def direct_dl_method(bookid=None, dl_title=None, dl_url=None, library='eBook', p
             db.action(cmd, ('SLSK download failed', source, hashid, int(time.time()), dl_url))
         else:
             cmd = ("UPDATE wanted SET status='Failed', dlresult=?, Source=?, DownloadID=?, completed=? "
-                   "WHERE NZBurl=? and BookID=?")
-            db.action(cmd, ('SLSK download failed', source, hashid, int(time.time()), wanted_url, bookid))
+                   "WHERE BookID=? and NZBProv=?")
+            db.action(cmd, ('SLSK download failed', source, hashid, int(time.time()), bookid, provider))
         db.close()
         record_usage_data(f'Download/Direct/{provider}/Failed')
         return False, ''
@@ -392,8 +388,8 @@ def direct_dl_method(bookid=None, dl_title=None, dl_url=None, library='eBook', p
                 db.action(cmd, (source, dl_url, int(time.time()), dl_url))
             else:
                 cmd = ("UPDATE wanted SET status='Snatched', Source=?, DownloadID=?, completed=? "
-                       "WHERE NZBurl=? and BookID=?")
-                db.action(cmd, (source, dl_url, int(time.time()), wanted_url, bookid))
+                       "WHERE BookID=? and NZBProv=?")
+                db.action(cmd, (source, dl_url, int(time.time()), bookid, provider))
 
             record_usage_data(f'Download/Direct/{provider}/Success')
             db.close()
@@ -405,8 +401,8 @@ def direct_dl_method(bookid=None, dl_title=None, dl_url=None, library='eBook', p
             db.action(cmd, (fname, source, dl_url, int(time.time()), dl_url))
         else:
             cmd = ("UPDATE wanted SET status='Failed', dlresult=?, Source=?, DownloadID=?, completed=? "
-                   "WHERE NZBurl=? and BookID=?")
-            db.action(cmd, (fname, source, dl_url, int(time.time()), wanted_url, bookid))
+                   "WHERE BookID=? and NZBProv=?")
+            db.action(cmd, (fname, source, dl_url, int(time.time()), bookid, provider))
         record_usage_data(f'Download/Direct/{provider}/Failed')
         db.close()
         return False, fname
@@ -441,8 +437,8 @@ def direct_dl_method(bookid=None, dl_title=None, dl_url=None, library='eBook', p
             db.action(cmd, (status, dlresult, source, dl_url, int(time.time()), dl_url))
         else:
             cmd = ("UPDATE wanted SET status=?, dlresult=?, Source=?, DownloadID=?, completed=? "
-                   "WHERE NZBurl=? and BookID=?")
-            db.action(cmd, (status, dlresult, source, dl_url, int(time.time()), wanted_url, bookid))
+                   "WHERE BookID=? and NZBProv=?")
+            db.action(cmd, (status, dlresult, source, dl_url, int(time.time()), bookid, provider))
         db.close()
         record_usage_data(f'Download/Direct/{provider}/{"Success" if success else "Failed"}')
         return success, dlresult
@@ -483,8 +479,8 @@ def direct_dl_method(bookid=None, dl_title=None, dl_url=None, library='eBook', p
                 db.action(cmd, (filecontent, source, hashid, int(time.time()), dl_url))
             else:
                 cmd = ("UPDATE wanted SET status='Failed', dlresult=?, Source=?, DownloadID=?, completed=? "
-                       "WHERE NZBurl=? and BookID=?")
-                db.action(cmd, (filecontent, source, hashid, int(time.time()), wanted_url, bookid))
+                       "WHERE BookID=? and NZBProv=?")
+                db.action(cmd, (filecontent, source, hashid, int(time.time()), bookid, provider))
             db.close()
             record_usage_data(f'Download/Direct/{provider}/Failed')
             return False, filecontent
@@ -511,8 +507,8 @@ def direct_dl_method(bookid=None, dl_title=None, dl_url=None, library='eBook', p
                 db.action(cmd, (res, source, hashid, int(time.time()), dl_url))
             else:
                 cmd = ("UPDATE wanted SET status='Failed', dlresult=?, Source=?, DownloadID=?, completed=? "
-                       "WHERE NZBurl=? and BookID=?")
-                db.action(cmd, (res, source, hashid, int(time.time()), wanted_url, bookid))
+                       "WHERE BookID=? and NZBProv=?")
+                db.action(cmd, (res, source, hashid, int(time.time()), bookid, provider))
             db.close()
             record_usage_data(f'Download/Direct/{provider}/Failed')
             logger.error(res)
@@ -530,8 +526,8 @@ def direct_dl_method(bookid=None, dl_title=None, dl_url=None, library='eBook', p
             db.action(cmd, (source, hashid, int(time.time()), dl_url))
         else:
             cmd = ("UPDATE wanted SET status='Snatched', Source=?, DownloadID=?, completed=? "
-                   "WHERE NZBurl=? and BookID=?")
-            db.action(cmd, (source, hashid, int(time.time()), wanted_url, bookid))
+                   "WHERE BookID=? and NZBProv=?")
+            db.action(cmd, (source, hashid, int(time.time()), bookid, provider))
         db.close()
         record_usage_data(f'Download/Direct/{provider}/Success')
         return True, ''
@@ -641,8 +637,8 @@ def direct_dl_method(bookid=None, dl_title=None, dl_url=None, library='eBook', p
                     db.action(cmd, (source, hashid, int(time.time()), dl_url))
                 else:
                     cmd = ("UPDATE wanted SET status='Snatched', Source=?, DownloadID=?, completed=? "
-                           "WHERE NZBurl=? and BookID=?")
-                    db.action(cmd, (source, hashid, int(time.time()), wanted_url, bookid))
+                           "WHERE BookID=? and NZBProv=?")
+                    db.action(cmd, (source, hashid, int(time.time()), bookid, provider))
                 db.close()
                 record_usage_data(f'Download/Direct/{provider}/Success')
                 return True, ''
@@ -655,8 +651,8 @@ def direct_dl_method(bookid=None, dl_title=None, dl_url=None, library='eBook', p
                     db.action(cmd, (res, source, hashid, int(time.time()), dl_url))
                 else:
                     cmd = ("UPDATE wanted SET status='Snatched', dlresult=?, Source=?, DownloadID=?, completed=? "
-                           "WHERE NZBurl=? and BookID=?")
-                    db.action(cmd, (res, source, hashid, int(time.time()), wanted_url, bookid))
+                           "WHERE BookID=? and NZBProv=?")
+                    db.action(cmd, (res, source, hashid, int(time.time()), bookid, provider))
                 db.close()
                 record_usage_data(f'Download/Direct/{provider}/Failed')
                 return False, res

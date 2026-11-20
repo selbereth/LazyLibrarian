@@ -3347,20 +3347,37 @@ def process_dir(reset=False, startdir=None, ignoreclient=False, downloadid=None)
                 f"Marking {book_state.download_title} as Failed: "
                 f"{book_state.processing_stage} - {book_state.failure_reason}"
             )
+            # A direct download is complete on disk once it is snatched, so not finding it
+            # is our problem, not a bad file. Another version would land in the same place
+            # and fail the same way, so don't make the book Wanted to snatch the next one.
+            # soulseek downloads in the background and may never have finished.
+            not_found = (book_state.source == "DIRECT"
+                         and book_state.download_provider != "soulseek"
+                         and book_state.processing_stage == "matching"
+                         and book_state.failure_reason == "No matches")
+            dlresult = f"{book_state.processing_stage}: {book_state.failure_reason}"
+            if not_found:
+                dlresult += ". File not found in the download directory, not trying another version"
+                logger.warning(
+                    f"Could not find the downloaded file for {book_state.download_title}, "
+                    f"leaving {book_state.get_book_type_str()} {book_state.book_id} Skipped "
+                    f"instead of searching for another version. Check the download directory"
+                )
             control_value_dict = {"DownloadID": book_state.download_id, "Status": "Snatched"}
             new_value_dict = {
                 "Status": "Failed",
                 "NZBDate": now(),
-                "DLResult": f"{book_state.processing_stage}: {book_state.failure_reason}"
+                "DLResult": dlresult
             }
             db.upsert("wanted", new_value_dict, control_value_dict)
             book_type_str = book_state.get_book_type_str()
+            newstatus = 'Skipped' if not_found else 'Wanted'
             cmd = ''
             if book_type_str == BookType.EBOOK.value:
-                cmd = "UPDATE books SET status='Wanted' WHERE status='Snatched' and BookID=?"
+                cmd = f"UPDATE books SET status='{newstatus}' WHERE status='Snatched' and BookID=?"
                 failed[0] += 1
             elif book_type_str == BookType.AUDIOBOOK.value:
-                cmd = "UPDATE books SET audiostatus='Wanted' WHERE audiostatus='Snatched' and BookID=?"
+                cmd = f"UPDATE books SET audiostatus='{newstatus}' WHERE audiostatus='Snatched' and BookID=?"
                 failed[1] += 1
             elif book_type_str == BookType.MAGAZINE.value:
                 failed[2] += 1
