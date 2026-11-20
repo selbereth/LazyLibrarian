@@ -169,7 +169,7 @@
                     %endfor
                   </tbody>
                 </table>
-                %if CONFIG['GB_API'] or CONFIG['DNB_API'] or CONFIG['BN_API']:
+                %if CONFIG['GB_API'] or CONFIG['DNB_API'] or CONFIG['BN_API'] or CONFIG['KB_API']:
                 <label class="control-label">${_('Search for additional titles (book search only, no author linking):')}</label><br>
                 %if CONFIG['GB_API']:
                 <a class="btn btn-sm btn-default" href="search?searchfor=${config['AuthorName']}" target="_blank">
@@ -182,6 +182,10 @@
                 %if CONFIG['BN_API']:
                 <a class="btn btn-sm btn-default" href="search?searchfor=${config['AuthorName']}" target="_blank">
                   <i class="fa fa-search"></i> ${_('Search BN')}</a>
+                %endif
+                %if CONFIG['KB_API']:
+                <a class="btn btn-sm btn-default" href="search?searchfor=${config['AuthorName']}" target="_blank">
+                  <i class="fa fa-search"></i> ${_('Search KB')}</a>
                 %endif
                 %endif
               </div>

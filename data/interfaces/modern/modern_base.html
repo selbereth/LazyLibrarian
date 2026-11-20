@@ -69,6 +69,17 @@
                 text=ngettext('One change since you last looked:', '%(count)d changes since you last looked:', len(news)) % {'count': len(news)},
                 items=[n['html'] for n in news[:5]], more=max(0, len(news) - 5),
                 actions=[('primary', _("What's new"), 'link', 'whats_new'), ('secondary', _('Dismiss'), 'seen', '')]))
+        # a book information source added in an update, for users of its language, see setupwizard.new_source_news
+        from lazylibrarian import setupwizard
+        source_news = setupwizard.new_source_news(context.get('ui_lang', ''))
+        if source_news:
+            notices.append(dict(id='source', icon='fa-university', title=_('New book information source'),
+                cookie='ll_source_news=' + source_news['key'],
+                text=_('LazyLibrarian can now get book information from the %(name)s. '
+                       'Recommended for books in %(language)s.') % {
+                       'name': _(source_news['name']), 'language': _(source_news['language'])},
+                actions=[('primary', _('Turn on'), 'source', source_news['key']),
+                         ('secondary', _('No thanks'), 'cookie', 'll_source_news|' + source_news['key'] + '|365')]))
     # invite the user to help translate if their language has no translation or is only partly translated
     try:
         import cherrypy
@@ -954,6 +965,20 @@
           if (el.dataset.id === 'update') { setCookie('ignoreUpdate', 'true', 0.01); }  // no popup while updating
           if (arg.length >= 4) { setCookie(arg[1], arg[2], +arg[3]); dismiss(el, false); }
           return;  // the link itself does the rest
+        }
+        if (act === 'source') {
+          // switch a new book information source on, then remember the notice was answered
+          b.disabled = true;
+          var sout = el.querySelector('.ll-notice-out');
+          fetch('enable_new_source', {method: 'POST', body: new URLSearchParams({key: arg[0]}), credentials: 'same-origin'})
+            .then(function (r) { if (!r.ok) { throw r; } return r.text(); }).then(function (t) {
+              setCookie('ll_source_news', arg[0], 365);
+              sout.textContent = t; sout.hidden = false;
+              el.querySelector('.ll-notice-acts').innerHTML = '';
+              var ok = document.createElement('button'); ok.type = 'button'; ok.className = 'btn btn-sm rounded-pill btn-ll'; ok.textContent = T.close;
+              ok.dataset.act = 'close'; el.querySelector('.ll-notice-acts').appendChild(ok);
+            }).catch(function () { sout.textContent = T.failed; sout.hidden = false; b.disabled = false; });
+          return;
         }
         if (act === 'telemetry') {
           e.preventDefault();

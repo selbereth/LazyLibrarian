@@ -61,7 +61,8 @@
     has_pic = bool(img) and not any(x in img.lower() for x in ('nophoto', 'nocover', 'no_cover'))
     title_search = 'search?' + urlencode({'searchfor': v('AuthorName')})
     title_sources = [(key, label) for key, label in (('GB_API', _('Search Google Books')), ('DNB_API', _('Search DNB')),
-                                                    ('BN_API', _('Search BN'))) if CONFIG[key]]
+                                                    ('BN_API', _('Search BN')), ('KB_API', _('Search KB')))
+                     if CONFIG[key]]
 %>
 <div class="lle" x-data="llEditAuthor">
   <a href="author_page?${author_qs | h}" class="btn btn-sm btn-link text-body-secondary px-0 mb-2"><i class="fa fa-arrow-left" aria-hidden="true"></i> ${_('Back')}</a>

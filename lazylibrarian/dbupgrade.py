@@ -131,8 +131,9 @@ from lazylibrarian.scheduling import SchedulerCommand, restart_jobs
 # 99 add ui_lang to users table
 # 100 add dbk_id to books and authors tables, dbk_link to authors table
 # 101 add OtherTitles to books table, titles of other translations to search for
+# 102 add kb_id to book table
 
-db_current_version = 101
+db_current_version = 102
 
 
 def upgrade_needed():
@@ -876,8 +877,8 @@ def check_db(upgradelog=None):
                 logger.warning(f"Found {len(no_bookid)} unknown bookids in readinglists")
             for item in no_bookid:
                 cmd = ('SELECT BookID from books WHERE ol_id=? OR gr_id=? OR lt_workid=? OR gb_id=?'
-                       ' or hc_id=? or dnb_id=? or ran_id=? or bn_id=? or dbk_id=?')
-                res = db.match(cmd, (item, item, item, item, item, item, item, item, item))
+                       ' or hc_id=? or dnb_id=? or ran_id=? or bn_id=? or dbk_id=? or kb_id=?')
+                res = db.match(cmd, (item, item, item, item, item, item, item, item, item, item))
                 if res:
                     logger.debug(f"readinglists bookid {item} is now {res[0]}")
                     cmd = "UPDATE readinglists SET BookID=? WHERE BookID=?"
@@ -1641,6 +1642,12 @@ def update_schema(db, upgradelog):
         lazylibrarian.UPDATE_MSG = 'Adding OtherTitles column to books table'
         upgradelog.write(f"{time.ctime()} v101: {lazylibrarian.UPDATE_MSG}\n")
         db.action('ALTER TABLE books ADD COLUMN OtherTitles TEXT')
+
+    if not has_column(db, "books", "kb_id"):
+        changes += 1
+        lazylibrarian.UPDATE_MSG = 'Adding kb_id column to books table'
+        upgradelog.write(f"{time.ctime()} v102: {lazylibrarian.UPDATE_MSG}\n")
+        db.action('ALTER TABLE books ADD COLUMN kb_id TEXT')
 
     if changes:
         upgradelog.write(f"{time.ctime()} Changed: {changes}\n")

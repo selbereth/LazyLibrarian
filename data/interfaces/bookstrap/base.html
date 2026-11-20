@@ -735,6 +735,48 @@
         });
         %endif
 
+        %if perm&lazylibrarian.perm_config:
+        <%
+            # a book information source added in an update, for users of its language, see setupwizard.new_source_news
+            from lazylibrarian import setupwizard
+            source_news = setupwizard.new_source_news(context.get('ui_lang', ''))
+        %>
+        %if source_news:
+        <%
+            source_text = _('LazyLibrarian can now get book information from the %(name)s. '
+                            'Recommended for books in %(language)s.') % {
+                            'name': _(source_news['name']), 'language': _(source_news['language'])}
+        %>
+        if (readCookie('ll_source_news') != ${js(source_news['key'])}) {
+          var sourceMsg = '<div>' + $('<div></div>').text(${js(source_text)}).html() + '<br><br>' +
+              '<a href="#" class="btn btn-xs btn-primary" id="sourceNewsOn">' + ${_js('Turn on')} + '</a>&nbsp;' +
+              '<a href="#" class="btn btn-xs btn-default" id="sourceNewsNo">' + ${_js('No thanks')} + '</a></div>';
+          $.notify({
+              icon: "images/ll48.png",
+              title: '<strong>' + ${_js('New book information source')} + '</strong>',
+              message: sourceMsg
+          },{
+              icon_type: 'image',
+              type: 'info',
+              delay: 0
+          });
+          $(document).on('click', '#sourceNewsOn', function (e) {
+              e.preventDefault();
+              var box = $(this).closest('[data-notify="message"]');
+              $.post('enable_new_source', {key: ${js(source_news['key'])}}).done(function (data) {
+                  createCookie('ll_source_news', ${js(source_news['key'])}, 365);
+                  box.text(data);
+              }).fail(function () { bootbox.alert(${_js('Something went wrong, try again')}); });
+          });
+          $(document).on('click', '#sourceNewsNo', function (e) {
+              e.preventDefault();
+              createCookie('ll_source_news', ${js(source_news['key'])}, 365);
+              $(this).closest('[data-notify="container"]').remove();
+          });
+        }
+        %endif
+        %endif
+
         $('#ignoreTelemetry').click(function() {
             createCookie("ignoreTelemetry", true, 14);
             location.reload(true);
