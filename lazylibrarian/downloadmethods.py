@@ -79,6 +79,7 @@ from lazylibrarian.ircbot import irc_query
 from lazylibrarian.soulseek import SLSKD
 from lazylibrarian.sources.registry import direct_provider
 from lazylibrarian.telemetry import record_usage_data
+from lazylibrarian.webshare import safe_filename
 from lib.bencode import BencodeDecodeError, bdecode, bencode
 
 from .magnet2torrent import magnet2torrent
@@ -134,18 +135,21 @@ def irc_dl_method(bookid=None, dl_title=None, dl_url=None, library='eBook', prov
         if not myprov:
             msg = f"{provider} server not found"
         else:
-            t = threading.Thread(target=irc_query, name='irc_query', args=(myprov, dl_title, dl_title, dl_url, False,))
+            # dl_title is the file name from the remote results list, so the bot saves
+            # under a name of our own and we read it back from there
+            cachename = f"{md5_utf8(dl_title)}.dl"
+            t = threading.Thread(target=irc_query, name='irc_query', args=(myprov, cachename, dl_title, dl_url, False,))
             t.start()
             t.join()
 
-            resultfile = os.path.join(DIRS.CACHEDIR, "IRCCache", dl_title)
+            resultfile = os.path.join(DIRS.CACHEDIR, "IRCCache", cachename)
             fname = dl_title
 
         # noinspection PyTypeChecker
         download_id = sha1(bencode(dl_url + ':' + dl_title)).hexdigest()
 
         if path_isfile(resultfile):
-            fname = sanitize(fname, is_folder_or_file=True)
+            fname = safe_filename(fname) or f"{md5_utf8(dl_title)}.dl"
             destdir = os.path.join(get_directory('Download'), fname)
             if not path_isdir(destdir):
                 _ = make_dirs(destdir)

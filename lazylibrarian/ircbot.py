@@ -183,7 +183,11 @@ try:
             # Exactly where irc_results() and irc_dl_method() look. sanitize() on the
             # whole path turned every '/' into '_' (a relative file in the unwritable
             # working directory), so no IRC search or download could be saved.
-            path = f"{os.path.join(self.localfolder, self.filename)}.part{self.offers}"
+            target = os.path.join(self.localfolder, self.filename)
+            if os.path.dirname(os.path.realpath(target)) != os.path.realpath(self.localfolder):
+                self.logger.warning(f"Not saving {self.filename}: outside {self.localfolder}")
+                return
+            path = f"{target}.part{self.offers}"
             self.logger.debug(f"writing file {path}")
             dcc = self.dcc("raw")
             self.transfers[dcc] = {'path': path, 'file': open(path, "wb"), 'bytes': 0,
