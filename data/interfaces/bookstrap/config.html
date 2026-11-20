@@ -718,6 +718,7 @@
                     dnb_selected = ''
                     bn_selected = ''
                     kb_selected = ''
+                    bne_selected = ''
                     dbk_selected = ''
                     ran_selected = ''
                     if CONFIG['BOOK_API'] == "GoodReads":
@@ -734,6 +735,8 @@
                         bn_selected = 'selected="selected"'
                     if CONFIG['BOOK_API'] == "KB":
                         kb_selected = 'selected="selected"'
+                    if CONFIG['BOOK_API'] == "BNE":
+                        bne_selected = 'selected="selected"'
                     if CONFIG['BOOK_API'] == "DBK":
                         dbk_selected = 'selected="selected"'
                     if CONFIG['BOOK_API'] == "RanobeDB":
@@ -758,6 +761,9 @@
                       %endif
                       %if CONFIG['KB_API']:
                         <option value = "KB" ${kb_selected}>Koninklijke Bibliotheek</option>
+                      %endif
+                      %if CONFIG['BNE_API']:
+                        <option value = "BNE" ${bne_selected}>Biblioteca Nacional de España</option>
                       %endif
                       %if CONFIG['DBK_API']:
                         <option value = "DBK" ${dbk_selected}>Databáze knih</option>
@@ -840,6 +846,16 @@
                     <label for="kb_api">
                       <input type="checkbox" id="kb_api" name="kb_api" value="1" ${checked} />
                       ${_('Enable Koninklijke Bibliotheek (National Library of the Netherlands) api for book information')}
+                    </label>
+                  </div>
+                  </fieldset>
+                  <fieldset id="bne_options">
+                  <label class="control-label">${_('Biblioteca Nacional de España API:')}</label>
+                  <div class="checkbox">
+                    <% checked = 'checked="checked"' if CONFIG['BNE_API'] else '' %>
+                    <label for="bne_api">
+                      <input type="checkbox" id="bne_api" name="bne_api" value="1" ${checked} />
+                      ${_('Enable Biblioteca Nacional de España (National Library of Spain) api for book information')}
                     </label>
                   </div>
                   </fieldset>

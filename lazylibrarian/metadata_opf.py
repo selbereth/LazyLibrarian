@@ -180,6 +180,8 @@ def create_opf(dest_path, data_row, global_name=None, overwrite=False):
         scheme = "BN"
     elif re.match(r"^KB\d+[\dX]$", bookid):
         scheme = "KB"
+    elif re.match(r"^BNE\d+$", bookid):
+        scheme = "BNE"
     else:
         scheme = "GoogleBooks"
 
