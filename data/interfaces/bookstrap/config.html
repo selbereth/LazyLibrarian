@@ -1034,10 +1034,10 @@
                   <div class="form-group">
                     <label for="lt_devkey" class="control-label">${_('LibraryThing Developer Key:')}</label>
                     <div class="input-group">
-                      <input type="text" id="lt_devkey" name="lt_devkey" value="${CONFIG['LT_DEVKEY']}" class="form-control" placeholder="${_('optional, for book covers') | h}">
+                      <input type="text" id="lt_devkey" name="lt_devkey" value="${CONFIG['LT_DEVKEY']}" class="form-control" placeholder="${_('optional') | h}">
                       <span class="input-group-btn"><button class="btn btn-default" type="button" id="test_lt_devkey">${_('Test')}</button></span>
                     </div>
-                    <span class="help-block">${_('LibraryThing gives covers of books the other sources have none for. The key is free with a LibraryThing account.')}</span>
+                    <span class="help-block">${_('Covers from LibraryThing no longer need this key. It works for the thingISBN and thingTitle lookups of LibraryThing, and is free with a LibraryThing account.')}</span>
                     <span class="help-block help-keep">${_('Get your developer key at')} <a href="https://www.librarything.com/developer/tokens" target="_blank" rel="noopener noreferrer">librarything.com/developer/tokens</a></span>
                   </div>
                 </fieldset>

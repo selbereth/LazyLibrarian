@@ -9677,20 +9677,18 @@ class WebInterface:
             return "Fail: invalid characters in key"
         if not key:
             return "Fail: no developer key entered"
-        # the same cover request images.py makes, for a book LibraryThing surely has a cover of (Dune);
-        # a bad key gets no image, or only a blank 1x1 placeholder
-        url = '/'.join([CONFIG['LT_URL'], f"devkey/{key}/large/isbn/0441013597"])
+        # LibraryThing no longer serves covers by devkey; the token now works for thingISBN, which lists the
+        # ISBNs of the other editions of a book (Dune). A bad token gets <error>Token issue: ...</error>
+        url = '/'.join([CONFIG['LT_URL'], f"api/{key}/thingISBN/0441013597"])
         try:
             r = requests.get(url, headers={'User-Agent': 'LazyLibrarian'}, timeout=15)
         except requests.RequestException as e:
             return f"Fail: {type(e).__name__}: {str(e)[:150]}"
-        ctype = r.headers.get('Content-Type', '')
-        if r.status_code == 200 and ctype.startswith('image/') and len(r.content) > 1000:
-            return "Pass: LibraryThing returned a cover with the key"
-        if r.status_code == 200 and ctype.startswith('image/'):
-            return "Fail: LibraryThing returned a blank image, the key is probably not valid"
-        if r.status_code in (401, 403):
-            return f"Fail: status {r.status_code}, LibraryThing refused the key"
+        match = re.search(r'<error[^>]*>([^<]*)</error>', r.text)
+        if match:
+            return f"Fail: {match.group(1).strip()}"
+        if r.status_code == 200 and '<isbn' in r.text:
+            return "Pass: LibraryThing accepted the key"
         return f"Fail: status {r.status_code}"
 
     @cherrypy.expose
