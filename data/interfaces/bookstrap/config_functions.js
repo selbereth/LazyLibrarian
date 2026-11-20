@@ -609,6 +609,9 @@
         }
         keyTest('#test_gb_api', 'gb_api', 'test_gbapi', ${_js('Test GoogleBooks Key')});
         keyTest('#test_cv_apikey', 'cv_apikey', 'test_cvapi', ${_js('Test ComicVine Key')});
+        keyTest('#test_gr_api', 'gr_api', 'test_grapi', ${_js('Test Goodreads Key')});
+        keyTest('#test_lt_devkey', 'lt_devkey', 'test_ltapi', ${_js('Test LibraryThing Key')});
+        keyTest('#test_ms_trans_id', 'ms_trans_id', 'test_msapi', ${_js('Test Microsoft Azure Key')});
 
         $('#test_grauth').click(function () {
             let gr_api = $.trim($("#gr_api").val());

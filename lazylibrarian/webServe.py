@@ -9568,6 +9568,84 @@ class WebInterface:
 
     @cherrypy.expose
     @require_auth()
+    def test_grapi(self, **kwargs):
+        """ Try a GoodReads search with the key as typed in the UI (not saved) """
+        cherrypy.response.headers['Cache-Control'] = "max-age=0,no-cache,no-store"
+        thread_name("WEBSERVER")
+        key = kwargs.get('gr_api', '').strip()
+        if not self.validate_param("goodreads api", key, ['<', '>', '=', '&', ' '], None):
+            return "Fail: invalid characters in key"
+        if not key:
+            return "Fail: no API key entered"
+        url = '/'.join([CONFIG['GR_URL'], 'search/index.xml'])
+        try:
+            r = requests.get(url, params={'q': 'dune', 'key': key},
+                             headers={'User-Agent': 'LazyLibrarian'}, timeout=15)
+        except requests.RequestException as e:
+            return f"Fail: {type(e).__name__}: {str(e)[:150]}"
+        if r.status_code == 200 and '<GoodreadsResponse' in r.text:
+            return "Pass: GoodReads accepted the key"
+        if r.status_code in (401, 403):
+            return f"Fail: status {r.status_code}, GoodReads refused the key"
+        return f"Fail: status {r.status_code}"
+
+    @cherrypy.expose
+    @require_auth()
+    def test_ltapi(self, **kwargs):
+        """ Try a LibraryThing request with the developer key as typed in the UI (not saved) """
+        cherrypy.response.headers['Cache-Control'] = "max-age=0,no-cache,no-store"
+        thread_name("WEBSERVER")
+        key = kwargs.get('lt_devkey', '').strip()
+        if not self.validate_param("librarything devkey", key, ['<', '>', '=', '&', ' ', '/'], None):
+            return "Fail: invalid characters in key"
+        if not key:
+            return "Fail: no developer key entered"
+        # the same cover request images.py makes, for a book LibraryThing surely has a cover of (Dune);
+        # a bad key gets no image, or only a blank 1x1 placeholder
+        url = '/'.join([CONFIG['LT_URL'], f"devkey/{key}/large/isbn/0441013597"])
+        try:
+            r = requests.get(url, headers={'User-Agent': 'LazyLibrarian'}, timeout=15)
+        except requests.RequestException as e:
+            return f"Fail: {type(e).__name__}: {str(e)[:150]}"
+        ctype = r.headers.get('Content-Type', '')
+        if r.status_code == 200 and ctype.startswith('image/') and len(r.content) > 1000:
+            return "Pass: LibraryThing returned a cover with the key"
+        if r.status_code == 200 and ctype.startswith('image/'):
+            return "Fail: LibraryThing returned a blank image, the key is probably not valid"
+        if r.status_code in (401, 403):
+            return f"Fail: status {r.status_code}, LibraryThing refused the key"
+        return f"Fail: status {r.status_code}"
+
+    @cherrypy.expose
+    @require_auth()
+    def test_msapi(self, **kwargs):
+        """ Try a Microsoft Azure Translator language detection with the key as typed in the UI (not saved) """
+        cherrypy.response.headers['Cache-Control'] = "max-age=0,no-cache,no-store"
+        thread_name("WEBSERVER")
+        key = kwargs.get('ms_trans_id', '').strip()
+        if not self.validate_param("azure key", key, ['<', '>', '=', '&', ' '], None):
+            return "Fail: invalid characters in key"
+        if not key:
+            return "Fail: no API key entered"
+        # the same request bookwork.detect_language_ms makes
+        url = 'https://api.cognitive.microsofttranslator.com/detect'
+        headers = {'Ocp-Apim-Subscription-Key': key, 'Ocp-Apim-Subscription-Region': 'global',
+                   'Content-type': 'application/json'}
+        try:
+            r = requests.post(url, params={'api-version': '3.0'}, headers=headers,
+                              json=[{'text': 'The quick brown fox jumps over the lazy dog'}], timeout=15)
+            res = r.json()
+        except requests.RequestException as e:
+            return f"Fail: {type(e).__name__}: {str(e)[:150]}"
+        except ValueError:
+            return f"Fail: status {r.status_code}, unexpected answer"
+        if r.status_code == 200 and isinstance(res, list) and res and res[0].get('language'):
+            return f"Pass: Microsoft Azure accepted the key (detected '{res[0]['language']}')"
+        err = res.get('error', {}).get('message', '') if isinstance(res, dict) else ''
+        return f"Fail: status {r.status_code} {err}".strip()
+
+    @cherrypy.expose
+    @require_auth()
     def test_grauth(self, **kwargs):
         cherrypy.response.headers['Cache-Control'] = "max-age=0,no-cache,no-store"
         thread_name("WEBSERVER")
