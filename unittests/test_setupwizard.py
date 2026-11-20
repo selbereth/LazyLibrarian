@@ -281,3 +281,22 @@ class SetupWizardTest(LLTestCaseWithConfigandDIRS):
         self.assertTrue(should_autoopen(self.config))
         setupwizard.dismiss(self.config)
         self.assertFalse(should_autoopen(self.config))
+
+    def test_dutch_wizard_offers_kb(self):
+        sources = next(step for step in presets_for('NL', config=self.config) if any(
+            row['key'] == 'BOOK_API' for row in step['rows']))
+        row = next(row for row in sources['rows'] if row['key'] == 'KB_API')
+        self.assertTrue(row['proposed'])
+
+    def test_new_source_news(self):
+        self.config.set_bool('KB_API', False)
+        self.config.set_csv('IMP_PREFLANG', 'en, eng, English')
+        self.assertIsNone(setupwizard.new_source_news('en', self.config))
+        # the interface language, or a preferred book language
+        self.assertEqual(setupwizard.new_source_news('nl', self.config)['key'], 'KB_API')
+        self.assertEqual(setupwizard.new_source_news('nl_BE', self.config)['lang'], 'nl')
+        self.config.set_csv('IMP_PREFLANG', 'en, Dutch')
+        self.assertEqual(setupwizard.new_source_news('', self.config)['key'], 'KB_API')
+        # nothing to tell once it is on
+        self.config.set_bool('KB_API', True)
+        self.assertIsNone(setupwizard.new_source_news('nl', self.config))

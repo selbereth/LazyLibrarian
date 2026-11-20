@@ -717,6 +717,7 @@
                     hc_selected = ''
                     dnb_selected = ''
                     bn_selected = ''
+                    kb_selected = ''
                     dbk_selected = ''
                     ran_selected = ''
                     if CONFIG['BOOK_API'] == "GoodReads":
@@ -731,6 +732,8 @@
                         dnb_selected = 'selected="selected"'
                     if CONFIG['BOOK_API'] == "BN":
                         bn_selected = 'selected="selected"'
+                    if CONFIG['BOOK_API'] == "KB":
+                        kb_selected = 'selected="selected"'
                     if CONFIG['BOOK_API'] == "DBK":
                         dbk_selected = 'selected="selected"'
                     if CONFIG['BOOK_API'] == "RanobeDB":
@@ -752,6 +755,9 @@
                       %endif
                       %if CONFIG['BN_API']:
                         <option value = "BN" ${bn_selected}>Biblioteka Narodowa</option>
+                      %endif
+                      %if CONFIG['KB_API']:
+                        <option value = "KB" ${kb_selected}>Koninklijke Bibliotheek</option>
                       %endif
                       %if CONFIG['DBK_API']:
                         <option value = "DBK" ${dbk_selected}>Databáze knih</option>
@@ -824,6 +830,16 @@
                     <label for="bn_api">
                       <input type="checkbox" id="bn_api" name="bn_api" value="1" ${checked} />
                       ${_('Enable Biblioteka Narodowa (National Library of Poland) api for book information')}
+                    </label>
+                  </div>
+                  </fieldset>
+                  <fieldset id="kb_options">
+                  <label class="control-label">${_('Koninklijke Bibliotheek API:')}</label>
+                  <div class="checkbox">
+                    <% checked = 'checked="checked"' if CONFIG['KB_API'] else '' %>
+                    <label for="kb_api">
+                      <input type="checkbox" id="kb_api" name="kb_api" value="1" ${checked} />
+                      ${_('Enable Koninklijke Bibliotheek (National Library of the Netherlands) api for book information')}
                     </label>
                   </div>
                   </fieldset>

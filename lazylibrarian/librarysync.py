@@ -259,6 +259,8 @@ def get_book_info(fname):
                             res['dnb_id'] = txt
                         elif attrib[k] == 'BN':
                             res['bn_id'] = txt
+                        elif attrib[k] == 'KB':
+                            res['kb_id'] = txt
                         elif attrib[k].upper() == 'DATABAZEKNIH':
                             res['dbk_id'] = txt
                         elif attrib[k] == 'RANOBEDB':

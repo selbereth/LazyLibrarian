@@ -178,6 +178,8 @@ def create_opf(dest_path, data_row, global_name=None, overwrite=False):
         scheme = "OpenLibrary"
     elif re.match(r"^b\d{12,}$", bookid):
         scheme = "BN"
+    elif re.match(r"^KB\d+[\dX]$", bookid):
+        scheme = "KB"
     else:
         scheme = "GoogleBooks"
 

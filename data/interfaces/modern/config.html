@@ -896,6 +896,7 @@
     var FLAGS = {
       de: '<rect width="30" height="7" fill="#000"/><rect y="6.67" width="30" height="6.67" fill="#D00"/><rect y="13.33" width="30" height="6.67" fill="#FFCE00"/>',
       pl: '<rect width="30" height="10" fill="#fff"/><rect y="10" width="30" height="10" fill="#DC143C"/>',
+      nl: '<rect width="30" height="7" fill="#AE1C28"/><rect y="6.67" width="30" height="6.67" fill="#fff"/><rect y="13.33" width="30" height="6.67" fill="#21468B"/>',
       cz: '<rect width="30" height="10" fill="#fff"/><rect y="10" width="30" height="10" fill="#D7141A"/><path d="M0 0L15 10L0 20z" fill="#11457E"/>',
       sk: '<rect width="30" height="7" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0B4EA2"/><rect y="13.33" width="30" height="6.67" fill="#EE1C25"/>' +
           '<path d="M6.2 4.2h9v6.2q0 4.6-4.5 6.6q-4.5-2-4.5-6.6z" fill="#EE1C25" stroke="#fff" stroke-width=".7"/>' +
@@ -904,6 +905,7 @@
     };
     var LIBFLAGS = {dnb_api: [['de'], ${_js('Recommended for books in German')}],
                     bn_api: [['pl'], ${_js('Recommended for books in Polish')}],
+                    kb_api: [['nl'], ${_js('Recommended for books in Dutch')}],
                     dbk_api: [['cz', 'sk'], ${_js('Recommended for books in Czech and Slovak')}],
                     // sources for one kind of book: an icon of that kind
                     audnexus: [['fa-headphones'], ${_js('For audiobooks')}],
@@ -1024,7 +1026,7 @@
     }
     // the info source switches and API keys are saved at once and the page reloads (the list of primary sources
     // depends on them); they are no unsaved change, and the reload keeps the place on the page
-    var IMMEDIATE = ['ol_api', 'dnb_api', 'bn_api', 'dbk_api', 'ran_api', 'hc_api', 'gr_api', 'gb_api', 'book_api'];
+    var IMMEDIATE = ['ol_api', 'dnb_api', 'bn_api', 'kb_api', 'dbk_api', 'ran_api', 'hc_api', 'gr_api', 'gb_api', 'book_api'];
     window.addEventListener('pagehide', function () {
       try { sessionStorage.setItem('llc-scroll', JSON.stringify({y: window.scrollY, t: Date.now()})); } catch (e) {}
     });
@@ -1746,7 +1748,7 @@
         var groups = [
           [${_js('Book Databases')}, [box('ol_options'), box('ol_use_dump', '.checkbox'), box('ol_dump_options')]
             .concat(named(box('hc_api', '.checkbox')), [box('hc_options'), box('hcsync_options'), box('gb_options'), box('gr_options')])],
-          [${_js('National Libraries')}, [box('dnb_options'), box('bn_options'), box('dbk_options')]],
+          [${_js('National Libraries')}, [box('dnb_options'), box('bn_options'), box('kb_options'), box('dbk_options')]],
           [${_js('Audiobooks, Comics and Light Novels')}, named(box('audnexus', '.checkbox'))
             .concat(named(box('cv_apikey', '.form-group')), [box('cv_websearch', '.checkbox'), box('ran_options')])],
           [${_js('Covers')}, [box('lt_devkey', '.form-group')]]

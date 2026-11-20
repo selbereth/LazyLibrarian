@@ -1117,6 +1117,14 @@
             });
         });
 
+        $('#kb_api').on('click', function() {
+            let status = $("#kb_api").prop("checked") ? 'True' : ''
+            $.get('kb_api_changed', {'status': status},
+            function(data) {
+                location.reload();
+            });
+        });
+
         $('#dbk_api').on('click', function() {
             let status = $("#dbk_api").prop("checked") ? 'True' : ''
             $.get('dbk_api_changed', {'status': status},

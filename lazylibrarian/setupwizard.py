@@ -36,7 +36,7 @@ LANGUAGES = {
     'fr': {'date': '$d/$m/$Y', 'sernum': 'Tome $SerNum -$$'},
     'es': {'date': '$d/$m/$Y', 'sernum': 'Libro $SerNum -$$'},
     'it': {'date': '$d/$m/$Y', 'sernum': 'Libro $SerNum -$$'},
-    'nl': {'date': '$d-$m-$Y', 'sernum': 'Deel $SerNum -$$'},
+    'nl': {'date': '$d-$m-$Y', 'sernum': 'Deel $SerNum -$$', 'source': 'KB_API'},
     'ru': {'date': '$d.$m.$Y', 'sernum': 'Книга $SerNum -$$'},
     'et': {'date': '$d.$m.$Y', 'sernum': 'Raamat $SerNum -$$'},
     'en': {'date': '$d/$m/$Y'},
@@ -66,12 +66,17 @@ COUNTRIES = {
 LANGUAGE_COUNTRY = {'sk': 'SK', 'cs': 'CZ', 'de': 'DE', 'pl': 'PL', 'fr': 'FR', 'es': 'ES', 'it': 'IT',
                     'nl': 'NL', 'ru': 'RU', 'et': 'EE', 'en': 'GB'}
 
-BOOK_APIS = ['OpenLibrary', 'GoodReads', 'GoogleBooks', 'HardCover', 'DNB', 'BN', 'DBK', 'RanobeDB']
+BOOK_APIS = ['OpenLibrary', 'GoodReads', 'GoogleBooks', 'HardCover', 'DNB', 'BN', 'KB', 'DBK', 'RanobeDB']
 SOURCE_HELP = {
     'DBK_API': N_('Czech and Slovak book database (databazeknih.cz)'),
     'DNB_API': N_('German National Library (Deutsche Nationalbibliothek)'),
     'BN_API': N_('National Library of Poland (Biblioteka Narodowa)'),
+    'KB_API': N_('National Library of the Netherlands (Koninklijke Bibliotheek)'),
 }
+# Book information sources added in a recent update. Existing installs are told about one once, when the
+# user's interface language or a preferred book language is a language it is the source for (LANGUAGES).
+# New installs get it from the wizard
+NEW_SOURCES = ('KB_API',)
 # Providers the wizard can switch on: key, label, help. Hosts and logins are set on the Providers tab.
 SEARCH_PROVIDERS = wizard_providers() + [
     ('ABB', N_('AudioBookBay'), N_('AudioBooks by torrent, needs a torrent client.')),
@@ -87,6 +92,26 @@ TAB_KEYS = [('EBOOK_TAB', N_('eBooks')), ('AUDIO_TAB', N_('AudioBooks')), ('MAG_
             ('COMIC_TAB', N_('Comics')), ('SERIES_TAB', N_('Series'))]
 FOLDER_KEYS = [('EBOOK_DIR', N_('eBook library folder')), ('AUDIO_DIR', N_('AudioBook library folder')),
                ('DOWNLOAD_DIR', N_('Download folder'))]
+
+
+def new_source_news(ui_lang: str = '', config=None) -> dict | None:
+    """ A new book information source to tell this user about: {'key', 'lang', 'name'} for the first
+        source in NEW_SOURCES that is switched off and is the source for the interface language ui_lang
+        or one of the preferred book languages (IMP_PREFLANG), else None """
+    config = _config(config)
+    preflang = {itm.lower() for itm in _split(config['IMP_PREFLANG'])}
+    ui_primary = (ui_lang or '').lower().replace('-', '_').split('_')[0]
+    for key in NEW_SOURCES:
+        if config.get_bool(key):
+            continue
+        for lang, prof in LANGUAGES.items():
+            if prof.get('source') != key:
+                continue
+            if lang == ui_primary or preflang & {code.lower() for code in _book_codes(lang)}:
+                # the language as a translatable name, eg N_('Dutch')
+                language = next((name for name, codes in BOOK_LANGUAGES if lang in codes), lang)
+                return {'key': key, 'lang': lang, 'language': language, 'name': SOURCE_HELP.get(key, key)}
+    return None
 
 
 def _config(config):
@@ -429,7 +454,8 @@ def _all_keys() -> frozenset:
 
 WIZARD_KEYS = _all_keys()
 _KIND = {'UI_LANGUAGE': 'choice', 'BOOK_API': 'choice', 'HTTP_LOOK': 'choice', 'GB_COUNTRY': 'choice',
-         'DBK_API': 'bool', 'DNB_API': 'bool', 'BN_API': 'bool', MONTH_LANGUAGE: 'months', LIBGEN: 'bool'}
+         'DBK_API': 'bool', 'DNB_API': 'bool', 'BN_API': 'bool', 'KB_API': 'bool',
+         MONTH_LANGUAGE: 'months', LIBGEN: 'bool'}
 _KIND.update({key: 'bool' for key, _label in TAB_KEYS})
 _KIND.update({key: 'bool' for key, _label, _help in SEARCH_PROVIDERS})
 _BOOL_STRINGS = {'1': True, 'true': True, '0': False, 'false': False, '': False}

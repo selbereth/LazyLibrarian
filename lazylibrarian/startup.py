@@ -33,7 +33,7 @@ import requests
 import urllib3
 
 import lazylibrarian
-from lazylibrarian import bn, database, dbk, dnb, gb, gr, hc, ol, ran, versioncheck
+from lazylibrarian import bn, database, dbk, dnb, gb, gr, hc, kb, ol, ran, versioncheck
 from lazylibrarian.blockhandler import BLOCKHANDLER
 from lazylibrarian.cache import fetch_url, init_hex_caches
 from lazylibrarian.cleanup import UNBUNDLER
@@ -374,6 +374,11 @@ class StartupLazyLibrarian:
                        'author_link': None, 'author_about': None,
                        'link_template': 'https://katalogi.bn.org.pl/discovery/search?query=any,contains,{}'
                                         '&vid=48OMNIS_NLOP:48OMNIS_NLOP'},
+                'KB': {'src': 'KB', 'author_key': 'authorid', 'book_key': 'kb_id', 'enabled': 'KB_API',
+                       'api': kb.KB, 'has_subs': 1,
+                       'author_link': None, 'author_about': None,
+                       # book ids are the KB record number (PPN) with a 'KB' prefix
+                       'link_template': 'https://webggc.oclc.org/cbs/DB=2.37/PPN?PPN={}', 'id_prefix': 'KB'},
                 'DBK': {'src': 'DBK', 'author_key': 'dbk_id', 'book_key': 'dbk_id', 'enabled': 'DBK_API',
                         'api': dbk.DBK, 'has_subs': 1,
                         'author_link': 'dbk_link', 'author_about': 'dbk_about',
