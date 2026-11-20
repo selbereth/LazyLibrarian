@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: LazyLibrarian VERSION\n"
 "Report-Msgid-Bugs-To: "
 "https://gitlab.com/LazyLibrarian/LazyLibrarian/-/issues\n"
-"POT-Creation-Date: 2026-11-20 19:06+0000\n"
+"POT-Creation-Date: 2026-11-20 19:56+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -41,14 +41,14 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:110
 #: data/interfaces/bookstrap/searchresults.html:15
 #: data/interfaces/bookstrap/series.html:44
-#: data/interfaces/modern/books.html:133 data/interfaces/modern/comics.html:133
+#: data/interfaces/modern/books.html:151 data/interfaces/modern/comics.html:133
 #: data/interfaces/modern/comics.html:178
 #: data/interfaces/modern/editbook.html:67
 #: data/interfaces/modern/issues.html:139
 #: data/interfaces/modern/issues.html:152
 #: data/interfaces/modern/magazines.html:143
 #: data/interfaces/modern/magazines.html:188
-#: data/interfaces/modern/modern_base.html:1108
+#: data/interfaces/modern/modern_base.html:1107
 msgid "Search"
 msgstr ""
 
@@ -58,7 +58,7 @@ msgstr ""
 #: data/interfaces/bookstrap/comics.html:13
 #: data/interfaces/bookstrap/issues.html:11
 #: data/interfaces/bookstrap/magazines.html:13
-#: data/interfaces/modern/books.html:219 data/interfaces/modern/comics.html:134
+#: data/interfaces/modern/books.html:254 data/interfaces/modern/comics.html:134
 #: data/interfaces/modern/issues.html:140
 #: data/interfaces/modern/magazines.html:144
 msgid "Run Post-Processor"
@@ -121,7 +121,7 @@ msgstr ""
 #: data/interfaces/bookstrap/config.html:4071
 #: data/interfaces/modern/author.html:217
 #: data/interfaces/modern/book_detail.html:83
-#: data/interfaces/modern/books.html:137
+#: data/interfaces/modern/books.html:155
 #: data/interfaces/modern/config.html:1836 lazylibrarian/setupwizard.py:624
 msgid "Language"
 msgstr ""
@@ -147,8 +147,8 @@ msgstr ""
 #: data/interfaces/bookstrap/series.html:75
 #: data/interfaces/bookstrap/series.html:251
 #: data/interfaces/modern/author.html:222
-#: data/interfaces/modern/author.html:379 data/interfaces/modern/books.html:142
-#: data/interfaces/modern/books.html:335 data/interfaces/modern/issues.html:116
+#: data/interfaces/modern/author.html:379 data/interfaces/modern/books.html:160
+#: data/interfaces/modern/books.html:427 data/interfaces/modern/issues.html:116
 #: data/interfaces/modern/manualsearch.html:71
 #: data/interfaces/modern/members.html:132
 #: data/interfaces/modern/series.html:82 lazylibrarian/i18n.py:401
@@ -161,7 +161,7 @@ msgstr ""
 #: data/interfaces/bookstrap/comics.html:52
 #: data/interfaces/bookstrap/issues.html:35
 #: data/interfaces/bookstrap/magazines.html:55
-#: data/interfaces/modern/books.html:333 data/interfaces/modern/comics.html:153
+#: data/interfaces/modern/books.html:425 data/interfaces/modern/comics.html:153
 #: data/interfaces/modern/issues.html:167
 #: data/interfaces/modern/magazines.html:164
 msgid "Libraryscan in progress ..."
@@ -343,11 +343,10 @@ msgstr ""
 #: data/interfaces/bookstrap/searchresults.html:48
 #: data/interfaces/bookstrap/series.html:91
 #: data/interfaces/bookstrap/series.html:110
-#: data/interfaces/modern/books.html:167 data/interfaces/modern/books.html:338
+#: data/interfaces/modern/books.html:185 data/interfaces/modern/books.html:430
 #: data/interfaces/modern/config.html:1835
 #: data/interfaces/modern/editauthor.html:82
 #: data/interfaces/modern/history.html:96
-#: data/interfaces/modern/managebooks.html:76
 #: data/interfaces/modern/members.html:144
 #: data/interfaces/modern/searchresults.html:141
 #: data/interfaces/modern/series.html:119
@@ -378,8 +377,8 @@ msgstr ""
 #: data/interfaces/bookstrap/members.html:92
 #: data/interfaces/bookstrap/members.html:108
 #: data/interfaces/bookstrap/searchresults.html:49
-#: data/interfaces/modern/author.html:246 data/interfaces/modern/books.html:168
-#: data/interfaces/modern/books.html:338
+#: data/interfaces/modern/author.html:246 data/interfaces/modern/books.html:186
+#: data/interfaces/modern/books.html:430
 #: data/interfaces/modern/comicresults.html:55
 #: data/interfaces/modern/comics.html:78
 #: data/interfaces/modern/config.html:1835
@@ -387,7 +386,6 @@ msgstr ""
 #: data/interfaces/modern/editmag.html:43
 #: data/interfaces/modern/history.html:58
 #: data/interfaces/modern/magazines.html:85
-#: data/interfaces/modern/managebooks.html:77
 #: data/interfaces/modern/manageissues.html:68
 #: data/interfaces/modern/manualsearch.html:68
 #: data/interfaces/modern/searchresults.html:140
@@ -411,7 +409,7 @@ msgstr ""
 #: data/interfaces/bookstrap/series.html:92
 #: data/interfaces/modern/author.html:153
 #: data/interfaces/modern/author_detail.html:139
-#: data/interfaces/modern/books.html:338
+#: data/interfaces/modern/books.html:430
 #: data/interfaces/modern/editbook.html:138
 #: data/interfaces/modern/editseries.html:49
 #: data/interfaces/modern/members.html:81
@@ -433,7 +431,7 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:129
 #: data/interfaces/bookstrap/managebooks.html:567
 #: data/interfaces/bookstrap/searchresults.html:51
-#: data/interfaces/modern/author.html:375 data/interfaces/modern/books.html:335
+#: data/interfaces/modern/author.html:375 data/interfaces/modern/books.html:427
 #: data/interfaces/modern/searchresults.html:143
 #: data/interfaces/modern/searchresults.html:247
 msgid "Rating"
@@ -450,8 +448,8 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:106
 #: data/interfaces/bookstrap/managebooks.html:130
 #: data/interfaces/bookstrap/searchresults.html:50
-#: data/interfaces/modern/author.html:245 data/interfaces/modern/books.html:170
-#: data/interfaces/modern/managebooks.html:78
+#: data/interfaces/modern/author.html:245 data/interfaces/modern/books.html:188
+#: data/interfaces/modern/books.html:437
 #: data/interfaces/modern/searchresults.html:142
 #: data/interfaces/modern/searchresults.html:247
 msgid "Released"
@@ -475,7 +473,7 @@ msgstr ""
 #: data/interfaces/bookstrap/magazines.html:113
 #: data/interfaces/modern/author.html:247
 #: data/interfaces/modern/book_detail.html:92
-#: data/interfaces/modern/books.html:169 data/interfaces/modern/comics.html:80
+#: data/interfaces/modern/books.html:187 data/interfaces/modern/comics.html:80
 #: data/interfaces/modern/index.html:94 data/interfaces/modern/issues.html:224
 #: data/interfaces/modern/magazines.html:87
 msgid "Added"
@@ -504,8 +502,7 @@ msgstr ""
 #: data/interfaces/bookstrap/series.html:113
 #: data/interfaces/modern/author.html:143
 #: data/interfaces/modern/author_detail.html:129
-#: data/interfaces/modern/books.html:156 data/interfaces/modern/books.html:192
-#: data/interfaces/modern/managebooks.html:65
+#: data/interfaces/modern/books.html:174 data/interfaces/modern/books.html:216
 #: data/interfaces/modern/manageissues.html:52
 #: data/interfaces/modern/series.html:107
 #: data/interfaces/modern/series.html:121
@@ -537,8 +534,7 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:589
 #: data/interfaces/bookstrap/members.html:198
 #: data/interfaces/bookstrap/searchresults.html:238
-#: data/interfaces/modern/author.html:337 data/interfaces/modern/books.html:306
-#: data/interfaces/modern/managebooks.html:193
+#: data/interfaces/modern/author.html:337 data/interfaces/modern/books.html:373
 #: data/interfaces/modern/members.html:208
 #: data/interfaces/modern/searchresults.html:246
 msgid "No books found"
@@ -596,7 +592,7 @@ msgstr[1] ""
 #: data/interfaces/modern/author.html:348
 #: data/interfaces/modern/author_detail.html:341
 #: data/interfaces/modern/editseries.html:96
-#: data/interfaces/modern/modern_base.html:695
+#: data/interfaces/modern/modern_base.html:694
 #: data/interfaces/modern/users.html:228
 msgid "Yes"
 msgstr ""
@@ -621,7 +617,7 @@ msgstr ""
 #: data/interfaces/modern/author_detail.html:340
 #: data/interfaces/modern/editauthor.html:243
 #: data/interfaces/modern/editseries.html:95
-#: data/interfaces/modern/modern_base.html:694
+#: data/interfaces/modern/modern_base.html:693
 #: data/interfaces/modern/users.html:227
 msgid "No"
 msgstr ""
@@ -640,8 +636,8 @@ msgstr ""
 #: data/interfaces/bookstrap/members.html:219
 #: data/interfaces/bookstrap/searchresults.html:266
 #: data/interfaces/bookstrap/series.html:290
+#: data/interfaces/modern/books.html:390
 #: data/interfaces/modern/editmag.html:102
-#: data/interfaces/modern/managebooks.html:205
 #: data/interfaces/modern/searchresults.html:218
 msgid "Processing..."
 msgstr ""
@@ -720,7 +716,7 @@ msgstr ""
 #: data/interfaces/modern/config.html:397
 #: data/interfaces/modern/config.html:1249
 #: data/interfaces/modern/editmag.html:103
-#: data/interfaces/modern/modern_base.html:826
+#: data/interfaces/modern/modern_base.html:825
 #: data/interfaces/modern/searchresults.html:226
 msgid "OK"
 msgstr ""
@@ -835,6 +831,7 @@ msgstr ""
 #: data/interfaces/bookstrap/users.html:262
 #: data/interfaces/bookstrap/users.html:293
 #: data/interfaces/bookstrap/users.html:328
+#: data/interfaces/modern/books.html:387 data/interfaces/modern/books.html:397
 #: data/interfaces/modern/choosetype.html:60
 #: data/interfaces/modern/comics.html:196
 #: data/interfaces/modern/config.html:397
@@ -843,12 +840,10 @@ msgstr ""
 #: data/interfaces/modern/history.html:154 data/interfaces/modern/login.html:52
 #: data/interfaces/modern/login.html:68
 #: data/interfaces/modern/magazines.html:206
-#: data/interfaces/modern/managebooks.html:202
-#: data/interfaces/modern/managebooks.html:212
-#: data/interfaces/modern/modern_base.html:569
-#: data/interfaces/modern/modern_base.html:683
-#: data/interfaces/modern/modern_base.html:900
-#: data/interfaces/modern/modern_base.html:1087
+#: data/interfaces/modern/modern_base.html:568
+#: data/interfaces/modern/modern_base.html:682
+#: data/interfaces/modern/modern_base.html:899
+#: data/interfaces/modern/modern_base.html:1086
 #: data/interfaces/modern/profile.html:126
 #: data/interfaces/modern/profile.html:130
 #: data/interfaces/modern/response.html:18
@@ -1068,7 +1063,7 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:17
 #: data/interfaces/modern/author.html:86
 #: data/interfaces/modern/author_detail.html:95
-#: data/interfaces/modern/managebooks.html:146
+#: data/interfaces/modern/books.html:275
 msgid "Calibre Sync"
 msgstr ""
 
@@ -1215,8 +1210,7 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:165
 #: data/interfaces/bookstrap/members.html:80
 #: data/interfaces/bookstrap/series.html:130
-#: data/interfaces/modern/books.html:198
-#: data/interfaces/modern/managebooks.html:41
+#: data/interfaces/modern/books.html:231
 msgid "Unread"
 msgstr ""
 
@@ -1226,9 +1220,7 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:166
 #: data/interfaces/bookstrap/members.html:81
 #: data/interfaces/bookstrap/series.html:131
-#: data/interfaces/modern/books.html:199
-#: data/interfaces/modern/managebooks.html:35
-#: data/interfaces/modern/managebooks.html:41
+#: data/interfaces/modern/books.html:232 data/interfaces/modern/books.html:418
 msgid "Read"
 msgstr ""
 
@@ -1238,9 +1230,7 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:167
 #: data/interfaces/bookstrap/members.html:82
 #: data/interfaces/bookstrap/series.html:132
-#: data/interfaces/modern/books.html:200
-#: data/interfaces/modern/managebooks.html:35
-#: data/interfaces/modern/managebooks.html:41
+#: data/interfaces/modern/books.html:233 data/interfaces/modern/books.html:418
 msgid "To Read"
 msgstr ""
 
@@ -1250,9 +1240,7 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:168
 #: data/interfaces/bookstrap/members.html:83
 #: data/interfaces/bookstrap/series.html:133
-#: data/interfaces/modern/books.html:201
-#: data/interfaces/modern/managebooks.html:35
-#: data/interfaces/modern/managebooks.html:41
+#: data/interfaces/modern/books.html:234 data/interfaces/modern/books.html:418
 msgid "Reading"
 msgstr ""
 
@@ -1262,9 +1250,7 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:169
 #: data/interfaces/bookstrap/members.html:84
 #: data/interfaces/bookstrap/series.html:134
-#: data/interfaces/modern/books.html:202
-#: data/interfaces/modern/managebooks.html:35
-#: data/interfaces/modern/managebooks.html:41
+#: data/interfaces/modern/books.html:235 data/interfaces/modern/books.html:418
 msgid "Abandoned"
 msgstr ""
 
@@ -1283,7 +1269,7 @@ msgstr ""
 #: data/interfaces/bookstrap/books.html:216
 #: data/interfaces/bookstrap/books.html:225
 #: data/interfaces/bookstrap/books.html:232
-#: data/interfaces/modern/books.html:290 data/interfaces/modern/books.html:297
+#: data/interfaces/modern/books.html:357 data/interfaces/modern/books.html:364
 msgid "Request"
 msgstr ""
 
@@ -1522,7 +1508,7 @@ msgstr ""
 
 #: data/interfaces/bookstrap/base.html:32
 #: data/interfaces/bookstrap/config.html:89
-#: data/interfaces/modern/modern_base.html:120
+#: data/interfaces/modern/modern_base.html:119
 #: data/interfaces/modern/users.html:50
 msgid "Automatic (browser language)"
 msgstr ""
@@ -1530,7 +1516,7 @@ msgstr ""
 #: data/interfaces/bookstrap/base.html:32
 #: data/interfaces/bookstrap/users.html:77
 #: data/interfaces/bookstrap/users.html:81
-#: data/interfaces/modern/modern_base.html:120
+#: data/interfaces/modern/modern_base.html:119
 #: data/interfaces/modern/profile.html:24 data/interfaces/modern/users.html:45
 #: data/interfaces/modern/users.html:50 data/interfaces/modern/users.html:53
 #: data/interfaces/modern/users.html:263
@@ -1583,7 +1569,7 @@ msgid "Last"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:179
-#: data/interfaces/modern/modern_base.html:619
+#: data/interfaces/modern/modern_base.html:618
 msgid "Clear"
 msgstr ""
 
@@ -1615,11 +1601,10 @@ msgid "Detailed"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:231
-#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:336
+#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:428
 #: data/interfaces/modern/comics.html:94 data/interfaces/modern/index.html:108
 #: data/interfaces/modern/issues.html:102
 #: data/interfaces/modern/magazines.html:100
-#: data/interfaces/modern/managebooks.html:232
 #: data/interfaces/modern/members.html:111
 #: data/interfaces/modern/series.html:133
 msgid "Compact"
@@ -1630,11 +1615,10 @@ msgid "Grid"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:232
-#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:336
+#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:428
 #: data/interfaces/modern/comics.html:97 data/interfaces/modern/index.html:111
 #: data/interfaces/modern/issues.html:105
 #: data/interfaces/modern/magazines.html:103
-#: data/interfaces/modern/managebooks.html:232
 #: data/interfaces/modern/members.html:114
 #: data/interfaces/modern/series.html:136
 msgid "List"
@@ -1645,7 +1629,7 @@ msgid "View:"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:404
-#: data/interfaces/modern/modern_base.html:452
+#: data/interfaces/modern/modern_base.html:451
 msgid "Toggle navigation"
 msgstr ""
 
@@ -1663,7 +1647,7 @@ msgstr ""
 #: data/interfaces/bookstrap/config.html:226
 #: data/interfaces/modern/config.html:1100
 #: data/interfaces/modern/modern_base.html:16 lazylibrarian/setupwizard.py:92
-#: lazylibrarian/webServe.py:3769
+#: lazylibrarian/webServe.py:3772
 msgid "eBooks"
 msgstr ""
 
@@ -1677,7 +1661,7 @@ msgstr ""
 #: data/interfaces/bookstrap/config.html:226
 #: data/interfaces/modern/config.html:1100
 #: data/interfaces/modern/modern_base.html:20 lazylibrarian/setupwizard.py:92
-#: lazylibrarian/webServe.py:3746
+#: lazylibrarian/webServe.py:3747
 msgid "AudioBooks"
 msgstr ""
 
@@ -1691,7 +1675,7 @@ msgstr ""
 #: data/interfaces/bookstrap/config.html:2978
 #: data/interfaces/modern/config.html:1101
 #: data/interfaces/modern/modern_base.html:22 lazylibrarian/setupwizard.py:92
-#: lazylibrarian/webServe.py:6967
+#: lazylibrarian/webServe.py:6972
 msgid "Magazines"
 msgstr ""
 
@@ -1701,62 +1685,61 @@ msgstr ""
 #: data/interfaces/bookstrap/config.html:3001
 #: data/interfaces/modern/config.html:1101
 #: data/interfaces/modern/modern_base.html:24 lazylibrarian/setupwizard.py:93
-#: lazylibrarian/webServe.py:6257 lazylibrarian/webServe.py:6618
+#: lazylibrarian/webServe.py:6262 lazylibrarian/webServe.py:6623
 msgid "Comics"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:471
 #: data/interfaces/bookstrap/base.html:473
-#: data/interfaces/modern/modern_base.html:26
 msgid "Manage"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:477
 #: data/interfaces/bookstrap/config.html:226
-#: data/interfaces/modern/modern_base.html:28
-#: data/interfaces/modern/modern_base.html:641 lazylibrarian/webServe.py:8699
+#: data/interfaces/modern/modern_base.html:27
+#: data/interfaces/modern/modern_base.html:640 lazylibrarian/webServe.py:8704
 msgid "History"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:480
 #: data/interfaces/bookstrap/config.html:226
 #: data/interfaces/bookstrap/config.html:331
-#: data/interfaces/modern/modern_base.html:30
+#: data/interfaces/modern/modern_base.html:29
 msgid "Logs"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:483
-#: data/interfaces/modern/modern_base.html:522
+#: data/interfaces/modern/modern_base.html:521
 msgid "Config"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:486
 #: data/interfaces/bookstrap/base.html:487
 #: data/interfaces/bookstrap/base.html:717
-#: data/interfaces/modern/modern_base.html:71
-#: data/interfaces/modern/modern_base.html:505 lazylibrarian/webServe.py:8260
+#: data/interfaces/modern/modern_base.html:70
+#: data/interfaces/modern/modern_base.html:504 lazylibrarian/webServe.py:8265
 msgid "What's new"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:494
 #: data/interfaces/bookstrap/base.html:496
-#: data/interfaces/modern/modern_base.html:528
-#: data/interfaces/modern/modern_base.html:530
+#: data/interfaces/modern/modern_base.html:527
+#: data/interfaces/modern/modern_base.html:529
 msgid "Help"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:498
 #: data/interfaces/bookstrap/config.html:4472
 #: data/interfaces/bookstrap/whatsnew.html:28
-#: data/interfaces/modern/modern_base.html:532
+#: data/interfaces/modern/modern_base.html:531
 #: data/interfaces/modern/whatsnew.html:96
 msgid "Report an issue"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:503
 #: data/interfaces/bookstrap/base.html:504
-#: data/interfaces/modern/modern_base.html:469
-#: data/interfaces/modern/modern_base.html:473 lazylibrarian/setupwizard.py:357
+#: data/interfaces/modern/modern_base.html:468
+#: data/interfaces/modern/modern_base.html:472 lazylibrarian/setupwizard.py:357
 msgid "Interface language"
 msgstr ""
 
@@ -1777,27 +1760,27 @@ msgstr ""
 #: data/interfaces/bookstrap/base.html:522
 #: data/interfaces/bookstrap/config.html:551
 #: data/interfaces/bookstrap/config.html:634
-#: data/interfaces/modern/modern_base.html:537
+#: data/interfaces/modern/modern_base.html:536
 msgid "User"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:525
-#: data/interfaces/modern/modern_base.html:540
+#: data/interfaces/modern/modern_base.html:539
 msgid "Logout"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:542
-#: data/interfaces/modern/modern_base.html:552
+#: data/interfaces/modern/modern_base.html:551
 msgid "Go to top"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:548
-#: data/interfaces/modern/modern_base.html:38
+#: data/interfaces/modern/modern_base.html:37
 msgid "LazyLibrarian Telemetry"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:549
-#: data/interfaces/modern/modern_base.html:39
+#: data/interfaces/modern/modern_base.html:38
 msgid ""
 "LazyLibrarian has the ability to send basic information about the "
 "installation, how it is configured, and how it is used to a server. This "
@@ -1807,8 +1790,8 @@ msgstr ""
 
 #: data/interfaces/bookstrap/base.html:550
 #: data/interfaces/bookstrap/base.html:752
-#: data/interfaces/modern/modern_base.html:42
-#: data/interfaces/modern/modern_base.html:81
+#: data/interfaces/modern/modern_base.html:41
+#: data/interfaces/modern/modern_base.html:80
 msgid "Turn on"
 msgstr ""
 
@@ -1822,39 +1805,39 @@ msgid "Ask me again later"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:551
-#: data/interfaces/modern/modern_base.html:42
+#: data/interfaces/modern/modern_base.html:41
 msgid "Maybe Later"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:554
-#: data/interfaces/modern/modern_base.html:64
+#: data/interfaces/modern/modern_base.html:63
 msgid "LazyLibrarian Update"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:556
-#: data/interfaces/modern/modern_base.html:47
+#: data/interfaces/modern/modern_base.html:46
 msgid "You are running an unknown version of lazylibrarian"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:558
-#: data/interfaces/modern/modern_base.html:49
+#: data/interfaces/modern/modern_base.html:48
 msgid "You are running an unknown version via source install"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:561
-#: data/interfaces/modern/modern_base.html:52
+#: data/interfaces/modern/modern_base.html:51
 msgid "Unable to get the latest version from git"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:563
-#: data/interfaces/modern/modern_base.html:54
+#: data/interfaces/modern/modern_base.html:53
 msgid ""
 "Running a local updated version. Push changes to git or rollback to "
 "Master release"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:566
-#: data/interfaces/modern/modern_base.html:56
+#: data/interfaces/modern/modern_base.html:55
 #, python-format
 msgid "New version available. You are one commit behind."
 msgid_plural "New version available. You are %(count)d commits behind."
@@ -1862,7 +1845,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: data/interfaces/bookstrap/base.html:570
-#: data/interfaces/modern/modern_base.html:65
+#: data/interfaces/modern/modern_base.html:64
 msgid "Manual update is required"
 msgstr ""
 
@@ -1872,7 +1855,7 @@ msgstr ""
 
 #: data/interfaces/bookstrap/base.html:574
 #: data/interfaces/bookstrap/profile.html:84
-#: data/interfaces/modern/modern_base.html:62
+#: data/interfaces/modern/modern_base.html:61
 #: data/interfaces/modern/profile.html:117
 msgid "Update"
 msgstr ""
@@ -1882,12 +1865,12 @@ msgid "Ignore the update message for 24 hours"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:581
-#: data/interfaces/modern/modern_base.html:63
+#: data/interfaces/modern/modern_base.html:62
 msgid "Ignore"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:618
-#: data/interfaces/modern/modern_base.html:100
+#: data/interfaces/modern/modern_base.html:99
 #, python-format
 msgid ""
 "LazyLibrarian is only %(percent)s%% translated into %(language)s. You can"
@@ -1895,7 +1878,7 @@ msgid ""
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:622
-#: data/interfaces/modern/modern_base.html:104
+#: data/interfaces/modern/modern_base.html:103
 #, python-format
 msgid ""
 "LazyLibrarian is not available in %(language)s yet. You can help "
@@ -1903,19 +1886,19 @@ msgid ""
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:629
-#: data/interfaces/modern/modern_base.html:109
+#: data/interfaces/modern/modern_base.html:108
 msgid "Help translate"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:630
 #: data/interfaces/bookstrap/base.html:753
-#: data/interfaces/modern/modern_base.html:82
-#: data/interfaces/modern/modern_base.html:110
+#: data/interfaces/modern/modern_base.html:81
+#: data/interfaces/modern/modern_base.html:109
 msgid "No thanks"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:633
-#: data/interfaces/modern/modern_base.html:107
+#: data/interfaces/modern/modern_base.html:106
 msgid "Translate LazyLibrarian"
 msgstr ""
 
@@ -1924,7 +1907,7 @@ msgstr ""
 #: data/interfaces/modern/author.html:374
 #: data/interfaces/modern/author_detail.html:361
 #: data/interfaces/modern/book_detail.html:280
-#: data/interfaces/modern/books.html:335 data/interfaces/modern/comics.html:225
+#: data/interfaces/modern/books.html:427 data/interfaces/modern/comics.html:225
 #: data/interfaces/modern/dlresult.html:48
 #: data/interfaces/modern/editauthor.html:243
 #: data/interfaces/modern/editbook.html:245
@@ -1935,12 +1918,11 @@ msgstr ""
 #: data/interfaces/modern/index.html:235 data/interfaces/modern/issues.html:225
 #: data/interfaces/modern/login.html:78 data/interfaces/modern/logs.html:111
 #: data/interfaces/modern/magazines.html:235
-#: data/interfaces/modern/managebooks.html:234
 #: data/interfaces/modern/manageissues.html:128
 #: data/interfaces/modern/members.html:226
-#: data/interfaces/modern/modern_base.html:392
-#: data/interfaces/modern/modern_base.html:886
-#: data/interfaces/modern/modern_base.html:900
+#: data/interfaces/modern/modern_base.html:391
+#: data/interfaces/modern/modern_base.html:885
+#: data/interfaces/modern/modern_base.html:899
 #: data/interfaces/modern/profile.html:146
 #: data/interfaces/modern/register.html:53
 #: data/interfaces/modern/searchresults.html:245
@@ -1970,7 +1952,7 @@ msgid "Not now"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:713
-#: data/interfaces/modern/modern_base.html:69
+#: data/interfaces/modern/modern_base.html:68
 #, python-format
 msgid "One change since you last looked:"
 msgid_plural "%(count)d changes since you last looked:"
@@ -1978,17 +1960,17 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: data/interfaces/bookstrap/base.html:718
-#: data/interfaces/modern/modern_base.html:71
+#: data/interfaces/modern/modern_base.html:70
 msgid "Dismiss"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:721
-#: data/interfaces/modern/modern_base.html:68
+#: data/interfaces/modern/modern_base.html:67
 msgid "LazyLibrarian updated"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:746
-#: data/interfaces/modern/modern_base.html:78
+#: data/interfaces/modern/modern_base.html:77
 #, python-format
 msgid ""
 "LazyLibrarian can now get book information from the %(name)s. Recommended"
@@ -1998,18 +1980,18 @@ msgstr ""
 #: data/interfaces/bookstrap/base.html:748
 #: data/interfaces/bookstrap/config.html:2302
 #: data/interfaces/bookstrap/config.html:3714
-#: data/interfaces/modern/modern_base.html:80 lazylibrarian/setupwizard.py:179
+#: data/interfaces/modern/modern_base.html:79 lazylibrarian/setupwizard.py:179
 #: lazylibrarian/setupwizard.py:182
 msgid "name"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:748
-#: data/interfaces/modern/modern_base.html:80
+#: data/interfaces/modern/modern_base.html:79
 msgid "language"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:756
-#: data/interfaces/modern/modern_base.html:76
+#: data/interfaces/modern/modern_base.html:75
 msgid "New book information source"
 msgstr ""
 
@@ -2020,7 +2002,7 @@ msgid "Check Version"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:828
-#: data/interfaces/modern/modern_base.html:692
+#: data/interfaces/modern/modern_base.html:691
 msgid "Are you sure you want to logout?"
 msgstr ""
 
@@ -2133,7 +2115,7 @@ msgid "Snatched"
 msgstr ""
 
 #: data/interfaces/bookstrap/books.html:310
-#: data/interfaces/modern/books.html:344
+#: data/interfaces/modern/books.html:436
 #, python-format
 msgid "Are you sure you want to permanently delete the selected book?"
 msgid_plural "Are you sure you want to permanently delete the %(count)s selected books?"
@@ -2181,11 +2163,10 @@ msgstr ""
 #: data/interfaces/bookstrap/issues.html:74
 #: data/interfaces/bookstrap/magazines.html:92
 #: data/interfaces/bookstrap/magazines.html:116
-#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:332
+#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:424
 #: data/interfaces/modern/comics.html:224 data/interfaces/modern/index.html:234
 #: data/interfaces/modern/issues.html:224
 #: data/interfaces/modern/magazines.html:234
-#: data/interfaces/modern/managebooks.html:233
 #: data/interfaces/modern/members.html:225
 #: data/interfaces/modern/searchresults.html:245
 #: data/interfaces/modern/series.html:246
@@ -2449,7 +2430,7 @@ msgid "Downloaders"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:65
-#: data/interfaces/modern/modern_base.html:502
+#: data/interfaces/modern/modern_base.html:501
 msgid "Providers"
 msgstr ""
 
@@ -2458,7 +2439,7 @@ msgid "Processing"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:67
-#: data/interfaces/modern/modern_base.html:647
+#: data/interfaces/modern/modern_base.html:646
 msgid "Notifications"
 msgstr ""
 
@@ -6423,7 +6404,7 @@ msgid "The free tier (F0) is enough for language detection."
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:4136
-#: data/interfaces/modern/modern_base.html:1064
+#: data/interfaces/modern/modern_base.html:1063
 msgid "Language Maintenance:"
 msgstr ""
 
@@ -6829,7 +6810,7 @@ msgstr ""
 msgid "Updated: %(date)s"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4467 lazylibrarian/webServe.py:8192
+#: data/interfaces/bookstrap/config.html:4467 lazylibrarian/webServe.py:8197
 #, python-format
 msgid "Branch: %(branch)s"
 msgstr ""
@@ -6929,7 +6910,7 @@ msgid "%(name)s Connection"
 msgstr ""
 
 #: data/interfaces/bookstrap/config_functions.js:370
-#: data/interfaces/modern/modern_base.html:390
+#: data/interfaces/modern/modern_base.html:389
 #, python-format
 msgid ""
 "Running: checked %(checked)s of %(total)s (%(updated)s updated, "
@@ -6937,7 +6918,7 @@ msgid ""
 msgstr ""
 
 #: data/interfaces/bookstrap/config_functions.js:375
-#: data/interfaces/modern/modern_base.html:391
+#: data/interfaces/modern/modern_base.html:390
 #, python-format
 msgid "Done: checked %(total)s, %(updated)s updated, %(restored)s restored"
 msgstr ""
@@ -6947,7 +6928,7 @@ msgid "Refresh Book Languages"
 msgstr ""
 
 #: data/interfaces/bookstrap/config_functions.js:386
-#: data/interfaces/modern/modern_base.html:389
+#: data/interfaces/modern/modern_base.html:388
 msgid ""
 "Re-evaluate languages across candidate books in the database using title,"
 " description, and smart language heuristics. This fixes short-title false"
@@ -7710,7 +7691,7 @@ msgstr ""
 
 #: data/interfaces/bookstrap/history.html:179
 #: data/interfaces/modern/history.html:118
-#: data/interfaces/modern/modern_base.html:639
+#: data/interfaces/modern/modern_base.html:638
 msgid "No history found"
 msgstr ""
 
@@ -7736,13 +7717,13 @@ msgstr ""
 #: data/interfaces/bookstrap/index.html:39
 #: data/interfaces/bookstrap/searchresults.html:17
 #: data/interfaces/bookstrap/series.html:46
-#: data/interfaces/modern/modern_base.html:1098
+#: data/interfaces/modern/modern_base.html:1097
 #: data/interfaces/modern/searchresults.html:123
 msgid "Title / Author / ISBN"
 msgstr ""
 
 #: data/interfaces/bookstrap/index.html:41
-#: data/interfaces/modern/modern_base.html:1096
+#: data/interfaces/modern/modern_base.html:1095
 msgid "Search for author/book"
 msgstr ""
 
@@ -7774,7 +7755,7 @@ msgstr ""
 #: data/interfaces/bookstrap/index.html:101
 #: data/interfaces/bookstrap/index.html:121
 #: data/interfaces/modern/index.html:96
-#: data/interfaces/modern/modern_base.html:486
+#: data/interfaces/modern/modern_base.html:485
 msgid "Downloaded"
 msgstr ""
 
@@ -7828,7 +7809,7 @@ msgstr ""
 #: data/interfaces/bookstrap/issues.html:14
 #: data/interfaces/bookstrap/magazines.html:16
 #: data/interfaces/modern/issues.html:150
-#: data/interfaces/modern/magazines.html:141 lazylibrarian/webServe.py:7469
+#: data/interfaces/modern/magazines.html:141 lazylibrarian/webServe.py:7474
 msgid "Past Issues"
 msgstr ""
 
@@ -8051,47 +8032,47 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: data/interfaces/bookstrap/managebooks.html:13
-#: data/interfaces/modern/managebooks.html:125
+#: data/interfaces/modern/books.html:260
 msgid "Import eBooks"
 msgstr ""
 
 #: data/interfaces/bookstrap/managebooks.html:14
-#: data/interfaces/modern/managebooks.html:126
+#: data/interfaces/modern/books.html:261
 msgid "Include eBooks"
 msgstr ""
 
 #: data/interfaces/bookstrap/managebooks.html:20
-#: data/interfaces/modern/managebooks.html:128
+#: data/interfaces/modern/books.html:260
 msgid "Import AudioBooks"
 msgstr ""
 
 #: data/interfaces/bookstrap/managebooks.html:21
-#: data/interfaces/modern/managebooks.html:129
+#: data/interfaces/modern/books.html:261
 msgid "Include AudioBooks"
 msgstr ""
 
 #: data/interfaces/bookstrap/managebooks.html:23
-#: data/interfaces/modern/managebooks.html:131
+#: data/interfaces/modern/books.html:262
 msgid "WishLists"
 msgstr ""
 
 #: data/interfaces/bookstrap/managebooks.html:25
-#: data/interfaces/modern/managebooks.html:134
+#: data/interfaces/modern/books.html:263
 msgid "Import CSV"
 msgstr ""
 
 #: data/interfaces/bookstrap/managebooks.html:27
-#: data/interfaces/modern/managebooks.html:135
+#: data/interfaces/modern/books.html:264
 msgid "Export CSV"
 msgstr ""
 
 #: data/interfaces/bookstrap/managebooks.html:30
-#: data/interfaces/modern/managebooks.html:140
+#: data/interfaces/modern/books.html:269
 msgid "Goodreads Sync"
 msgstr ""
 
 #: data/interfaces/bookstrap/managebooks.html:34
-#: data/interfaces/modern/managebooks.html:143
+#: data/interfaces/modern/books.html:272
 msgid "HardCover Sync"
 msgstr ""
 
@@ -8107,8 +8088,7 @@ msgstr ""
 
 #: data/interfaces/bookstrap/managebooks.html:107
 #: data/interfaces/bookstrap/managebooks.html:131
-#: data/interfaces/modern/managebooks.html:79
-#: data/interfaces/modern/managebooks.html:233
+#: data/interfaces/modern/books.html:437
 msgid "Listed"
 msgstr ""
 
@@ -8118,8 +8098,7 @@ msgid "Delay"
 msgstr ""
 
 #: data/interfaces/bookstrap/managebooks.html:135
-#: data/interfaces/modern/managebooks.html:80
-#: data/interfaces/modern/managebooks.html:233
+#: data/interfaces/modern/books.html:190 data/interfaces/modern/books.html:437
 msgid "Last Search"
 msgstr ""
 
@@ -8128,17 +8107,17 @@ msgid "both Wanted"
 msgstr ""
 
 #: data/interfaces/bookstrap/managebooks.html:172
-#: data/interfaces/modern/managebooks.html:43
+#: data/interfaces/modern/books.html:227
 msgid "No Delay"
 msgstr ""
 
 #: data/interfaces/bookstrap/managebooks.html:208
-#: data/interfaces/modern/managebooks.html:237
+#: data/interfaces/modern/books.html:440
 msgid "CSV Export Result"
 msgstr ""
 
 #: data/interfaces/bookstrap/managebooks.html:225
-#: data/interfaces/modern/managebooks.html:238
+#: data/interfaces/modern/books.html:441
 msgid "Goodreads Sync Result"
 msgstr ""
 
@@ -8157,12 +8136,12 @@ msgid "HardCover Multi-User Sync Confirmation Required"
 msgstr ""
 
 #: data/interfaces/bookstrap/managebooks.html:258
-#: data/interfaces/modern/managebooks.html:235
+#: data/interfaces/modern/books.html:438
 msgid "HardCover Sync Confirmation Required"
 msgstr ""
 
 #: data/interfaces/bookstrap/managebooks.html:267
-#: data/interfaces/modern/managebooks.html:236
+#: data/interfaces/modern/books.html:439
 msgid "Ignore Updates"
 msgstr ""
 
@@ -8176,7 +8155,7 @@ msgid "Proceed with All Users"
 msgstr ""
 
 #: data/interfaces/bookstrap/managebooks.html:280
-#: data/interfaces/modern/managebooks.html:236
+#: data/interfaces/modern/books.html:439
 msgid "Proceed"
 msgstr ""
 
@@ -8189,7 +8168,7 @@ msgid "Current User"
 msgstr ""
 
 #: data/interfaces/bookstrap/managebooks.html:401
-#: data/interfaces/modern/managebooks.html:235
+#: data/interfaces/modern/books.html:438
 msgid "HardCover Sync Result"
 msgstr ""
 
@@ -8227,12 +8206,12 @@ msgid "HardCover Multi-User Sync Complete"
 msgstr ""
 
 #: data/interfaces/bookstrap/managebooks.html:488
-#: data/interfaces/modern/managebooks.html:238
+#: data/interfaces/modern/books.html:441
 msgid "Calibre Sync Result"
 msgstr ""
 
 #: data/interfaces/bookstrap/managebooks.html:503
-#: data/interfaces/modern/managebooks.html:237
+#: data/interfaces/modern/books.html:440
 msgid "CSV Import Info"
 msgstr ""
 
@@ -8285,8 +8264,8 @@ msgstr ""
 #: data/interfaces/bookstrap/members.html:61
 #: data/interfaces/modern/author.html:375
 #: data/interfaces/modern/book_detail.html:61
+#: data/interfaces/modern/books.html:218
 #: data/interfaces/modern/history.html:177
-#: data/interfaces/modern/managebooks.html:105
 #: data/interfaces/modern/members.html:122 lazylibrarian/i18n.py:404
 #: lazylibrarian/notifiers/__init__.py:78
 msgid "eBook"
@@ -8297,8 +8276,8 @@ msgstr ""
 #: data/interfaces/modern/author.html:375
 #: data/interfaces/modern/book_detail.html:61
 #: data/interfaces/modern/book_detail.html:135
+#: data/interfaces/modern/books.html:219
 #: data/interfaces/modern/history.html:177
-#: data/interfaces/modern/managebooks.html:106
 #: data/interfaces/modern/members.html:122 lazylibrarian/i18n.py:404
 #: lazylibrarian/notifiers/__init__.py:78
 msgid "AudioBook"
@@ -8320,7 +8299,7 @@ msgstr ""
 msgid "as"
 msgstr ""
 
-#: data/interfaces/bookstrap/members.html:136 lazylibrarian/webServe.py:4085
+#: data/interfaces/bookstrap/members.html:136 lazylibrarian/webServe.py:4090
 msgid "Manual"
 msgstr ""
 
@@ -8444,9 +8423,9 @@ msgstr ""
 #: data/interfaces/modern/comicresults.html:76
 #: data/interfaces/modern/comics.html:124
 #: data/interfaces/modern/magazines.html:133
-#: data/interfaces/modern/modern_base.html:1077
-#: data/interfaces/modern/modern_base.html:1086
-#: data/interfaces/modern/modern_base.html:1106
+#: data/interfaces/modern/modern_base.html:1076
+#: data/interfaces/modern/modern_base.html:1085
+#: data/interfaces/modern/modern_base.html:1105
 msgid "Add"
 msgstr ""
 
@@ -8658,8 +8637,8 @@ msgid "Logins"
 msgstr ""
 
 #: data/interfaces/bookstrap/users.html:109
-#: data/interfaces/modern/modern_base.html:483
-#: data/interfaces/modern/modern_base.html:567
+#: data/interfaces/modern/modern_base.html:482
+#: data/interfaces/modern/modern_base.html:566
 #: data/interfaces/modern/users.html:179
 msgid "Downloads"
 msgstr ""
@@ -8762,11 +8741,10 @@ msgstr ""
 #: data/interfaces/modern/author.html:164
 #: data/interfaces/modern/author_detail.html:150
 #: data/interfaces/modern/book_detail.html:169
-#: data/interfaces/modern/books.html:215 data/interfaces/modern/comics.html:128
+#: data/interfaces/modern/books.html:250 data/interfaces/modern/comics.html:128
 #: data/interfaces/modern/history.html:68 data/interfaces/modern/index.html:140
 #: data/interfaces/modern/issues.html:133 data/interfaces/modern/logs.html:69
 #: data/interfaces/modern/magazines.html:137
-#: data/interfaces/modern/managebooks.html:122
 #: data/interfaces/modern/members.html:141
 #: data/interfaces/modern/series.html:165
 msgid "More"
@@ -8801,21 +8779,18 @@ msgstr ""
 
 #: data/interfaces/modern/author.html:213
 #: data/interfaces/modern/editseries.html:70
-#: data/interfaces/modern/managebooks.html:54
 msgid "Filter books"
 msgstr ""
 
 #: data/interfaces/modern/author.html:240
-#: data/interfaces/modern/managebooks.html:60
 msgid "Switch to"
 msgstr ""
 
-#: data/interfaces/modern/author.html:244 data/interfaces/modern/books.html:166
+#: data/interfaces/modern/author.html:244 data/interfaces/modern/books.html:184
 #: data/interfaces/modern/comicresults.html:53
 #: data/interfaces/modern/comics.html:77 data/interfaces/modern/history.html:55
 #: data/interfaces/modern/index.html:92 data/interfaces/modern/issues.html:87
 #: data/interfaces/modern/magazines.html:84
-#: data/interfaces/modern/managebooks.html:75
 #: data/interfaces/modern/manageissues.html:67
 #: data/interfaces/modern/manualsearch.html:63
 #: data/interfaces/modern/searchresults.html:138
@@ -8823,7 +8798,7 @@ msgstr ""
 msgid "Sort"
 msgstr ""
 
-#: data/interfaces/modern/author.html:328 data/interfaces/modern/books.html:288
+#: data/interfaces/modern/author.html:328 data/interfaces/modern/books.html:355
 #: data/interfaces/modern/members.html:202
 msgid "Search now"
 msgstr ""
@@ -8838,14 +8813,13 @@ msgstr ""
 msgid "Show less"
 msgstr ""
 
-#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:332
+#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:424
 #: data/interfaces/modern/comics.html:224
 #: data/interfaces/modern/editauthor.html:243
 #: data/interfaces/modern/history.html:172
 #: data/interfaces/modern/index.html:234 data/interfaces/modern/issues.html:224
 #: data/interfaces/modern/logs.html:111
 #: data/interfaces/modern/magazines.html:234
-#: data/interfaces/modern/managebooks.html:233
 #: data/interfaces/modern/manageissues.html:129
 #: data/interfaces/modern/members.html:225
 #: data/interfaces/modern/searchresults.html:245
@@ -8853,13 +8827,12 @@ msgstr ""
 msgid "Done"
 msgstr ""
 
-#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:332
+#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:424
 #: data/interfaces/modern/comics.html:224
 #: data/interfaces/modern/history.html:171
 #: data/interfaces/modern/index.html:234 data/interfaces/modern/issues.html:224
 #: data/interfaces/modern/logs.html:111
 #: data/interfaces/modern/magazines.html:234
-#: data/interfaces/modern/managebooks.html:233
 #: data/interfaces/modern/manageissues.html:128
 #: data/interfaces/modern/series.html:246
 msgid "That is all"
@@ -8867,44 +8840,40 @@ msgstr ""
 
 #: data/interfaces/modern/author.html:374
 #: data/interfaces/modern/book_detail.html:279
-#: data/interfaces/modern/books.html:334 data/interfaces/modern/comics.html:226
+#: data/interfaces/modern/books.html:426 data/interfaces/modern/comics.html:226
 #: data/interfaces/modern/magazines.html:236
 #: data/interfaces/modern/members.html:226
 msgid "Searching..."
 msgstr ""
 
-#: data/interfaces/modern/author.html:374 data/interfaces/modern/books.html:334
-#: data/interfaces/modern/managebooks.html:234
+#: data/interfaces/modern/author.html:374 data/interfaces/modern/books.html:426
 #: data/interfaces/modern/members.html:225
 msgid "Select at least one book first"
 msgstr ""
 
-#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:174
+#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:195
 #: data/interfaces/modern/comics.html:86 data/interfaces/modern/index.html:100
 #: data/interfaces/modern/issues.html:94
 #: data/interfaces/modern/magazines.html:92
-#: data/interfaces/modern/managebooks.html:84
 #: data/interfaces/modern/members.html:103
 #: data/interfaces/modern/series.html:125
 msgid "View"
 msgstr ""
 
-#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:336
+#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:428
 #: data/interfaces/modern/comics.html:91
 #: data/interfaces/modern/config.html:1756
 #: data/interfaces/modern/issues.html:99
 #: data/interfaces/modern/magazines.html:97
-#: data/interfaces/modern/managebooks.html:232
 #: data/interfaces/modern/members.html:108
 #: data/interfaces/modern/series.html:130
 msgid "Covers"
 msgstr ""
 
-#: data/interfaces/modern/author.html:377 data/interfaces/modern/books.html:341
+#: data/interfaces/modern/author.html:377 data/interfaces/modern/books.html:433
 #: data/interfaces/modern/comics.html:227 data/interfaces/modern/index.html:237
 #: data/interfaces/modern/issues.html:227
 #: data/interfaces/modern/magazines.html:237
-#: data/interfaces/modern/managebooks.html:239
 #: data/interfaces/modern/manageissues.html:130
 #: data/interfaces/modern/members.html:227
 #: data/interfaces/modern/searchresults.html:251
@@ -8915,8 +8884,7 @@ msgid_plural "%(count)s selected"
 msgstr[0] ""
 msgstr[1] ""
 
-#: data/interfaces/modern/author.html:378 data/interfaces/modern/books.html:343
-#: data/interfaces/modern/managebooks.html:240
+#: data/interfaces/modern/author.html:378 data/interfaces/modern/books.html:435
 #: data/interfaces/modern/members.html:228
 #, python-format
 msgid "%(count)s book"
@@ -8924,7 +8892,7 @@ msgid_plural "%(count)s books"
 msgstr[0] ""
 msgstr[1] ""
 
-#: data/interfaces/modern/author.html:379 data/interfaces/modern/books.html:342
+#: data/interfaces/modern/author.html:379 data/interfaces/modern/books.html:434
 #, python-format
 msgid "%(count)s language"
 msgid_plural "%(count)s languages"
@@ -8932,12 +8900,12 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: data/interfaces/modern/book_detail.html:62
-#: data/interfaces/modern/books.html:280
+#: data/interfaces/modern/books.html:347
 msgid "Open eBook"
 msgstr ""
 
 #: data/interfaces/modern/book_detail.html:62
-#: data/interfaces/modern/books.html:280
+#: data/interfaces/modern/books.html:347
 msgid "Open AudioBook"
 msgstr ""
 
@@ -8989,70 +8957,75 @@ msgid "Update book from the web"
 msgstr ""
 
 #: data/interfaces/modern/book_detail.html:202
-#: data/interfaces/modern/modern_base.html:385 lazylibrarian/webServe.py:4118
+#: data/interfaces/modern/modern_base.html:384 lazylibrarian/webServe.py:4123
 msgid "Found, but not downloaded"
 msgstr ""
 
-#: data/interfaces/modern/books.html:205 data/interfaces/modern/comics.html:112
+#: data/interfaces/modern/books.html:207
+#: data/interfaces/modern/manageissues.html:74
+msgid "Select all"
+msgstr ""
+
+#: data/interfaces/modern/books.html:239 data/interfaces/modern/comics.html:112
 #: data/interfaces/modern/index.html:125 data/interfaces/modern/issues.html:125
 #: data/interfaces/modern/magazines.html:121
 msgid "Remove from library"
 msgstr ""
 
-#: data/interfaces/modern/books.html:206 data/interfaces/modern/comics.html:114
+#: data/interfaces/modern/books.html:240 data/interfaces/modern/comics.html:114
 #: data/interfaces/modern/index.html:127 data/interfaces/modern/issues.html:127
 #: data/interfaces/modern/magazines.html:123
 msgid "Delete from disk"
 msgstr ""
 
-#: data/interfaces/modern/books.html:218
+#: data/interfaces/modern/books.html:253
 msgid "Search wanted"
 msgstr ""
 
-#: data/interfaces/modern/books.html:220
+#: data/interfaces/modern/books.html:255
 msgid "Scan library folder"
 msgstr ""
 
-#: data/interfaces/modern/books.html:227
+#: data/interfaces/modern/books.html:282
 msgid ""
 "Books with several contributors (co-author, translator, editor...) can be"
 " listed once, under the main author, or once for each contributor"
 msgstr ""
 
-#: data/interfaces/modern/books.html:229
+#: data/interfaces/modern/books.html:284
 msgid "List book under every contributor"
 msgstr ""
 
-#: data/interfaces/modern/books.html:231
+#: data/interfaces/modern/books.html:286
 msgid "List book once, under main author"
 msgstr ""
 
-#: data/interfaces/modern/books.html:295
+#: data/interfaces/modern/books.html:362
 #: data/interfaces/modern/members.html:197
 msgid "Want"
 msgstr ""
 
-#: data/interfaces/modern/books.html:337
+#: data/interfaces/modern/books.html:429
 msgid "Search in:"
 msgstr ""
 
-#: data/interfaces/modern/books.html:337
+#: data/interfaces/modern/books.html:429
 msgid "Title, author and series"
 msgstr ""
 
-#: data/interfaces/modern/books.html:339
+#: data/interfaces/modern/books.html:431
 msgid "Title, author, series"
 msgstr ""
 
-#: data/interfaces/modern/books.html:339
+#: data/interfaces/modern/books.html:431
 msgid "Search titles"
 msgstr ""
 
-#: data/interfaces/modern/books.html:340
+#: data/interfaces/modern/books.html:432
 msgid "Search authors"
 msgstr ""
 
-#: data/interfaces/modern/books.html:340
+#: data/interfaces/modern/books.html:432
 msgid "Search series"
 msgstr ""
 
@@ -9176,7 +9149,7 @@ msgid "Basics"
 msgstr ""
 
 #: data/interfaces/modern/config.html:571
-#: data/interfaces/modern/modern_base.html:572
+#: data/interfaces/modern/modern_base.html:571
 msgid "Downloading"
 msgstr ""
 
@@ -9361,7 +9334,7 @@ msgid "Blocked"
 msgstr ""
 
 #: data/interfaces/modern/config.html:1249
-#: data/interfaces/modern/modern_base.html:826
+#: data/interfaces/modern/modern_base.html:825
 msgid "Unblock"
 msgstr ""
 
@@ -9370,13 +9343,13 @@ msgid "Other blocked sources"
 msgstr ""
 
 #: data/interfaces/modern/config.html:1250
-#: data/interfaces/modern/modern_base.html:826
+#: data/interfaces/modern/modern_base.html:825
 #, python-format
 msgid "Blocked for %(time)s"
 msgstr ""
 
 #: data/interfaces/modern/config.html:1251
-#: data/interfaces/modern/modern_base.html:828
+#: data/interfaces/modern/modern_base.html:827
 #, python-format
 msgid "%(count)s minute"
 msgid_plural "%(count)s minutes"
@@ -9384,7 +9357,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: data/interfaces/modern/config.html:1251
-#: data/interfaces/modern/modern_base.html:828
+#: data/interfaces/modern/modern_base.html:827
 #, python-format
 msgid "%(count)s hour"
 msgid_plural "%(count)s hours"
@@ -9551,13 +9524,13 @@ msgid "Oldest"
 msgstr ""
 
 #: data/interfaces/modern/history.html:75
-#: data/interfaces/modern/modern_base.html:577
+#: data/interfaces/modern/modern_base.html:576
 msgid "Stop all seeding"
 msgstr ""
 
 #: data/interfaces/modern/history.html:111
 #: data/interfaces/modern/history.html:144
-#: data/interfaces/modern/modern_base.html:608
+#: data/interfaces/modern/modern_base.html:607
 msgid "Stop seeding"
 msgstr ""
 
@@ -9757,11 +9730,6 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: data/interfaces/modern/managebooks.html:96
-#: data/interfaces/modern/manageissues.html:74
-msgid "Select all"
-msgstr ""
-
 #: data/interfaces/modern/manageissues.html:129
 msgid "Remove the selected issues from past issues?"
 msgstr ""
@@ -9791,82 +9759,82 @@ msgstr ""
 msgid "Update series from the web"
 msgstr ""
 
-#: data/interfaces/modern/modern_base.html:126
+#: data/interfaces/modern/modern_base.html:125
 msgid "Welcome to the new interface"
 msgstr ""
 
-#: data/interfaces/modern/modern_base.html:128
+#: data/interfaces/modern/modern_base.html:127
 msgid ""
 "This is the new LazyLibrarian interface, still in beta. Pages it does not"
 " have yet open in the classic one. You can go back to the classic "
 "interface at any time from the menu."
 msgstr ""
 
-#: data/interfaces/modern/modern_base.html:130
+#: data/interfaces/modern/modern_base.html:129
 msgid "Got it"
 msgstr ""
 
-#: data/interfaces/modern/modern_base.html:131
+#: data/interfaces/modern/modern_base.html:130
 msgid "Back to classic"
 msgstr ""
 
-#: data/interfaces/modern/modern_base.html:461
+#: data/interfaces/modern/modern_base.html:460
 msgid "Switch theme"
 msgstr ""
 
-#: data/interfaces/modern/modern_base.html:493
-#: data/interfaces/modern/modern_base.html:499
+#: data/interfaces/modern/modern_base.html:492
+#: data/interfaces/modern/modern_base.html:498
 msgid "Provider status"
 msgstr ""
 
-#: data/interfaces/modern/modern_base.html:525
+#: data/interfaces/modern/modern_base.html:524
 msgid "Classic interface"
 msgstr ""
 
-#: data/interfaces/modern/modern_base.html:614
+#: data/interfaces/modern/modern_base.html:613
 msgid "Nothing is downloading"
 msgstr ""
 
-#: data/interfaces/modern/modern_base.html:617
+#: data/interfaces/modern/modern_base.html:616
 msgid "Finished recently"
 msgstr ""
 
-#: data/interfaces/modern/modern_base.html:665
+#: data/interfaces/modern/modern_base.html:664
 #, python-format
 msgid "and %(count)s more"
 msgstr ""
 
-#: data/interfaces/modern/modern_base.html:708
+#: data/interfaces/modern/modern_base.html:707
 msgid "Download client not reachable"
 msgstr ""
 
-#: data/interfaces/modern/modern_base.html:827
+#: data/interfaces/modern/modern_base.html:826
 #, python-format
 msgid "%(count)s provider blocked"
 msgid_plural "%(count)s providers blocked"
 msgstr[0] ""
 msgstr[1] ""
 
-#: data/interfaces/modern/modern_base.html:901
+#: data/interfaces/modern/modern_base.html:900
 #, python-format
 msgid "%(count)s more notification"
 msgid_plural "%(count)s more notifications"
 msgstr[0] ""
 msgstr[1] ""
 
-#: data/interfaces/modern/modern_base.html:1086 lazylibrarian/webServe.py:2227
+#: data/interfaces/modern/modern_base.html:1085 lazylibrarian/webServe.py:2227
 msgid "Add series"
 msgstr ""
 
-#: data/interfaces/modern/modern_base.html:1091
+#: data/interfaces/modern/modern_base.html:1090
 msgid "Series ID or link"
 msgstr ""
 
-#: data/interfaces/modern/modern_base.html:1093
+#: data/interfaces/modern/modern_base.html:1092
 msgid "HC12345 / GR12345 / OL12345"
 msgstr ""
 
-#: data/interfaces/modern/modern_base.html:1094
+#: data/interfaces/modern/modern_base.html:1093
 msgid ""
 "A Hardcover, Goodreads or LibraryThing series ID, or a Goodreads or "
 "LibraryThing series link."
@@ -10900,7 +10868,7 @@ msgstr ""
 msgid "Redirected"
 msgstr ""
 
-#: lazylibrarian/webServe.py:882 lazylibrarian/webServe.py:6045
+#: lazylibrarian/webServe.py:882 lazylibrarian/webServe.py:6050
 msgid "Inactive Authors"
 msgstr ""
 
@@ -11060,7 +11028,7 @@ msgstr ""
 msgid "No email address registered"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1830 lazylibrarian/webServe.py:4395
+#: lazylibrarian/webServe.py:1830 lazylibrarian/webServe.py:4400
 msgid "No email address supplied"
 msgstr ""
 
@@ -11166,511 +11134,511 @@ msgstr ""
 msgid "%(library)s Search Results: \"%(query)s\""
 msgstr ""
 
-#: lazylibrarian/webServe.py:4348
+#: lazylibrarian/webServe.py:4353
 msgid "Request Error"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4387
+#: lazylibrarian/webServe.py:4392
 msgid "Message sent"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4388
+#: lazylibrarian/webServe.py:4393
 msgid "You will receive a reply by email"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4391
+#: lazylibrarian/webServe.py:4396
 msgid "Message not sent"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4392
+#: lazylibrarian/webServe.py:4397
 msgid "Please try again later"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4394
+#: lazylibrarian/webServe.py:4399
 msgid "Unable to send message"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4397
+#: lazylibrarian/webServe.py:4402
 msgid "Unknown user"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4400
+#: lazylibrarian/webServe.py:4405
 msgid "Nobody logged in?"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4713
+#: lazylibrarian/webServe.py:4718
 msgid "Please select which part to email"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4715
+#: lazylibrarian/webServe.py:4720
 msgid "Please select which part to download"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4771
+#: lazylibrarian/webServe.py:4776
 #, python-format
 msgid "Not available as %(type)s, only %(types)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4774 lazylibrarian/webServe.py:4805
+#: lazylibrarian/webServe.py:4779 lazylibrarian/webServe.py:4810
 msgid "Not Available"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4780
+#: lazylibrarian/webServe.py:4785
 msgid "Please select format to email"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4782
+#: lazylibrarian/webServe.py:4787
 msgid "Please select format to download"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4789
+#: lazylibrarian/webServe.py:4794
 msgid "Choose Type"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4803
+#: lazylibrarian/webServe.py:4808
 msgid "The file was not found in the library folder"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4839
+#: lazylibrarian/webServe.py:4844
 msgid "Edit Author"
 msgstr ""
 
-#: lazylibrarian/webServe.py:5324
+#: lazylibrarian/webServe.py:5329
 msgid "Edit Book"
 msgstr ""
 
-#: lazylibrarian/webServe.py:5658
+#: lazylibrarian/webServe.py:5663
 #, python-format
 msgid "Mark Results '%(action)s' completed."
 msgstr ""
 
-#: lazylibrarian/webServe.py:5887
+#: lazylibrarian/webServe.py:5892
 #, python-format
 msgid "Mark Books '%(action)s' completed."
 msgstr ""
 
-#: lazylibrarian/webServe.py:5938 lazylibrarian/webServe.py:5982
-#: lazylibrarian/webServe.py:6009 lazylibrarian/webServe.py:6091
-#: lazylibrarian/webServe.py:6116
+#: lazylibrarian/webServe.py:5943 lazylibrarian/webServe.py:5987
+#: lazylibrarian/webServe.py:6014 lazylibrarian/webServe.py:6096
+#: lazylibrarian/webServe.py:6121
 #, python-format
 msgid "%(title)s (Top %(count)s)"
 msgstr ""
 
-#: lazylibrarian/webServe.py:5995
+#: lazylibrarian/webServe.py:6000
 msgid "Recently Downloaded Books"
 msgstr ""
 
-#: lazylibrarian/webServe.py:5998
+#: lazylibrarian/webServe.py:6003
 msgid "Recently Added Books"
 msgstr ""
 
-#: lazylibrarian/webServe.py:6042
+#: lazylibrarian/webServe.py:6047
 msgid "Active/Wanted Authors"
 msgstr ""
 
-#: lazylibrarian/webServe.py:6087
+#: lazylibrarian/webServe.py:6092
 msgid "Recent AudioBooks"
 msgstr ""
 
-#: lazylibrarian/webServe.py:6158
+#: lazylibrarian/webServe.py:6163
 msgid "Edit Comic"
 msgstr ""
 
-#: lazylibrarian/webServe.py:6984
+#: lazylibrarian/webServe.py:6989
 #, python-format
 msgid "Rename Magazine %(title)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:7003
+#: lazylibrarian/webServe.py:7008
 msgid "Insufficient information, need Old and New Title"
 msgstr ""
 
-#: lazylibrarian/webServe.py:7005
+#: lazylibrarian/webServe.py:7010
 #, python-format
 msgid "Title for %(title)s unchanged"
 msgstr ""
 
-#: lazylibrarian/webServe.py:7009
+#: lazylibrarian/webServe.py:7014
 msgid "Invalid new title, unable to rename"
 msgstr ""
 
-#: lazylibrarian/webServe.py:7014
+#: lazylibrarian/webServe.py:7019
 #, python-format
 msgid "Title %(title)s already exists, unable to rename"
 msgstr ""
 
-#: lazylibrarian/webServe.py:7026
+#: lazylibrarian/webServe.py:7031
 #, python-format
 msgid "Renamed %(old)s to %(new)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:7071
+#: lazylibrarian/webServe.py:7076
 msgid "Rename completed."
 msgstr ""
 
-#: lazylibrarian/webServe.py:7203
+#: lazylibrarian/webServe.py:7208
 msgid "Edit Issue"
 msgstr ""
 
-#: lazylibrarian/webServe.py:7818 lazylibrarian/webServe.py:8063
+#: lazylibrarian/webServe.py:7823 lazylibrarian/webServe.py:8068
 #, python-format
 msgid "Operation '%(action)s' completed."
 msgstr ""
 
-#: lazylibrarian/webServe.py:8174
+#: lazylibrarian/webServe.py:8179
 msgid "LazyLibrarian status is unknown"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8178
+#: lazylibrarian/webServe.py:8183
 msgid "LazyLibrarian is up to date"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8180
+#: lazylibrarian/webServe.py:8185
 #, python-format
 msgid "LazyLibrarian is behind by %(count)s commit"
 msgid_plural "LazyLibrarian is behind by %(count)s commits"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lazylibrarian/webServe.py:8186
+#: lazylibrarian/webServe.py:8191
 msgid "Update needs manual installation"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8188
+#: lazylibrarian/webServe.py:8193
 msgid "LazyLibrarian version is unknown"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8189
+#: lazylibrarian/webServe.py:8194
 #, python-format
 msgid "Your version (%(version)s) is not recognized at %(repo)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8309
+#: lazylibrarian/webServe.py:8314
 msgid "LazyLibrarian is updating..."
 msgstr ""
 
-#: lazylibrarian/webServe.py:8310
+#: lazylibrarian/webServe.py:8315
 msgid "Updating"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8500
+#: lazylibrarian/webServe.py:8505
 #, python-format
 msgid "Importing csv (background task) from %(file)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8504
+#: lazylibrarian/webServe.py:8509
 #, python-format
 msgid "No %(library)s CSV file in [%(folder)s]"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8508
+#: lazylibrarian/webServe.py:8513
 #, python-format
 msgid "Unable to complete the import: %(error)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8512
+#: lazylibrarian/webServe.py:8517
 msgid "CSV import is already running"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8535
+#: lazylibrarian/webServe.py:8540
 msgid "LazyLibrarian is closed"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8536
+#: lazylibrarian/webServe.py:8541
 msgid "Close library"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8546
+#: lazylibrarian/webServe.py:8551
 msgid "LazyLibrarian is reopening..."
 msgstr ""
 
-#: lazylibrarian/webServe.py:8547
+#: lazylibrarian/webServe.py:8552
 msgid "Reopen library"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8656
+#: lazylibrarian/webServe.py:8661
 msgid "Log"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9010
+#: lazylibrarian/webServe.py:9015
 msgid "BookID not found"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9012
+#: lazylibrarian/webServe.py:9017
 msgid "No Description"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9024
+#: lazylibrarian/webServe.py:9029
 #, python-format
 msgid "Reason: %(reason)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9036
+#: lazylibrarian/webServe.py:9041
 #, python-format
 msgid "Title: %(value)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9037
+#: lazylibrarian/webServe.py:9042
 #, python-format
 msgid "Type: %(value)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9038
+#: lazylibrarian/webServe.py:9043
 #, python-format
 msgid "Date: %(value)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9039
+#: lazylibrarian/webServe.py:9044
 #, python-format
 msgid "Size: %(value)s Mb"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9040
+#: lazylibrarian/webServe.py:9045
 #, python-format
 msgid "Provider: %(value)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9041
+#: lazylibrarian/webServe.py:9046
 #, python-format
 msgid "Downloader: %(value)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9042
+#: lazylibrarian/webServe.py:9047
 #, python-format
 msgid "DownloadID: %(value)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9043
+#: lazylibrarian/webServe.py:9048
 #, python-format
 msgid "URL: %(value)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9047
+#: lazylibrarian/webServe.py:9052
 #, python-format
 msgid "File: %(value)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9051
+#: lazylibrarian/webServe.py:9056
 #, python-format
 msgid "Error: %(value)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9243
+#: lazylibrarian/webServe.py:9248
 msgid "Switched on, you can turn it off again in the config"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9362
+#: lazylibrarian/webServe.py:9367
 #, python-format
 msgid "%(name)s test FAILED, bad parameter: %(param)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9371
+#: lazylibrarian/webServe.py:9376
 #, python-format
 msgid "%(name)s test FAILED: %(reason)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9374
+#: lazylibrarian/webServe.py:9379
 #, python-format
 msgid "%(name)s test FAILED, check debug log"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9376
+#: lazylibrarian/webServe.py:9381
 #, python-format
 msgid "%(name)s test PASSED"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9382
+#: lazylibrarian/webServe.py:9387
 #, python-format
 msgid "%(name)s test PASSED, found %(result)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9385
+#: lazylibrarian/webServe.py:9390
 msgid "Invalid or missing name in testprovider"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9397
+#: lazylibrarian/webServe.py:9402
 #, python-format
 msgid "Cleared %(count)s blocked provider"
 msgid_plural "Cleared %(count)s blocked providers"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lazylibrarian/webServe.py:9488
+#: lazylibrarian/webServe.py:9493
 #, python-format
 msgid "Deleted download counter for %(count)s provider"
 msgid_plural "Deleted download counter for %(count)s providers"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lazylibrarian/webServe.py:9509
+#: lazylibrarian/webServe.py:9514
 msgid "No downloads"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9517
+#: lazylibrarian/webServe.py:9522
 msgid "Calibre Sync is already running"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9526
+#: lazylibrarian/webServe.py:9531
 msgid "No userid found"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9749 lazylibrarian/webServe.py:9815
-#: lazylibrarian/webServe.py:9837 lazylibrarian/webServe.py:9864
-#: lazylibrarian/webServe.py:9901 lazylibrarian/webServe.py:9928
-#: lazylibrarian/webServe.py:9955 lazylibrarian/webServe.py:9982
-#: lazylibrarian/webServe.py:10008 lazylibrarian/webServe.py:10266
-#: lazylibrarian/webServe.py:10362 lazylibrarian/webServe.py:10400
-#: lazylibrarian/webServe.py:10436 lazylibrarian/webServe.py:10479
-#: lazylibrarian/webServe.py:10520 lazylibrarian/webServe.py:10559
-#: lazylibrarian/webServe.py:10595 lazylibrarian/webServe.py:10613
-#: lazylibrarian/webServe.py:10649 lazylibrarian/webServe.py:10671
-#: lazylibrarian/webServe.py:10684
+#: lazylibrarian/webServe.py:9754 lazylibrarian/webServe.py:9820
+#: lazylibrarian/webServe.py:9842 lazylibrarian/webServe.py:9869
+#: lazylibrarian/webServe.py:9906 lazylibrarian/webServe.py:9933
+#: lazylibrarian/webServe.py:9960 lazylibrarian/webServe.py:9987
+#: lazylibrarian/webServe.py:10013 lazylibrarian/webServe.py:10271
+#: lazylibrarian/webServe.py:10367 lazylibrarian/webServe.py:10405
+#: lazylibrarian/webServe.py:10441 lazylibrarian/webServe.py:10484
+#: lazylibrarian/webServe.py:10525 lazylibrarian/webServe.py:10564
+#: lazylibrarian/webServe.py:10600 lazylibrarian/webServe.py:10618
+#: lazylibrarian/webServe.py:10654 lazylibrarian/webServe.py:10676
+#: lazylibrarian/webServe.py:10689
 #, python-format
 msgid "%(name)s failed, bad parameter: %(param)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9772
+#: lazylibrarian/webServe.py:9777
 msgid "Key verification successful"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9773
+#: lazylibrarian/webServe.py:9778
 msgid "Unable to verify key"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9774
+#: lazylibrarian/webServe.py:9779
 msgid "No key provided"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9783
+#: lazylibrarian/webServe.py:9788
 msgid "Tweet successful, check your twitter to make sure it worked"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9784
+#: lazylibrarian/webServe.py:9789
 msgid "Error sending tweet"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9813 lazylibrarian/webServe.py:9926
-#: lazylibrarian/webServe.py:9953 lazylibrarian/webServe.py:9980
+#: lazylibrarian/webServe.py:9818 lazylibrarian/webServe.py:9931
+#: lazylibrarian/webServe.py:9958 lazylibrarian/webServe.py:9985
 #, python-format
 msgid "Test %(name)s notice sent successfully"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9816 lazylibrarian/webServe.py:9929
-#: lazylibrarian/webServe.py:9956 lazylibrarian/webServe.py:9983
+#: lazylibrarian/webServe.py:9821 lazylibrarian/webServe.py:9934
+#: lazylibrarian/webServe.py:9961 lazylibrarian/webServe.py:9988
 #, python-format
 msgid "Test %(name)s notice failed"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9835 lazylibrarian/webServe.py:9862
-#: lazylibrarian/webServe.py:9899 lazylibrarian/webServe.py:10010
+#: lazylibrarian/webServe.py:9840 lazylibrarian/webServe.py:9867
+#: lazylibrarian/webServe.py:9904 lazylibrarian/webServe.py:10015
 #, python-format
 msgid "%(name)s notification successful"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9838 lazylibrarian/webServe.py:9865
-#: lazylibrarian/webServe.py:9902 lazylibrarian/webServe.py:10006
+#: lazylibrarian/webServe.py:9843 lazylibrarian/webServe.py:9870
+#: lazylibrarian/webServe.py:9907 lazylibrarian/webServe.py:10011
 #, python-format
 msgid "%(name)s notification failed"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10029
+#: lazylibrarian/webServe.py:10034
 msgid "Custom notification failed"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10031
+#: lazylibrarian/webServe.py:10036
 #, python-format
 msgid "Custom notification failed, bad parameter: %(param)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10033
+#: lazylibrarian/webServe.py:10038
 msgid "Custom notification successful"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10091
+#: lazylibrarian/webServe.py:10096
 msgid "Email notification failed"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10093
+#: lazylibrarian/webServe.py:10098
 #, python-format
 msgid "Email notification failed, bad parameter: %(param)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10095
+#: lazylibrarian/webServe.py:10100
 msgid "Email notification successful, check your email"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10223
+#: lazylibrarian/webServe.py:10228
 msgid "Manage AudioBooks"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10223
+#: lazylibrarian/webServe.py:10228
 msgid "Manage eBooks"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10287
+#: lazylibrarian/webServe.py:10292
 msgid "Deluge: Daemon connection successful"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10293
+#: lazylibrarian/webServe.py:10298
 msgid "Deluge daemon seems to have no labels set"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10303
+#: lazylibrarian/webServe.py:10308
 #, python-format
 msgid "Label [%(label)s] was added"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10307
+#: lazylibrarian/webServe.py:10312
 #, python-format
 msgid "Label [%(label)s] is valid"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10313
+#: lazylibrarian/webServe.py:10318
 msgid "Deluge: Daemon connection FAILED"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10316
+#: lazylibrarian/webServe.py:10321
 msgid "Check Deluge daemon HOST and PORT settings"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10318
+#: lazylibrarian/webServe.py:10323
 msgid "Invalid USERNAME or PASSWORD"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10633 lazylibrarian/webServe.py:10656
+#: lazylibrarian/webServe.py:10638 lazylibrarian/webServe.py:10661
 #, python-format
 msgid "Found %(name)s version %(version)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10636 lazylibrarian/webServe.py:10658
+#: lazylibrarian/webServe.py:10641 lazylibrarian/webServe.py:10663
 #, python-format
 msgid "%(command)s failed: %(error)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10689
+#: lazylibrarian/webServe.py:10694
 #, python-format
 msgid "Preprocessor returned %(rc)s: res[%(res)s] err[%(err)s]"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10692
+#: lazylibrarian/webServe.py:10697
 msgid "No preprocessor set in config"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10746
+#: lazylibrarian/webServe.py:10751
 #, python-format
 msgid "Emailed file %(file)s to %(addresses)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10750
+#: lazylibrarian/webServe.py:10755
 #, python-format
 msgid "Failed to email file %(file)s to %(addresses)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10752
+#: lazylibrarian/webServe.py:10757
 msgid "Send file"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10808
+#: lazylibrarian/webServe.py:10813
 msgid "Thank you for enabling Telemetry"
 msgstr ""
 
