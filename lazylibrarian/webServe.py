@@ -3725,7 +3725,7 @@ class WebInterface:
 
     @cherrypy.expose
     @require_auth()
-    def audio(self, booklang=None, book_filter=''):
+    def audio(self, booklang=None, book_filter='', whichStatus=''):
         self.check_permitted(lazylibrarian.perm_audio, redirect_unauth=True)
         user = 0
         email = ''
@@ -3743,12 +3743,14 @@ class WebInterface:
                 "SELECT DISTINCT BookLang from books WHERE AUDIOSTATUS !='Skipped' AND AUDIOSTATUS !='Ignored'"))
         finally:
             db.close()
+        # whichStatus: the modern interface opens with that status filter (its manage page redirects here)
         return serve_template(templatename="audio.html", title=i18n.gettext('AudioBooks'), books=[],
-                              languages=languages, booklang=booklang, user=user, email=email, book_filter=book_filter)
+                              languages=languages, booklang=booklang, user=user, email=email, book_filter=book_filter,
+                              which_status=whichStatus)
 
     @cherrypy.expose
     @require_auth()
-    def books(self, booklang=None, book_filter=''):
+    def books(self, booklang=None, book_filter='', whichStatus=''):
         self.check_permitted(lazylibrarian.perm_ebook, redirect_unauth=True)
         user = 0
         email = ''
@@ -3766,8 +3768,10 @@ class WebInterface:
                 db.select("SELECT DISTINCT BookLang from books WHERE STATUS !='Skipped' AND STATUS !='Ignored'"))
         finally:
             db.close()
+        # whichStatus: the modern interface opens with that status filter (its manage page redirects here)
         return serve_template(templatename="books.html", title=i18n.gettext('eBooks'), books=[],
-                              languages=languages, booklang=booklang, user=user, email=email, book_filter=book_filter)
+                              languages=languages, booklang=booklang, user=user, email=email, book_filter=book_filter,
+                              which_status=whichStatus)
 
     # book statuses where a provider that failed to download it no longer matters
     HAVE_STATUSES = ('Open', 'Have', 'Snatched', 'Processed')
@@ -3903,7 +3907,8 @@ class WebInterface:
                 else:
                     cmd += f" and {status_type} != 'Ignored'"
 
-            if (kwargs['source'] in ["Books", "Author", "Audio"] and 'booklang' in kwargs and
+            # Manage too: the modern books pages read their status filters from it, with the language filter
+            if (kwargs['source'] in ["Books", "Author", "Audio", "Manage"] and 'booklang' in kwargs and
                     kwargs['booklang'] != '' and kwargs['booklang'] != 'None'):
                 # for these we need to check and filter on BookLang if set, any code of the language
                 condition, lang_args = language_filter_sql(kwargs['booklang'], 'books.BookLang')

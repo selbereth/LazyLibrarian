@@ -62,6 +62,11 @@
   .llb-bar-hidden { transform: translateY(110%); }
   .llb-chips { overflow-x: auto; scrollbar-width: none; }
   .llb-views .btn { width: 34px; padding-left: 0; padding-right: 0; }
+  /* dates under a status filter, for managers (what the separate manage page used to show) */
+  .llb-dates { font-size: .72rem; color: var(--bs-secondary-color); font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .llb-v-compact .llb-dates { display: none; }
+  .llb-delay { color: var(--bs-warning-text-emphasis); }
+  .llb-out { max-height: 55vh; overflow: auto; white-space: pre-wrap; font-size: .8rem; background: var(--bs-tertiary-bg); border-radius: 8px; padding: .75rem; }
 
   /* compact: smaller covers, title and status only */
   .llb-v-compact.llb-grid { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 14px 12px; }
@@ -98,6 +103,14 @@
   .llb-v-list .llb-act { font-size: .7rem !important; }
   .llb-v-list .llb-check { width: 16px !important; height: 16px !important; top: -3px !important; right: -3px !important; font-size: .5rem; border-width: 1px; }
   .llb-v-list .llb-card.llb-sel .llb-cover { outline-width: 2px; outline-offset: 1px; }
+  .llb-v-list .llb-dates { grid-area: dates; text-align: right; overflow: visible; }
+  .llb-v-list.llb-dated .llb-card { grid-template-columns: 28px minmax(0, max-content) minmax(0, 1fr) auto auto;
+                                    grid-template-areas: "cover title title dates status" "cover author series dates status"; }
+  @media (max-width: 480px) {
+    .llb-v-list.llb-dated .llb-card { grid-template-columns: 28px minmax(0, 1fr) auto;
+                                      grid-template-areas: "cover title status" "cover author dates"; }
+    .llb-v-list.llb-dated .llb-series { display: none; }
+  }
   .llb-v-list .llb-skel { display: block !important; padding: 6px 4px; }
   .llb-v-list .llb-skel .llb-cover { width: 28px; }
   @media (prefers-reduced-motion: reduce) { .llb-cover, .llb-bar { transition: none; } .llb-skel .llb-cover { animation: none; } }
@@ -112,6 +125,11 @@
     primary = lazylibrarian.PRIMARY_AUTHORS == True
     from lazylibrarian.menulinks import menu_links
     ext_links = menu_links(perm, ['LINK_AUDIOBOOKSHELF'] if audio else ['LINK_CALIBRE'], page)
+    # managers get what the separate manage page had: more statuses, dates, bulk actions and the library tools
+    manager = bool(perm & lazylibrarian.perm_managebooks)
+    both_on = CONFIG.get_int('EBOOK_TAB') > 0 and CONFIG.get_int('AUDIO_TAB') > 0
+    tools = manager and perm & lazylibrarian.perm_force
+    syncs = tools and (CONFIG['GR_SYNC'] or CONFIG['HC_SYNC'] or (CONFIG['USER_ACCOUNTS'] and CONFIG['IMP_CALIBREDB'] and not audio))
 %>
 <div x-data="llBooks" x-init="start()">
   <div class="d-flex align-items-center gap-2 flex-wrap mb-3">
@@ -168,6 +186,9 @@
       <option value="3:asc">${_('Title')}</option>
       <option value="7:desc">${_('Added')}</option>
       <option value="6:desc">${_('Released')}</option>
+      %if manager:
+      <option value="15:desc" x-show="f" :disabled="!f">${_('Last Search')}</option>
+      %endif
     </select>
     <div class="dropdown llb-views">
       <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill" data-bs-toggle="dropdown" aria-expanded="false"
@@ -182,17 +203,29 @@
         </template>
       </ul>
     </div>
-    %if perm&lazylibrarian.perm_status:
+    %if perm&lazylibrarian.perm_status or CONFIG['USER_ACCOUNTS']:
+    <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill" x-show="selecting" x-cloak @click="selectAll()">${_('Select all')}</button>
     <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill" @click="selecting ? stopSelect() : (selecting = true)"
             x-text="selecting ? T.done : T.select"></button>
     <div class="dropdown dropup ll-selmenu" x-show="selecting" x-cloak>
       <button type="button" class="btn btn-sm btn-ll rounded-pill dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"
               x-text="llNgettext(T.selected, selCount)"></button>
       <ul class="dropdown-menu dropdown-menu-end">
-        <li><h6 class="dropdown-header">${_('Status')}</h6></li>
+        %if perm&lazylibrarian.perm_status:
+        <%doc> a snatched book keeps its status until the download ends, like the manage page did </%doc>
+        <li x-show="f !== 'Snatched'"><h6 class="dropdown-header">${_('Status')}</h6></li>
+        %if manager and both_on:
+        <li x-show="f !== 'Snatched'"><button type="button" class="dropdown-item" :class="fmt.eBook && 'active'" @click.stop="toggleFmt('eBook')"><i class="fa fa-book fa-fw me-2" aria-hidden="true"></i>${_('eBook')}</button></li>
+        <li x-show="f !== 'Snatched'"><button type="button" class="dropdown-item" :class="fmt.AudioBook && 'active'" @click.stop="toggleFmt('AudioBook')"><i class="fa fa-headphones fa-fw me-2" aria-hidden="true"></i>${_('AudioBook')}</button></li>
+        <li x-show="f !== 'Snatched'"><hr class="dropdown-divider"></li>
+        %endif
         <template x-for="a in ['Wanted', 'Have', 'Skipped', 'Ignored']" :key="a">
-          <li><button type="button" class="dropdown-item" @click="bulk(a)" x-text="llStatus(a)"></button></li>
+          <li x-show="f !== 'Snatched'"><button type="button" class="dropdown-item" @click="bulk(fmtAction(a))" x-text="llStatus(a)"></button></li>
         </template>
+        %endif
+        %if manager and CONFIG['DELAYSEARCH']:
+        <li><button type="button" class="dropdown-item" @click="bulk('NoDelay')">${_('No Delay')}</button></li>
+        %endif
         %if CONFIG['USER_ACCOUNTS']:
         <li><hr class="dropdown-divider"></li>
         <li><button type="button" class="dropdown-item" @click="bulk('Unread')">${_('Unread')}</button></li>
@@ -201,9 +234,11 @@
         <li><button type="button" class="dropdown-item" @click="bulk('Reading')">${_('Reading')}</button></li>
         <li><button type="button" class="dropdown-item" @click="bulk('Abandoned')">${_('Abandoned')}</button></li>
         %endif
+        %if perm&lazylibrarian.perm_status:
         <li><hr class="dropdown-divider"></li>
         <li><button type="button" class="dropdown-item" @click="bulk('Remove')">${_('Remove from library')}</button></li>
         <li><button type="button" class="dropdown-item text-danger" @click="bulk('Delete')">${_('Delete from disk')}</button></li>
+        %endif
       </ul>
     </div>
     %endif
@@ -219,6 +254,26 @@
         <li><a class="dropdown-item" href="force_process?source=${page}"><i class="fa fa-cogs fa-fw me-2" aria-hidden="true"></i>${_('Run Post-Processor')}</a></li>
         <li><a class="dropdown-item" href="library_scan?library=${lib}"><i class="fa fa-bolt fa-fw me-2" aria-hidden="true"></i>${_('Scan library folder')}</a></li>
         ${self.lang_maint_item()}
+        %endif
+        %if tools:
+        <li><hr class="dropdown-divider"></li>
+        <li><a class="dropdown-item" href="import_alternate?library=${lib}"><i class="fa ${'fa-headphones' if audio else 'fa-book'} fa-fw me-2" aria-hidden="true"></i>${_('Import AudioBooks') if audio else _('Import eBooks')}</a></li>
+        <li><a class="dropdown-item" href="include_alternate?library=${lib}"><i class="fa ${'fa-headphones' if audio else 'fa-book'} fa-fw me-2" aria-hidden="true"></i>${_('Include AudioBooks') if audio else _('Include eBooks')}</a></li>
+        <li><a class="dropdown-item" href="force_wish?source=${page}"><i class="fa fa-search fa-fw me-2" aria-hidden="true"></i>${_('WishLists')}</a></li>
+        <li><button type="button" class="dropdown-item" @click="tool('import_csv?library=${lib}', T.csvImport)"><i class="fa fa-download fa-fw me-2" aria-hidden="true"></i>${_('Import CSV')}</button></li>
+        <li><button type="button" class="dropdown-item" @click="tool('export_csv?library=${lib}', T.csvExport)"><i class="fa fa-upload fa-fw me-2" aria-hidden="true"></i>${_('Export CSV')}</button></li>
+        %endif
+        %if syncs:
+        <li><hr class="dropdown-divider"></li>
+        %if CONFIG['GR_SYNC']:
+        <li><button type="button" class="dropdown-item" @click="tool('sync_to_goodreads', T.grSync)"><i class="fa fa-link fa-fw me-2" aria-hidden="true"></i>${_('Goodreads Sync')}</button></li>
+        %endif
+        %if CONFIG['HC_SYNC']:
+        <li><button type="button" class="dropdown-item" @click="hardcover()"><i class="fa fa-link fa-fw me-2" aria-hidden="true"></i>${_('HardCover Sync')}</button></li>
+        %endif
+        %if CONFIG['USER_ACCOUNTS'] and CONFIG['IMP_CALIBREDB'] and not audio:
+        <li><button type="button" class="dropdown-item" @click="tool('sync_to_calibre', T.calibreSync)"><i class="fa fa-link fa-fw me-2" aria-hidden="true"></i>${_('Calibre Sync')}</button></li>
+        %endif
         %endif
         %if perm&lazylibrarian.perm_force:
         <li><hr class="dropdown-divider"></li>
@@ -245,7 +300,7 @@
 
   ${self.lang_maint_bar()}
 
-  <div class="llb-grid" :class="'llb-v-' + view">
+  <div class="llb-grid" :class="['llb-v-' + view, dated && 'llb-dated']">
     <template x-for="b in books" :key="b.id">
       <article class="llb-card d-flex flex-column gap-1" :class="sel[b.id] && 'llb-sel'" tabindex="0"
                @click="open(b, $event)" @keydown.enter.prevent="open(b, $event)" @keydown.space.prevent="open(b, $event)">
@@ -272,6 +327,18 @@
         <template x-if="b.rate > 0">
           <span class="llb-stars" :title="T.rating + ': ' + b.rate" :aria-label="T.rating + ': ' + b.rate"><i :style="'width:' + (b.rate * 20) + '%'"></i></span>
         </template>
+        %if manager:
+        <template x-if="dated">
+          <div class="llb-dates">
+            <div x-show="b.date" :title="T.released" x-text="b.date"></div>
+            <div x-show="b.listed" :title="T.listed" x-text="b.listed"></div>
+            <div x-show="sort === '15:desc' && b.lastSearch" :title="T.lastSearch"><i class="fa fa-search me-1" aria-hidden="true"></i><span x-text="b.lastSearch"></span></div>
+            %if CONFIG['DELAYSEARCH']:
+            <div class="llb-delay" x-show="f === 'Wanted' && b.delay && b.delay !== '0'" :title="T.lastSearch + ' ' + b.lastSearch"><i class="fa fa-clock me-1" aria-hidden="true"></i><span x-text="b.delay"></span></div>
+            %endif
+          </div>
+        </template>
+        %endif
         <div class="llb-status d-flex align-items-center gap-2 flex-wrap mt-auto pt-1">
           <%doc>an "Open" pill opens the file, the rest of the card the book page</%doc>
           <template x-if="b.status === 'Open'">
@@ -312,6 +379,27 @@
   ${self.add_modal(page)}
   %endif
 
+  %if tools:
+  <div class="modal fade" id="llb-result" tabindex="-1" aria-labelledby="llb-result-title" aria-hidden="true" x-ref="resultModal">
+    <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable"><div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title h5" id="llb-result-title" x-text="resultTitle"></h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="${_('Close') | h}" x-show="!resultBusy"></button>
+      </div>
+      <div class="modal-body">
+        <div x-show="resultBusy"><div class="d-flex align-items-center gap-2"><span class="spinner-border spinner-border-sm" aria-hidden="true"></span>${_('Processing...')}</div></div>
+        <div class="llb-out" x-show="!resultBusy" x-text="resultText"></div>
+      </div>
+      <div class="modal-footer" x-show="!resultBusy">
+        <template x-for="btn in resultButtons" :key="btn.label">
+          <button type="button" class="btn rounded-pill" :class="btn.cls" @click="btn.run()" x-text="btn.label"></button>
+        </template>
+        <button type="button" class="btn btn-outline-secondary rounded-pill" data-bs-dismiss="modal">${_('Close')}</button>
+      </div>
+    </div></div>
+  </div>
+  %endif
+
   <div class="toast-container position-fixed bottom-0 start-50 translate-middle-x p-3" style="margin-bottom: 64px">
     <div class="toast align-items-center text-bg-dark border-0" role="status" x-ref="toast">
       <div class="toast-body" x-text="toastText"></div>
@@ -324,6 +412,10 @@
     audio = self.attr.page_id == 'audio'
     lib = 'AudioBook' if audio else 'eBook'
     scanning = bool(lazylibrarian.AUDIO_UPDATE if audio else lazylibrarian.EBOOK_UPDATE)
+    manager = bool(perm & lazylibrarian.perm_managebooks)
+    # status filters beyond the everyday ones: Ignored for managers, the reading lists with user accounts
+    extra_chips = (['Ignored'] if manager else []) + (['ToRead', 'Reading', 'Read', 'Abandoned'] if CONFIG['USER_ACCOUNTS'] else [])
+    reading_labels = {'ToRead': _('To Read'), 'Reading': _('Reading'), 'Read': _('Read'), 'Abandoned': _('Abandoned')}
 %>
 <script>
 document.addEventListener('alpine:init', function () {
@@ -341,8 +433,17 @@ document.addEventListener('alpine:init', function () {
     selected: ${_jsn('%(count)s selected', '%(count)s selected')},
     languages: ${_jsn('%(count)s language', '%(count)s languages')},
     books: ${_jsn('%(count)s book', '%(count)s books')},
-    confirmDel: ${_jsn('Are you sure you want to permanently delete the selected book?', 'Are you sure you want to permanently delete the %(count)s selected books?')}
+    confirmDel: ${_jsn('Are you sure you want to permanently delete the selected book?', 'Are you sure you want to permanently delete the %(count)s selected books?')},
+    released: ${_js('Released')}, listed: ${_js('Listed')}, lastSearch: ${_js('Last Search')},
+    hcTitle: ${_js('HardCover Sync Result')}, hcConfirm: ${_js('HardCover Sync Confirmation Required')},
+    proceed: ${_js('Proceed')}, ignoreUpdates: ${_js('Ignore Updates')},
+    csvImport: ${_js('CSV Import Info')}, csvExport: ${_js('CSV Export Result')},
+    grSync: ${_js('Goodreads Sync Result')}, calibreSync: ${_js('Calibre Sync Result')}
   };
+  var MANAGER = ${js(manager)};
+  var EXTRA_CHIPS = ${js([{'f': s, 'label': reading_labels.get(s, status_label(s))} for s in extra_chips])};
+  // the status filter to open with, from a link or the old manage page ("All" there is every status, here the default)
+  var INIT_STATUS = ${js(context.get('which_status') or '')};
   var booklang = ${js(booklang or '')};
   var LANGS = ${js([{'value': lg['BookLang'], 'label': lg['label']} for lg in languages])};
   var LIB = ${js(lib)}, SOURCE = ${js('Audio' if audio else 'Books')}, PAGE_NAME = ${js('audio' if audio else 'books')};
@@ -353,7 +454,8 @@ document.addEventListener('alpine:init', function () {
   // get_books row: 1 cover, 2 author, 3 title html, 8 authorid, 9 bookid, 11 status, 12 series "id~name #n^..."
   // r[5] is a 0-5 rating (rounded when RATESTARS is on)
   function rate(v) { var n = parseFloat(v); return n > 0 ? Math.min(5, Math.round(n * 10) / 10) : 0; }
-  function toBook(r) {
+  // with a status filter (source=Manage) also 6 released, 10 listed, 14 delay "count/interval", 15 last search
+  function toBook(r, manage) {
     var title = String(r[3] || '').split('<')[0].trim();
     var author = r[2] || '';
     var series = null;
@@ -362,15 +464,21 @@ document.addEventListener('alpine:init', function () {
     return {
       id: String(r[9]), title: title, author: author, authorId: r[8], status: String(r[11] || ''), series: series,
       found: llFound(r, LIB, r[11]), rate: rate(r[5]),
+      date: r[6] || '', listed: r[10] && r[10] !== 'null' ? r[10] : '',
+      delay: manage ? r[14] || '' : '', lastSearch: manage ? r[15] || '' : '',
       cover: (img && !/nocover|no_cover|nophoto/i.test(img)) ? img : '', hue: hue(title + author)
     };
   }
+  function textOf(html) { var t = document.createElement('div'); t.innerHTML = html || ''; return t.textContent; }
 
   Alpine.data('llBooks', function () {
     return {
       T: T, books: [], total: 0, start_: 0, loading: false, done: false, gen: 0,
       q: '', f: '', sort: '2:asc', selecting: false, sel: {}, toastText: '', view: 'grid',
       scope: 'all', broad: false, scanning: SCANNING, scanText: '', scanTimer: 0, ...llLangMaint(),
+      fmt: {eBook: LIB !== 'AudioBook', AudioBook: LIB === 'AudioBook'},
+      resultTitle: '', resultText: '', resultBusy: false, resultButtons: [],
+      get dated() { return MANAGER && !!this.f; },
       scopes: [{id: 'all', label: T.everything, placeholder: T.phAll}, {id: 'title', label: T.title, placeholder: T.phTitle},
                {id: 'author', label: T.author, placeholder: T.phAuthor}, {id: 'series', label: T.series, placeholder: T.phSeries}],
       get scopeObj() { var s = this.scope; return this.scopes.filter(function (o) { return o.id === s; })[0] || this.scopes[0]; },
@@ -378,7 +486,7 @@ document.addEventListener('alpine:init', function () {
               {id: 'list', icon: 'fa-list', label: T.list}],
       chips: [{f: '', label: T.all}].concat(['Open', 'Wanted', 'Snatched', 'Have', 'Skipped'].map(function (s) {
         return {f: s, label: llStatus(s)};
-      })),
+      }), EXTRA_CHIPS),
       langs: booklang ? booklang.split(',').filter(Boolean) : [], langOpts: LANGS,
       get langText() {
         var l = this.langs;
@@ -406,6 +514,8 @@ document.addEventListener('alpine:init', function () {
             if (['all', 'title', 'author', 'series'].indexOf(saved.scope) >= 0) { this.scope = saved.scope; }
           }
         } catch (e) {}
+        if (INIT_STATUS) { this.f = this.chips.some(function (c) { return c.f === INIT_STATUS; }) ? INIT_STATUS : ''; }
+        if (this.sort === '15:desc' && !this.dated) { this.sort = '2:asc'; }
         var bf = getUrlVars()['book_filter'];
         // a genre link from another page searches every field, like the bookstrap table
         if (bf) { this.q = decodeURIComponent(bf); this.broad = true; }
@@ -417,7 +527,12 @@ document.addEventListener('alpine:init', function () {
           } catch (e) {}
           self.reset();
         });
-        ['q', 'f', 'sort'].forEach(function (k) { self.$watch(k, function () { if (k === 'q') { self.broad = false; } self.reset(); }); });
+        ['q', 'f', 'sort'].forEach(function (k) { self.$watch(k, function () {
+          if (k === 'q') { self.broad = false; }
+          // last search is only known under a status filter, the sort watcher then reloads
+          if (k === 'f' && self.sort === '15:desc' && !self.dated) { self.sort = '2:asc'; return; }
+          self.reset();
+        }); });
         this.$watch('scope', function () { self.broad = false; if (self.q) { self.reset(); } else { self.save(); } });
         new IntersectionObserver(function (e) { if (e[0].isIntersecting) { self.load(); } }, {rootMargin: '400px'})
           .observe(this.$refs.sentinel);
@@ -441,7 +556,8 @@ document.addEventListener('alpine:init', function () {
         fetch(this.url(), {credentials: 'same-origin'}).then(function (r) { return r.json(); }).then(function (json) {
           if (gen !== self.gen) { return; }
           var rows = json.aaData || [];
-          self.books = self.books.concat(rows.map(toBook));
+          var manage = !!self.f;
+          self.books = self.books.concat(rows.map(function (r) { return toBook(r, manage); }));
           self.start_ += rows.length;
           self.total = json.iTotalDisplayRecords || 0;
           self.done = rows.length === 0 || self.start_ >= self.total;
@@ -521,6 +637,65 @@ document.addEventListener('alpine:init', function () {
       },
 
       stopSelect: function () { this.selecting = false; this.sel = {}; },
+
+      selectAll: function () {
+        var all = {};
+        this.books.forEach(function (b) { all[b.id] = true; });
+        this.sel = all;
+      },
+
+      // at least one library stays chosen, clicking the only one switches to the other
+      toggleFmt: function (lib) {
+        var other = lib === 'eBook' ? 'AudioBook' : 'eBook';
+        this.fmt[lib] = !this.fmt[lib];
+        if (!this.fmt[lib] && !this.fmt[other]) { this.fmt[other] = true; }
+      },
+
+      // mark_books_ajax names: WantEbook / HaveAudio / SkipBoth ..., the plain name for this page's library alone
+      fmtAction: function (st) {
+        var e = this.fmt.eBook, a = this.fmt.AudioBook;
+        if (e === (LIB !== 'AudioBook') && a === (LIB === 'AudioBook')) { return st; }
+        var stem = {Wanted: 'Want', Have: 'Have', Skipped: 'Skip', Ignored: 'Ignore'}[st];
+        return stem + (e && a ? 'Both' : (a ? 'Audio' : 'Ebook'));
+      },
+
+      showResult: function (title, busy, text, buttons) {
+        this.resultTitle = title; this.resultBusy = busy; this.resultText = text || ''; this.resultButtons = buttons || [];
+        bootstrap.Modal.getOrCreateInstance(this.$refs.resultModal).show();
+      },
+
+      tool: function (endpoint, title) {
+        var self = this;
+        this.showResult(title, true);
+        fetch(endpoint, {credentials: 'same-origin'})
+          .then(function (r) { return r.text(); })
+          .then(function (t) { self.showResult(title, false, textOf(t)); })
+          .catch(function () { self.showResult(title, false, T.failed); });
+      },
+
+      hardcover: function (extra) {
+        // same flow as bookstrap: the server may ask to confirm before it changes anything on HardCover
+        var self = this;
+        this.showResult(T.hcTitle, true);
+        fetch('sync_to_hardcover' + (extra || ''), {credentials: 'same-origin'})
+          .then(function (r) { return r.text(); })
+          .then(function (t) {
+            var d;
+            try { d = JSON.parse(t); } catch (e) { self.showResult(T.hcTitle, false, textOf(t)); return; }
+            if (d.confirmation_required) {
+              self.showResult(T.hcConfirm, false, d.message, [
+                {label: T.ignoreUpdates, cls: 'btn-outline-secondary', run: function () { self.hardcover('?ignore=true'); }},
+                {label: T.proceed, cls: 'btn-warning', run: function () { self.hardcover('?confirmed=true'); }}
+              ]);
+              return;
+            }
+            var out = (d.debug_notice ? d.debug_notice + '\n\n' : '') + (d.results || []).map(function (r) {
+              return (r.userid ? r.userid + ': ' : '') + String(r.status || '').toUpperCase() + '\n' + (r.message || '');
+            }).join('\n\n');
+            self.showResult(T.hcTitle, false, out || textOf(t));
+          })
+          .catch(function () { self.showResult(T.hcTitle, false, T.failed); });
+      },
 
       bulk: function (action) {
         var ids = Object.keys(this.sel);
