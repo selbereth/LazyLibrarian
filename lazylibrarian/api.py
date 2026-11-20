@@ -374,6 +374,14 @@ def get_case_insensitive_key_value(input_dict, key):
     return next((value for dict_key, value in input_dict.items() if dict_key.lower() == key.lower()), None)
 
 
+def key_matches(given, configured):
+    """True only if both keys are non-empty strings and equal. An unset key
+    (empty string) must never match, not even an empty apikey parameter."""
+    if not isinstance(given, str) or not given or not configured:
+        return False
+    return hmac.compare_digest(given.encode('utf-8'), configured.encode('utf-8'))
+
+
 def normalize_library_param(library):
     # API callers naturally reach for "AudioBook" (the display string used elsewhere
     # in the codebase, eg postprocess.py's book_type_aux) rather than the internal
@@ -423,8 +431,8 @@ class Api:
                                                                  'Message': 'Missing parameter: apikey'}}
             return
 
-        if not hmac.compare_digest(kwargs['apikey'], CONFIG.get_str('API_KEY')) and \
-                not hmac.compare_digest(kwargs['apikey'], CONFIG.get_str('API_RO_KEY')):
+        if not key_matches(kwargs['apikey'], CONFIG.get_str('API_KEY')) and \
+                not key_matches(kwargs['apikey'], CONFIG.get_str('API_RO_KEY')):
             self.data = {'Success': False, 'Data': '', 'Error': {'Code': 401, 'Message': 'Incorrect API key'}}
             return
         self.apikey = kwargs.pop('apikey')
@@ -440,7 +448,7 @@ class Api:
             return
 
         if get_case_insensitive_key_value(cmd_dict, kwargs['cmd'])[0] != 0 and \
-                not hmac.compare_digest(self.apikey, CONFIG.get_str('API_KEY')):
+                not key_matches(self.apikey, CONFIG.get_str('API_KEY')):
             self.data = {'Success': False, 'Data': '',
                          'Error': {'Code': 405,
                                    'Message': f"Command: {kwargs['cmd']} "
