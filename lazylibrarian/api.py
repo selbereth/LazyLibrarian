@@ -162,6 +162,7 @@ from lazylibrarian.searchrss import search_rss_book, search_wishlist
 from lazylibrarian.telemetry import TELEMETRY, telemetry_send
 
 # dict of known commands. 0 = any valid api key, 1 = not available with the read-only key
+# commands that expose credentials or write files also need a full api key, not read-only
 cmd_dict = {'help': (0, 'list available commands. Time consuming commands take an optional &wait parameter '
                         'if you want to wait for completion, otherwise they return OK straight away '
                         'and run in the background'),
@@ -186,12 +187,12 @@ cmd_dict = {'help': (0, 'list available commands. Time consuming commands take a
             'getReading': (1, '&id= list currently-reading books for user'),
             'getToRead': (1, '&id= list to-read books for user'),
             'getAbandoned': (1, '&id= list abandoned books for user'),
-            'getSnatched': (0, 'list snatched books'),
-            'getHistory': (0, 'list history'),
+            'getSnatched': (1, 'list snatched books'),
+            'getHistory': (1, 'list history'),
             'getDebug': (0, 'show debug log header'),
             'getModules': (0, 'show installed modules'),
             'checkModules': (0, 'Check using lazylibrarian library modules'),
-            'createSupportZip': (0, 'Create support.zip. Requires that LOGFILEREDACT is enabled'),
+            'createSupportZip': (1, 'Create support.zip. Requires that LOGFILEREDACT is enabled'),
             'clearLogs': (1, 'clear current log'),
             'getMagazines': (0, 'list magazines'),
             'getIssues': (0, '[&name=] [&sort=] [&limit=] list issues of named magazine'),
@@ -242,7 +243,7 @@ cmd_dict = {'help': (0, 'list available commands. Time consuming commands take a
             'loadCFG': (1, 'reload config from file'),
             'getBookCover': (0, '&id= [&src=] fetch cover link from cache/cover/librarything/goodreads/google '
                                 'for BookID'),
-            'getFileDirect': (0, '&id= [&type=eBook/AudioBook/Comic/Issue] download file directly'),
+            'getFileDirect': (1, '&id= [&type=eBook/AudioBook/Comic/Issue] download file directly'),
             'getAllBooks': (0, '[&sort=] [&limit=] [&status=] [&audiostatus=] list all books in the database'),
             'listNoLang': (0, 'list all books in the database with unknown language'),
             'listNoDesc': (0, 'list all books in the database with no description'),
@@ -325,12 +326,12 @@ cmd_dict = {'help': (0, 'list available commands. Time consuming commands take a
             'unsubscribe': (1, '&user= &feed= remove a user from a feed'),
             'listAlienAuthors': (0, 'List authors not matching current book api'),
             'listAlienBooks': (0, 'List books not matching current book api'),
-            'listNabProviders': (0, 'List all newznab/torznab providers, prowlarr compatible format'),
-            'listRSSProviders': (0, 'List all rss/wishlist providers'),
-            'listTorrentProviders': (0, 'List all torrent providers'),
-            'listIRCProviders': (0, 'List all irc providers'),
-            'listDirectProviders': (0, 'List all direct providers'),
-            'listProviders': (0, 'List all providers'),
+            'listNabProviders': (1, 'List all newznab/torznab providers, prowlarr compatible format'),
+            'listRSSProviders': (1, 'List all rss/wishlist providers'),
+            'listTorrentProviders': (1, 'List all torrent providers'),
+            'listIRCProviders': (1, 'List all irc providers'),
+            'listDirectProviders': (1, 'List all direct providers'),
+            'listProviders': (1, 'List all providers'),
             'changeProvider': (1, '&name= &xxx= Change values for a provider'),
             'addProvider': (1, '&type= &xxx= Add a new provider'),
             'delProvider': (1, '&name= Delete a provider'),
