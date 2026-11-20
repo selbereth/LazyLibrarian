@@ -244,7 +244,7 @@
   .llc .llc-cgrid > .form-group:has(#ms_trans_id) { grid-row: span 2; }
   .llc .llc-cgrid > #lang_refresh_options { grid-column: auto; }
   /* a switch next to the field it belongs to (several sources, Goodreads sync): centred on that field */
-  .llc .llc-cgrid > .checkbox:has(#multi_source, #gr_sync) { align-self: center; margin-bottom: 0; }
+  .llc .llc-cgrid > .checkbox:has(#multi_source, #gr_sync, #gr_syncreadonly, #gr_syncuser, #hc_syncreadonly) { align-self: center; margin-bottom: 0; }
   /* small cards side by side (national libraries, providers) as high as the highest of their row */
   .llc .llc-cgrid > fieldset:not(.llc-cwide), .llc .llc-cgrid > .llc-pcard { align-self: stretch; }
   /* a cell keeps one spacing under it, a field with a button (show/hide) in it adds none of its own */
@@ -1749,7 +1749,7 @@
         };
         var groups = [
           [${_js('Book Databases')}, [box('ol_options'), box('ol_use_dump', '.checkbox'), box('ol_dump_options')]
-            .concat(named(box('hc_api', '.checkbox')), [box('hc_options'), box('hcsync_options'), box('gb_options'), box('gr_options')])],
+            .concat(named(box('hc_api', '.checkbox')), [box('hc_options'), box('gb_options'), box('gr_options')])],
           [${_js('National Libraries')}, [box('dnb_options'), box('bn_options'), box('kb_options'), box('bne_options'), box('dbk_options')]],
           [${_js('Audiobooks, Comics and Light Novels')}, named(box('audnexus', '.checkbox'))
             .concat(named(box('cv_apikey', '.form-group')), [box('cv_websearch', '.checkbox'), box('ran_options')])],

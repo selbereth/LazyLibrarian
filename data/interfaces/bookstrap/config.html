@@ -906,7 +906,6 @@
                         ${_('Enable HardCover Sync')}</label>
                     </div>
                   </div>
-                  </div>
                   <fieldset id="hcsync_options">
                     <div class="form-group">
                       <label for="hardcover_interval" class="control-label">${_('HardCover Sync Interval:')}</label>
@@ -927,6 +926,7 @@
                       <span class="help-block">${_('Maximum number of updates or deletions allowed per sync. Zero means no limit.')}</span>
                     </div>
                   </fieldset>
+                  </div>
                   <label class="control-label">${_('Audnexus:')}</label>
                   <div class="checkbox">
                     <% checked = 'checked="checked"' if CONFIG['AUDNEXUS'] else '' %>
@@ -960,25 +960,45 @@
                         ${_('Enable GoodReads Sync')}</label>
                     </div>
                     <fieldset id="grsync_options">
+                      <div class="row">
+                        <div class="col-md-4 form-group">
+                          <label for="gr_secret">${_('Goodreads Secret:')}</label>
+                          <input type="text" id="gr_secret" name="gr_secret" value="${CONFIG['GR_SECRET']}" class="form-control">
+                        </div>
+                        <div class="col-md-4 form-group">
+                          <label for="gr_oauth_token">${_('Goodreads OAuth Token:')}</label>
+                          <input type="text" id="gr_oauth_token" name="gr_oauth_token" value="${CONFIG['GR_OAUTH_TOKEN']}" class="form-control">
+                        </div>
+                        <div class="col-md-4 form-group">
+                          <label for="gr_oauth_secret">${_('Goodreads OAuth Secret:')}</label>
+                          <input type="text" id="gr_oauth_secret" name="gr_oauth_secret" value="${CONFIG['GR_OAUTH_SECRET']}" class="form-control">
+                        </div>
+                      </div>
+                      <div class="form-group">
+                        <input type="button" value="${_('Request oAuth1') | h}" id="grauth_step1" class="btn btn-default" />
+                        <input type="button" value="${_('Request oAuth2') | h}" id="grauth_step2" class="btn btn-default" />
+                        <input type="button" value="${_('Test Authorization') | h}" id="test_grauth" class="btn btn-default" />
+                      </div>
                       <div class="checkbox">
                         <% checked = 'checked="checked"' if CONFIG['GR_SYNCREADONLY'] else '' %>
                         <label for="gr_syncreadonly" class="control-label">
                           <input type="checkbox" id="gr_syncreadonly" name="gr_syncreadonly" value="1" ${checked} />
                           ${_('Use GoodReads shelves as read-only')}</label>
                       </div>
-                      <label for="gr_secret">${_('Goodreads Secret:')}</label>
-                      <input type="text" id="gr_secret" name="gr_secret" value="${CONFIG['GR_SECRET']}" class="form-control">
-                      <label for="gr_oauth_token">${_('Goodreads OAuth Token:')}</label>
-                      <input type="text" id="gr_oauth_token" name="gr_oauth_token" value="${CONFIG['GR_OAUTH_TOKEN']}" class="form-control">
-                      <label for="gr_oauth_secret">${_('Goodreads OAuth Secret:')}</label>
-                      <input type="text" id="gr_oauth_secret" name="gr_oauth_secret" value="${CONFIG['GR_OAUTH_SECRET']}" class="form-control">
+                      <div class="form-group">
+                        <label for="goodreads_interval" class="control-label">${_('Goodreads Sync Interval:')}</label>
+                        <div class="input-group">
+                          <input type="number" id="goodreads_interval" name="goodreads_interval" value="${CONFIG['GOODREADS_INTERVAL']}" class="form-control" placeholder="${_('Goodreads Sync interval (hours)') | h}" >
+                          <span class="input-group-addon">${_('Hours')}</span>
+                        </div>
+                      </div>
                       <div class="checkbox">
                         <% checked = 'checked="checked"' if CONFIG['GR_SYNCUSER'] else '' %>
-                        <label for="GR_SYNCUSER" class="control-label">
+                        <label for="gr_syncuser" class="control-label">
                           <input type="checkbox" id="gr_syncuser" name="gr_syncuser" value="1" ${checked} />
                           ${_('Use GoodReads shelves as user reading list')}
                         %if not CONFIG['USER_ACCOUNTS']:
-                           <p>${_('(enable USER_ACCOUNTS to get user ID)')}
+                           <br><small>${_('(enable USER_ACCOUNTS to get user ID)')}</small>
                         %endif
                         </label>
                       </div>
@@ -1008,20 +1028,6 @@
                             ${_('Delete from GoodReads Wanted shelf if also on Open/Have shelf')}</label>
                         </div>
                       </fieldset>
-                      <div class="form-group">
-                        <label for="goodreads_interval" class="control-label">${_('Goodreads Sync Interval:')}</label>
-                        <div class="input-group">
-                          <input type="number" id="goodreads_interval" name="goodreads_interval" value="${CONFIG['GOODREADS_INTERVAL']}" class="form-control" placeholder="${_('Goodreads Sync interval (hours)') | h}" >
-                          <span class="input-group-addon">${_('Hours')}</span>
-                        </div>
-                      </div>
-                      <div class="form-group">
-                        <input type="button" value="${_('Request oAuth1') | h}" id="grauth_step1" class="btn btn-default" />
-                        <input type="button" value="${_('Request oAuth2') | h}" id="grauth_step2" class="btn btn-default" />
-                      </div>
-                      <div class="form-group">
-                        <input type="button" value="${_('Test Authorization') | h}" id="test_grauth" class="btn btn-default" />
-                      </div>
                     </fieldset>
                   </div>
                   </fieldset>
