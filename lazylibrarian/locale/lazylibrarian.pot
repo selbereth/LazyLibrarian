@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: LazyLibrarian VERSION\n"
 "Report-Msgid-Bugs-To: "
 "https://gitlab.com/LazyLibrarian/LazyLibrarian/-/issues\n"
-"POT-Creation-Date: 2026-11-20 17:39+0000\n"
+"POT-Creation-Date: 2026-11-20 19:06+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -3555,13 +3555,15 @@ msgid "LibraryThing Developer Key:"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:1037
-msgid "optional, for book covers"
+#: data/interfaces/bookstrap/config.html:1050
+msgid "optional"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:1040
 msgid ""
-"LibraryThing gives covers of books the other sources have none for. The "
-"key is free with a LibraryThing account."
+"Covers from LibraryThing no longer need this key. It works for the "
+"thingISBN and thingTitle lookups of LibraryThing, and is free with a "
+"LibraryThing account."
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:1041
@@ -3570,10 +3572,6 @@ msgstr ""
 
 #: data/interfaces/bookstrap/config.html:1048
 msgid "ComicVine Api Key:"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:1050
-msgid "optional"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:1059
@@ -11516,163 +11514,163 @@ msgstr ""
 msgid "No userid found"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9751 lazylibrarian/webServe.py:9817
-#: lazylibrarian/webServe.py:9839 lazylibrarian/webServe.py:9866
-#: lazylibrarian/webServe.py:9903 lazylibrarian/webServe.py:9930
-#: lazylibrarian/webServe.py:9957 lazylibrarian/webServe.py:9984
-#: lazylibrarian/webServe.py:10010 lazylibrarian/webServe.py:10268
-#: lazylibrarian/webServe.py:10364 lazylibrarian/webServe.py:10402
-#: lazylibrarian/webServe.py:10438 lazylibrarian/webServe.py:10481
-#: lazylibrarian/webServe.py:10522 lazylibrarian/webServe.py:10561
-#: lazylibrarian/webServe.py:10597 lazylibrarian/webServe.py:10615
-#: lazylibrarian/webServe.py:10651 lazylibrarian/webServe.py:10673
-#: lazylibrarian/webServe.py:10686
+#: lazylibrarian/webServe.py:9749 lazylibrarian/webServe.py:9815
+#: lazylibrarian/webServe.py:9837 lazylibrarian/webServe.py:9864
+#: lazylibrarian/webServe.py:9901 lazylibrarian/webServe.py:9928
+#: lazylibrarian/webServe.py:9955 lazylibrarian/webServe.py:9982
+#: lazylibrarian/webServe.py:10008 lazylibrarian/webServe.py:10266
+#: lazylibrarian/webServe.py:10362 lazylibrarian/webServe.py:10400
+#: lazylibrarian/webServe.py:10436 lazylibrarian/webServe.py:10479
+#: lazylibrarian/webServe.py:10520 lazylibrarian/webServe.py:10559
+#: lazylibrarian/webServe.py:10595 lazylibrarian/webServe.py:10613
+#: lazylibrarian/webServe.py:10649 lazylibrarian/webServe.py:10671
+#: lazylibrarian/webServe.py:10684
 #, python-format
 msgid "%(name)s failed, bad parameter: %(param)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9774
+#: lazylibrarian/webServe.py:9772
 msgid "Key verification successful"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9775
+#: lazylibrarian/webServe.py:9773
 msgid "Unable to verify key"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9776
+#: lazylibrarian/webServe.py:9774
 msgid "No key provided"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9785
+#: lazylibrarian/webServe.py:9783
 msgid "Tweet successful, check your twitter to make sure it worked"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9786
+#: lazylibrarian/webServe.py:9784
 msgid "Error sending tweet"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9815 lazylibrarian/webServe.py:9928
-#: lazylibrarian/webServe.py:9955 lazylibrarian/webServe.py:9982
+#: lazylibrarian/webServe.py:9813 lazylibrarian/webServe.py:9926
+#: lazylibrarian/webServe.py:9953 lazylibrarian/webServe.py:9980
 #, python-format
 msgid "Test %(name)s notice sent successfully"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9818 lazylibrarian/webServe.py:9931
-#: lazylibrarian/webServe.py:9958 lazylibrarian/webServe.py:9985
+#: lazylibrarian/webServe.py:9816 lazylibrarian/webServe.py:9929
+#: lazylibrarian/webServe.py:9956 lazylibrarian/webServe.py:9983
 #, python-format
 msgid "Test %(name)s notice failed"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9837 lazylibrarian/webServe.py:9864
-#: lazylibrarian/webServe.py:9901 lazylibrarian/webServe.py:10012
+#: lazylibrarian/webServe.py:9835 lazylibrarian/webServe.py:9862
+#: lazylibrarian/webServe.py:9899 lazylibrarian/webServe.py:10010
 #, python-format
 msgid "%(name)s notification successful"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9840 lazylibrarian/webServe.py:9867
-#: lazylibrarian/webServe.py:9904 lazylibrarian/webServe.py:10008
+#: lazylibrarian/webServe.py:9838 lazylibrarian/webServe.py:9865
+#: lazylibrarian/webServe.py:9902 lazylibrarian/webServe.py:10006
 #, python-format
 msgid "%(name)s notification failed"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10031
+#: lazylibrarian/webServe.py:10029
 msgid "Custom notification failed"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10033
+#: lazylibrarian/webServe.py:10031
 #, python-format
 msgid "Custom notification failed, bad parameter: %(param)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10035
+#: lazylibrarian/webServe.py:10033
 msgid "Custom notification successful"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10093
+#: lazylibrarian/webServe.py:10091
 msgid "Email notification failed"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10095
+#: lazylibrarian/webServe.py:10093
 #, python-format
 msgid "Email notification failed, bad parameter: %(param)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10097
+#: lazylibrarian/webServe.py:10095
 msgid "Email notification successful, check your email"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10225
+#: lazylibrarian/webServe.py:10223
 msgid "Manage AudioBooks"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10225
+#: lazylibrarian/webServe.py:10223
 msgid "Manage eBooks"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10289
+#: lazylibrarian/webServe.py:10287
 msgid "Deluge: Daemon connection successful"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10295
+#: lazylibrarian/webServe.py:10293
 msgid "Deluge daemon seems to have no labels set"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10305
+#: lazylibrarian/webServe.py:10303
 #, python-format
 msgid "Label [%(label)s] was added"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10309
+#: lazylibrarian/webServe.py:10307
 #, python-format
 msgid "Label [%(label)s] is valid"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10315
+#: lazylibrarian/webServe.py:10313
 msgid "Deluge: Daemon connection FAILED"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10318
+#: lazylibrarian/webServe.py:10316
 msgid "Check Deluge daemon HOST and PORT settings"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10320
+#: lazylibrarian/webServe.py:10318
 msgid "Invalid USERNAME or PASSWORD"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10635 lazylibrarian/webServe.py:10658
+#: lazylibrarian/webServe.py:10633 lazylibrarian/webServe.py:10656
 #, python-format
 msgid "Found %(name)s version %(version)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10638 lazylibrarian/webServe.py:10660
+#: lazylibrarian/webServe.py:10636 lazylibrarian/webServe.py:10658
 #, python-format
 msgid "%(command)s failed: %(error)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10691
+#: lazylibrarian/webServe.py:10689
 #, python-format
 msgid "Preprocessor returned %(rc)s: res[%(res)s] err[%(err)s]"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10694
+#: lazylibrarian/webServe.py:10692
 msgid "No preprocessor set in config"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10748
+#: lazylibrarian/webServe.py:10746
 #, python-format
 msgid "Emailed file %(file)s to %(addresses)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10752
+#: lazylibrarian/webServe.py:10750
 #, python-format
 msgid "Failed to email file %(file)s to %(addresses)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10754
+#: lazylibrarian/webServe.py:10752
 msgid "Send file"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10810
+#: lazylibrarian/webServe.py:10808
 msgid "Thank you for enabling Telemetry"
 msgstr ""
 
