@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: LazyLibrarian VERSION\n"
 "Report-Msgid-Bugs-To: "
 "https://gitlab.com/LazyLibrarian/LazyLibrarian/-/issues\n"
-"POT-Creation-Date: 2026-11-20 17:13+0000\n"
+"POT-Creation-Date: 2026-11-20 17:39+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -28,11 +28,11 @@ msgstr ""
 #: data/interfaces/bookstrap/comicissues.html:10
 #: data/interfaces/bookstrap/comics.html:12
 #: data/interfaces/bookstrap/comics.html:187
-#: data/interfaces/bookstrap/config.html:2095
-#: data/interfaces/bookstrap/config.html:2096
-#: data/interfaces/bookstrap/config.html:2308
-#: data/interfaces/bookstrap/config.html:2309
-#: data/interfaces/bookstrap/config.html:4049
+#: data/interfaces/bookstrap/config.html:2101
+#: data/interfaces/bookstrap/config.html:2102
+#: data/interfaces/bookstrap/config.html:2314
+#: data/interfaces/bookstrap/config.html:2315
+#: data/interfaces/bookstrap/config.html:4055
 #: data/interfaces/bookstrap/editbook.html:32
 #: data/interfaces/bookstrap/index.html:37
 #: data/interfaces/bookstrap/issues.html:10
@@ -69,7 +69,7 @@ msgstr ""
 #: data/interfaces/bookstrap/comicissues.html:12
 #: data/interfaces/bookstrap/comics.html:14
 #: data/interfaces/bookstrap/config.html:440
-#: data/interfaces/bookstrap/config.html:3011
+#: data/interfaces/bookstrap/config.html:3017
 #: data/interfaces/bookstrap/issues.html:12
 #: data/interfaces/bookstrap/magazines.html:14
 msgid "Library Scan"
@@ -118,7 +118,7 @@ msgstr ""
 
 #: data/interfaces/bookstrap/audio.html:36
 #: data/interfaces/bookstrap/books.html:35
-#: data/interfaces/bookstrap/config.html:4065
+#: data/interfaces/bookstrap/config.html:4071
 #: data/interfaces/modern/author.html:217
 #: data/interfaces/modern/book_detail.html:83
 #: data/interfaces/modern/books.html:137
@@ -490,7 +490,7 @@ msgstr ""
 #: data/interfaces/bookstrap/comicresults.html:23
 #: data/interfaces/bookstrap/comics.html:85
 #: data/interfaces/bookstrap/comics.html:109
-#: data/interfaces/bookstrap/config.html:2419
+#: data/interfaces/bookstrap/config.html:2425
 #: data/interfaces/bookstrap/history.html:36
 #: data/interfaces/bookstrap/history.html:50
 #: data/interfaces/bookstrap/index.html:102
@@ -1651,7 +1651,7 @@ msgstr ""
 
 #: data/interfaces/bookstrap/base.html:424
 #: data/interfaces/bookstrap/config.html:135
-#: data/interfaces/bookstrap/config.html:2528
+#: data/interfaces/bookstrap/config.html:2534
 #: data/interfaces/modern/modern_base.html:14 lazylibrarian/webServe.py:879
 #: lazylibrarian/webServe.py:950
 msgid "Authors"
@@ -1688,7 +1688,7 @@ msgstr ""
 #: data/interfaces/bookstrap/base.html:456
 #: data/interfaces/bookstrap/config.html:136
 #: data/interfaces/bookstrap/config.html:152
-#: data/interfaces/bookstrap/config.html:2972
+#: data/interfaces/bookstrap/config.html:2978
 #: data/interfaces/modern/config.html:1101
 #: data/interfaces/modern/modern_base.html:22 lazylibrarian/setupwizard.py:92
 #: lazylibrarian/webServe.py:6967
@@ -1698,7 +1698,7 @@ msgstr ""
 #: data/interfaces/bookstrap/base.html:465
 #: data/interfaces/bookstrap/config.html:137
 #: data/interfaces/bookstrap/config.html:153
-#: data/interfaces/bookstrap/config.html:2995
+#: data/interfaces/bookstrap/config.html:3001
 #: data/interfaces/modern/config.html:1101
 #: data/interfaces/modern/modern_base.html:24 lazylibrarian/setupwizard.py:93
 #: lazylibrarian/webServe.py:6257 lazylibrarian/webServe.py:6618
@@ -1746,7 +1746,7 @@ msgid "Help"
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:498
-#: data/interfaces/bookstrap/config.html:4466
+#: data/interfaces/bookstrap/config.html:4472
 #: data/interfaces/bookstrap/whatsnew.html:28
 #: data/interfaces/modern/modern_base.html:532
 #: data/interfaces/modern/whatsnew.html:96
@@ -1996,8 +1996,8 @@ msgid ""
 msgstr ""
 
 #: data/interfaces/bookstrap/base.html:748
-#: data/interfaces/bookstrap/config.html:2296
-#: data/interfaces/bookstrap/config.html:3708
+#: data/interfaces/bookstrap/config.html:2302
+#: data/interfaces/bookstrap/config.html:3714
 #: data/interfaces/modern/modern_base.html:80 lazylibrarian/setupwizard.py:179
 #: lazylibrarian/setupwizard.py:182
 msgid "name"
@@ -2333,7 +2333,7 @@ msgstr ""
 
 #: data/interfaces/bookstrap/comics.html:177
 #: data/interfaces/bookstrap/comics.html:179
-#: data/interfaces/bookstrap/config.html:4621
+#: data/interfaces/bookstrap/config.html:4627
 #: data/interfaces/bookstrap/magazines.html:184
 #: data/interfaces/bookstrap/magazines.html:186
 msgid "Show"
@@ -2471,14 +2471,14 @@ msgid "Filters"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:70
-#: data/interfaces/bookstrap/config.html:4290
+#: data/interfaces/bookstrap/config.html:4296
 msgid "Languages"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:72
 #: data/interfaces/bookstrap/config.html:157
-#: data/interfaces/bookstrap/config.html:4024
-#: data/interfaces/bookstrap/config.html:4053
+#: data/interfaces/bookstrap/config.html:4030
+#: data/interfaces/bookstrap/config.html:4059
 msgid "Genres"
 msgstr ""
 
@@ -2689,7 +2689,7 @@ msgid "Server Details"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:264
-#: data/interfaces/bookstrap/config.html:3584
+#: data/interfaces/bookstrap/config.html:3590
 msgid "Host"
 msgstr ""
 
@@ -2698,8 +2698,8 @@ msgid "Hostname"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:266
-#: data/interfaces/bookstrap/config.html:1260
-#: data/interfaces/bookstrap/config.html:1313
+#: data/interfaces/bookstrap/config.html:1266
+#: data/interfaces/bookstrap/config.html:1319
 msgid "Port"
 msgstr ""
 
@@ -2776,8 +2776,8 @@ msgstr ""
 
 #: data/interfaces/bookstrap/config.html:324
 #: data/interfaces/bookstrap/config.html:326
-#: data/interfaces/bookstrap/config.html:1795
-#: data/interfaces/bookstrap/config.html:1859
+#: data/interfaces/bookstrap/config.html:1801
+#: data/interfaces/bookstrap/config.html:1865
 msgid "seconds"
 msgstr ""
 
@@ -2813,7 +2813,7 @@ msgid "Quiet"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:342
-#: data/interfaces/bookstrap/config.html:3551
+#: data/interfaces/bookstrap/config.html:3557
 msgid "Normal"
 msgstr ""
 
@@ -3043,9 +3043,9 @@ msgstr ""
 
 #: data/interfaces/bookstrap/config.html:552
 #: data/interfaces/bookstrap/config.html:635
-#: data/interfaces/bookstrap/config.html:1266
-#: data/interfaces/bookstrap/config.html:1317
-#: data/interfaces/bookstrap/config.html:3402
+#: data/interfaces/bookstrap/config.html:1272
+#: data/interfaces/bookstrap/config.html:1323
+#: data/interfaces/bookstrap/config.html:3408
 #: data/interfaces/bookstrap/login.html:20
 #: data/interfaces/bookstrap/users.html:33 data/interfaces/modern/login.html:24
 #: data/interfaces/modern/login.html:57 data/interfaces/modern/users.html:97
@@ -3059,8 +3059,8 @@ msgstr ""
 
 #: data/interfaces/bookstrap/config.html:554
 #: data/interfaces/bookstrap/config.html:637
-#: data/interfaces/bookstrap/config.html:2259
-#: data/interfaces/bookstrap/config.html:3586
+#: data/interfaces/bookstrap/config.html:2265
+#: data/interfaces/bookstrap/config.html:3592
 #: data/interfaces/bookstrap/login.html:24
 #: data/interfaces/bookstrap/profile.html:69
 #: data/interfaces/bookstrap/users.html:58 data/interfaces/modern/login.html:29
@@ -3376,25 +3376,25 @@ msgstr ""
 #: data/interfaces/bookstrap/config.html:896
 #: data/interfaces/bookstrap/config.html:943
 #: data/interfaces/bookstrap/config.html:953
-#: data/interfaces/bookstrap/config.html:1032
-#: data/interfaces/bookstrap/config.html:1045
-#: data/interfaces/bookstrap/config.html:1783
-#: data/interfaces/bookstrap/config.html:1843
-#: data/interfaces/bookstrap/config.html:1867
-#: data/interfaces/bookstrap/config.html:1917
-#: data/interfaces/bookstrap/config.html:1958
-#: data/interfaces/bookstrap/config.html:1981
-#: data/interfaces/bookstrap/config.html:2004
-#: data/interfaces/bookstrap/config.html:2027
-#: data/interfaces/bookstrap/config.html:2050
-#: data/interfaces/bookstrap/config.html:2106
-#: data/interfaces/bookstrap/config.html:2150
-#: data/interfaces/bookstrap/config.html:2182
-#: data/interfaces/bookstrap/config.html:2236
-#: data/interfaces/bookstrap/config.html:2282
-#: data/interfaces/bookstrap/config.html:2319
-#: data/interfaces/bookstrap/config.html:3721
-#: data/interfaces/bookstrap/config.html:4123
+#: data/interfaces/bookstrap/config.html:1038
+#: data/interfaces/bookstrap/config.html:1051
+#: data/interfaces/bookstrap/config.html:1789
+#: data/interfaces/bookstrap/config.html:1849
+#: data/interfaces/bookstrap/config.html:1873
+#: data/interfaces/bookstrap/config.html:1923
+#: data/interfaces/bookstrap/config.html:1964
+#: data/interfaces/bookstrap/config.html:1987
+#: data/interfaces/bookstrap/config.html:2010
+#: data/interfaces/bookstrap/config.html:2033
+#: data/interfaces/bookstrap/config.html:2056
+#: data/interfaces/bookstrap/config.html:2112
+#: data/interfaces/bookstrap/config.html:2156
+#: data/interfaces/bookstrap/config.html:2188
+#: data/interfaces/bookstrap/config.html:2242
+#: data/interfaces/bookstrap/config.html:2288
+#: data/interfaces/bookstrap/config.html:2325
+#: data/interfaces/bookstrap/config.html:3727
+#: data/interfaces/bookstrap/config.html:4129
 #: data/interfaces/bookstrap/profile.html:64
 #: data/interfaces/bookstrap/users.html:96
 #: data/interfaces/modern/config.html:1472
@@ -3415,36 +3415,36 @@ msgstr ""
 msgid "Enable HardCover Sync"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:912
+#: data/interfaces/bookstrap/config.html:911
 msgid "HardCover Sync Interval:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:914
+#: data/interfaces/bookstrap/config.html:913
 msgid "HardCover Sync interval (hours)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:915
-#: data/interfaces/bookstrap/config.html:1015
-#: data/interfaces/bookstrap/config.html:2361
-#: data/interfaces/bookstrap/config.html:2377
-#: data/interfaces/bookstrap/config.html:2401
-#: data/interfaces/bookstrap/config.html:2911
+#: data/interfaces/bookstrap/config.html:914
+#: data/interfaces/bookstrap/config.html:992
+#: data/interfaces/bookstrap/config.html:2367
+#: data/interfaces/bookstrap/config.html:2383
+#: data/interfaces/bookstrap/config.html:2407
+#: data/interfaces/bookstrap/config.html:2917
 msgid "Hours"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:922
+#: data/interfaces/bookstrap/config.html:921
 msgid "Use HardCover lists as read-only"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:925
+#: data/interfaces/bookstrap/config.html:924
 msgid "HardCover Sync Safety Limit:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:926
+#: data/interfaces/bookstrap/config.html:925
 msgid "Maximum changes per sync (0 = no limit)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:927
+#: data/interfaces/bookstrap/config.html:926
 msgid ""
 "Maximum number of updates or deletions allowed per sync. Zero means no "
 "limit."
@@ -3466,7 +3466,7 @@ msgstr ""
 
 #: data/interfaces/bookstrap/config.html:945
 #: data/interfaces/bookstrap/config.html:955
-#: data/interfaces/bookstrap/config.html:1047
+#: data/interfaces/bookstrap/config.html:1053
 msgid "Get your API key at"
 msgstr ""
 
@@ -3482,15 +3482,11 @@ msgstr ""
 msgid "Enable GoodReads Sync"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:967
-msgid "Use GoodReads shelves as read-only"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:969
+#: data/interfaces/bookstrap/config.html:965
 msgid "Goodreads Secret:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:971
+#: data/interfaces/bookstrap/config.html:969
 msgid "Goodreads OAuth Token:"
 msgstr ""
 
@@ -3498,328 +3494,291 @@ msgstr ""
 msgid "Goodreads OAuth Secret:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:979
-msgid "Use GoodReads shelves as user reading list"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:981
-msgid "(enable USER_ACCOUNTS to get user ID)"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:986
-msgid "UserID to sync:"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:991
-msgid "Sync Wanted eBooks to Goodreads shelf:"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:993
-msgid "Sync Owned eBooks to Goodreads shelf:"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:998
-msgid "Sync Wanted AudioBooks to Goodreads shelf:"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:1000
-msgid "Sync Owned AudioBooks to Goodreads shelf:"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:1008
-msgid "Delete from GoodReads Wanted shelf if also on Open/Have shelf"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:1012
-msgid "Goodreads Sync Interval:"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:1014
-msgid "Goodreads Sync interval (hours)"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:1019
+#: data/interfaces/bookstrap/config.html:978
 msgid "Request oAuth1"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1020
+#: data/interfaces/bookstrap/config.html:979
 msgid "Request oAuth2"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1023
+#: data/interfaces/bookstrap/config.html:980
 msgid "Test Authorization"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1029
+#: data/interfaces/bookstrap/config.html:986
+msgid "Use GoodReads shelves as read-only"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:989
+msgid "Goodreads Sync Interval:"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:991
+msgid "Goodreads Sync interval (hours)"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:999
+msgid "Use GoodReads shelves as user reading list"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:1001
+msgid "(enable USER_ACCOUNTS to get user ID)"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:1006
+msgid "UserID to sync:"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:1011
+msgid "Sync Wanted eBooks to Goodreads shelf:"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:1013
+msgid "Sync Owned eBooks to Goodreads shelf:"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:1018
+msgid "Sync Wanted AudioBooks to Goodreads shelf:"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:1020
+msgid "Sync Owned AudioBooks to Goodreads shelf:"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:1028
+msgid "Delete from GoodReads Wanted shelf if also on Open/Have shelf"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:1035
 msgid "LibraryThing Developer Key:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1031
+#: data/interfaces/bookstrap/config.html:1037
 msgid "optional, for book covers"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1034
+#: data/interfaces/bookstrap/config.html:1040
 msgid ""
 "LibraryThing gives covers of books the other sources have none for. The "
 "key is free with a LibraryThing account."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1035
+#: data/interfaces/bookstrap/config.html:1041
 msgid "Get your developer key at"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1042
+#: data/interfaces/bookstrap/config.html:1048
 msgid "ComicVine Api Key:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1044
+#: data/interfaces/bookstrap/config.html:1050
 msgid "optional"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1053
+#: data/interfaces/bookstrap/config.html:1059
 msgid "Try web search if api returns no results"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1053
+#: data/interfaces/bookstrap/config.html:1059
 msgid "WARNING this may get your api key blocked"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1060
+#: data/interfaces/bookstrap/config.html:1066
 msgid "File Formats"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1063
+#: data/interfaces/bookstrap/config.html:1069
 msgid "eBooks:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1064
+#: data/interfaces/bookstrap/config.html:1070
 msgid "eBook file formats"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1065
-#: data/interfaces/bookstrap/config.html:1072
-#: data/interfaces/bookstrap/config.html:1079
-#: data/interfaces/bookstrap/config.html:1086
+#: data/interfaces/bookstrap/config.html:1071
+#: data/interfaces/bookstrap/config.html:1078
+#: data/interfaces/bookstrap/config.html:1085
+#: data/interfaces/bookstrap/config.html:1092
 msgid "Comma separated file extensions"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1070
+#: data/interfaces/bookstrap/config.html:1076
 msgid "AudioBooks:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1071
+#: data/interfaces/bookstrap/config.html:1077
 msgid "AudioBook file formats"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1077
+#: data/interfaces/bookstrap/config.html:1083
 msgid "Magazines:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1078
+#: data/interfaces/bookstrap/config.html:1084
 msgid "Magazine file formats"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1084
+#: data/interfaces/bookstrap/config.html:1090
 msgid "Comics:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1085
+#: data/interfaces/bookstrap/config.html:1091
 msgid "Comic file formats"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1090
+#: data/interfaces/bookstrap/config.html:1096
 msgid "Comic Genres:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1092
+#: data/interfaces/bookstrap/config.html:1098
 msgid ""
 "eBooks with these genres also search comic provider categories (clear to "
 "disable)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1096
+#: data/interfaces/bookstrap/config.html:1102
 msgid "Book Filters"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1101
+#: data/interfaces/bookstrap/config.html:1107
 msgid "Ignore books with future publication date"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1107
+#: data/interfaces/bookstrap/config.html:1113
 msgid "Ignore books with unknown publication date"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1113
+#: data/interfaces/bookstrap/config.html:1119
 msgid "Ignore books with no isbn"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1119
+#: data/interfaces/bookstrap/config.html:1125
 msgid "Ignore part books and sets"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1125
+#: data/interfaces/bookstrap/config.html:1131
 msgid "Treat invalid language as ignored"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1131
+#: data/interfaces/bookstrap/config.html:1137
 msgid "Add ignored books to database (marked Ignored)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1135
+#: data/interfaces/bookstrap/config.html:1141
 msgid "Imports and Downloads"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1140
+#: data/interfaces/bookstrap/config.html:1146
 msgid "Delete csv file or wishlist after successful import"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1141
+#: data/interfaces/bookstrap/config.html:1147
 msgid "Deletes an imported csv file or wishlist once its books are added."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1147
+#: data/interfaces/bookstrap/config.html:1153
 msgid "Blacklist failed downloads in history table"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1148
+#: data/interfaces/bookstrap/config.html:1154
 msgid "A download that failed is not tried again from the same link."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1154
+#: data/interfaces/bookstrap/config.html:1160
 msgid "Blacklist processed downloads in history table"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1155
+#: data/interfaces/bookstrap/config.html:1161
 msgid "A download that was imported is not downloaded again from the same link."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1161
+#: data/interfaces/bookstrap/config.html:1167
 msgid "Increase delay for previously failed searches"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1162
+#: data/interfaces/bookstrap/config.html:1168
 msgid ""
 "A book that keeps failing is searched for less and less often, to spare "
 "your providers."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1174
+#: data/interfaces/bookstrap/config.html:1180
 msgid "Usenet"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1180
-#: data/interfaces/bookstrap/config.html:1364
+#: data/interfaces/bookstrap/config.html:1186
+#: data/interfaces/bookstrap/config.html:1370
 msgid "NZB Blackhole"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1187
+#: data/interfaces/bookstrap/config.html:1193
 msgid "SABnzbd Host:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1188
+#: data/interfaces/bookstrap/config.html:1194
 msgid "SABnzbd Host"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1191
+#: data/interfaces/bookstrap/config.html:1197
 msgid "SABnzbd Port:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1192
+#: data/interfaces/bookstrap/config.html:1198
 msgid "SABnzbd Port"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1197
-#: data/interfaces/bookstrap/config.html:1198
+#: data/interfaces/bookstrap/config.html:1203
+#: data/interfaces/bookstrap/config.html:1204
 msgid "SABnzbd Username"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1201
+#: data/interfaces/bookstrap/config.html:1207
 msgid "SABnzbd Password:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1202
+#: data/interfaces/bookstrap/config.html:1208
 msgid "SABnzbd Password"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1206
+#: data/interfaces/bookstrap/config.html:1212
 msgid "SABnzbd API Key:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1207
+#: data/interfaces/bookstrap/config.html:1213
 msgid "SABnzbd API Key"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1211
+#: data/interfaces/bookstrap/config.html:1217
 msgid "SABnzbd Category:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1212
+#: data/interfaces/bookstrap/config.html:1218
 msgid "SABnzbd Category"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1213
-#: data/interfaces/bookstrap/config.html:1278
-#: data/interfaces/bookstrap/config.html:1432
-#: data/interfaces/bookstrap/config.html:1487
-#: data/interfaces/bookstrap/config.html:1528
-#: data/interfaces/bookstrap/config.html:1576
-#: data/interfaces/bookstrap/config.html:1625
+#: data/interfaces/bookstrap/config.html:1219
+#: data/interfaces/bookstrap/config.html:1284
+#: data/interfaces/bookstrap/config.html:1438
+#: data/interfaces/bookstrap/config.html:1493
+#: data/interfaces/bookstrap/config.html:1534
+#: data/interfaces/bookstrap/config.html:1582
+#: data/interfaces/bookstrap/config.html:1631
 msgid ""
 "A category (label) for the downloads of LazyLibrarian, so the downloader "
 "keeps them apart from your other downloads and can save them to a folder "
 "of their own."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1216
+#: data/interfaces/bookstrap/config.html:1222
 msgid "SABnzbd URL Base:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1217
-#: data/interfaces/bookstrap/config.html:1417
-#: data/interfaces/bookstrap/config.html:2139
-#: data/interfaces/bookstrap/config.html:2141
-msgid "URL Base"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:1221
-#: data/interfaces/bookstrap/config.html:1286
-#: data/interfaces/bookstrap/config.html:1344
-#: data/interfaces/bookstrap/config.html:1440
-#: data/interfaces/bookstrap/config.html:1491
-#: data/interfaces/bookstrap/config.html:1536
-#: data/interfaces/bookstrap/config.html:1584
-#: data/interfaces/bookstrap/config.html:1637
-msgid "Remote/Local mapping for containers on different hosts"
-msgstr ""
-
 #: data/interfaces/bookstrap/config.html:1223
-#: data/interfaces/bookstrap/config.html:1288
-#: data/interfaces/bookstrap/config.html:1346
-#: data/interfaces/bookstrap/config.html:1442
-#: data/interfaces/bookstrap/config.html:1493
-#: data/interfaces/bookstrap/config.html:1538
-#: data/interfaces/bookstrap/config.html:1586
-#: data/interfaces/bookstrap/config.html:1639
-msgid "Remote Dir:"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:1224
-#: data/interfaces/bookstrap/config.html:1228
-#: data/interfaces/bookstrap/config.html:1289
-#: data/interfaces/bookstrap/config.html:1293
-#: data/interfaces/bookstrap/config.html:1347
-#: data/interfaces/bookstrap/config.html:1351
-#: data/interfaces/bookstrap/config.html:1443
-#: data/interfaces/bookstrap/config.html:1447
-#: data/interfaces/bookstrap/config.html:1494
-#: data/interfaces/bookstrap/config.html:1498
-#: data/interfaces/bookstrap/config.html:1539
-#: data/interfaces/bookstrap/config.html:1543
-#: data/interfaces/bookstrap/config.html:1587
-#: data/interfaces/bookstrap/config.html:1591
-#: data/interfaces/bookstrap/config.html:1640
-#: data/interfaces/bookstrap/config.html:1644
-msgid "Normally leave blank"
+#: data/interfaces/bookstrap/config.html:1423
+#: data/interfaces/bookstrap/config.html:2145
+#: data/interfaces/bookstrap/config.html:2147
+msgid "URL Base"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:1227
@@ -3830,1138 +3789,1179 @@ msgstr ""
 #: data/interfaces/bookstrap/config.html:1542
 #: data/interfaces/bookstrap/config.html:1590
 #: data/interfaces/bookstrap/config.html:1643
+msgid "Remote/Local mapping for containers on different hosts"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:1229
+#: data/interfaces/bookstrap/config.html:1294
+#: data/interfaces/bookstrap/config.html:1352
+#: data/interfaces/bookstrap/config.html:1448
+#: data/interfaces/bookstrap/config.html:1499
+#: data/interfaces/bookstrap/config.html:1544
+#: data/interfaces/bookstrap/config.html:1592
+#: data/interfaces/bookstrap/config.html:1645
+msgid "Remote Dir:"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:1230
+#: data/interfaces/bookstrap/config.html:1234
+#: data/interfaces/bookstrap/config.html:1295
+#: data/interfaces/bookstrap/config.html:1299
+#: data/interfaces/bookstrap/config.html:1353
+#: data/interfaces/bookstrap/config.html:1357
+#: data/interfaces/bookstrap/config.html:1449
+#: data/interfaces/bookstrap/config.html:1453
+#: data/interfaces/bookstrap/config.html:1500
+#: data/interfaces/bookstrap/config.html:1504
+#: data/interfaces/bookstrap/config.html:1545
+#: data/interfaces/bookstrap/config.html:1549
+#: data/interfaces/bookstrap/config.html:1593
+#: data/interfaces/bookstrap/config.html:1597
+#: data/interfaces/bookstrap/config.html:1646
+#: data/interfaces/bookstrap/config.html:1650
+msgid "Normally leave blank"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:1233
+#: data/interfaces/bookstrap/config.html:1298
+#: data/interfaces/bookstrap/config.html:1356
+#: data/interfaces/bookstrap/config.html:1452
+#: data/interfaces/bookstrap/config.html:1503
+#: data/interfaces/bookstrap/config.html:1548
+#: data/interfaces/bookstrap/config.html:1596
+#: data/interfaces/bookstrap/config.html:1649
 msgid "Local Dir:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1234
+#: data/interfaces/bookstrap/config.html:1240
 msgid "Ext Host/Port"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1237
+#: data/interfaces/bookstrap/config.html:1243
 msgid "Use if you need to get sab to download the nzb file from lazylibrarian"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1240
+#: data/interfaces/bookstrap/config.html:1246
 msgid "Test SABnzbd"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1249
+#: data/interfaces/bookstrap/config.html:1255
 msgid "Delete from sabnzbd history"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1256
+#: data/interfaces/bookstrap/config.html:1262
 msgid "NZBGet Host:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1257
+#: data/interfaces/bookstrap/config.html:1263
 msgid "NZBGet Host"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1261
+#: data/interfaces/bookstrap/config.html:1267
 msgid "NZBGet Port"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1267
+#: data/interfaces/bookstrap/config.html:1273
 msgid "NZBGet Username"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1270
-#: data/interfaces/bookstrap/config.html:1321
-#: data/interfaces/bookstrap/config.html:1426
-#: data/interfaces/bookstrap/config.html:1570
-#: data/interfaces/bookstrap/config.html:1619
+#: data/interfaces/bookstrap/config.html:1276
+#: data/interfaces/bookstrap/config.html:1327
+#: data/interfaces/bookstrap/config.html:1432
+#: data/interfaces/bookstrap/config.html:1576
+#: data/interfaces/bookstrap/config.html:1625
 msgid "Password:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1271
+#: data/interfaces/bookstrap/config.html:1277
 msgid "NZBGet Password"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1276
+#: data/interfaces/bookstrap/config.html:1282
 msgid "Category:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1277
+#: data/interfaces/bookstrap/config.html:1283
 msgid "NZBGet Category"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1281
+#: data/interfaces/bookstrap/config.html:1287
 msgid "Priority:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1282
+#: data/interfaces/bookstrap/config.html:1288
 msgid "NZBGet Priority"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1298
+#: data/interfaces/bookstrap/config.html:1304
 msgid "Test NZBget"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1309
+#: data/interfaces/bookstrap/config.html:1315
 msgid "Synology Host:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1310
+#: data/interfaces/bookstrap/config.html:1316
 msgid "Synology Host"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1314
+#: data/interfaces/bookstrap/config.html:1320
 msgid "Synology Port"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1318
+#: data/interfaces/bookstrap/config.html:1324
 msgid "Synology Username"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1322
+#: data/interfaces/bookstrap/config.html:1328
 msgid "Synology Password"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1325
+#: data/interfaces/bookstrap/config.html:1331
 msgid "Directory:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1326
+#: data/interfaces/bookstrap/config.html:1332
 msgid "Synology Directory"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1334
+#: data/interfaces/bookstrap/config.html:1340
 msgid "Use DownloadStation for usenet"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1340
+#: data/interfaces/bookstrap/config.html:1346
 msgid "Use DownloadStation for torrents"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1356
+#: data/interfaces/bookstrap/config.html:1362
 msgid "Test Synology"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1366
+#: data/interfaces/bookstrap/config.html:1372
 msgid "NZB Blackhole Directory:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1367
+#: data/interfaces/bookstrap/config.html:1373
 msgid "NZB Blackhole Directory"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1368
-#: data/interfaces/bookstrap/config.html:1683
+#: data/interfaces/bookstrap/config.html:1374
+#: data/interfaces/bookstrap/config.html:1689
 msgid ""
 "A folder your downloader watches: LazyLibrarian saves the files of what "
 "it found here and the downloader picks them up."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1375
+#: data/interfaces/bookstrap/config.html:1381
 msgid "Pause NZB when added"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1378
+#: data/interfaces/bookstrap/config.html:1384
 msgid "Usenet Retention"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1379
+#: data/interfaces/bookstrap/config.html:1385
 msgid "Retention Maximum Age"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1380
-#: data/interfaces/bookstrap/config.html:2885
-#: data/interfaces/bookstrap/config.html:2893
-#: data/interfaces/bookstrap/config.html:2902
+#: data/interfaces/bookstrap/config.html:1386
+#: data/interfaces/bookstrap/config.html:2891
+#: data/interfaces/bookstrap/config.html:2899
+#: data/interfaces/bookstrap/config.html:2908
 msgid "Days"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1387
+#: data/interfaces/bookstrap/config.html:1393
 msgid "Torrents"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1395
-#: data/interfaces/bookstrap/config.html:1679
+#: data/interfaces/bookstrap/config.html:1401
+#: data/interfaces/bookstrap/config.html:1685
 msgid "Torrent Blackhole"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1402
+#: data/interfaces/bookstrap/config.html:1408
 msgid "Deluge Host:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1403
+#: data/interfaces/bookstrap/config.html:1409
 msgid "Deluge Host"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1406
+#: data/interfaces/bookstrap/config.html:1412
 msgid "Daemon or webUI Port:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1407
+#: data/interfaces/bookstrap/config.html:1413
 msgid "Deluge Port"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1412
+#: data/interfaces/bookstrap/config.html:1418
 msgid "Deluge Certificate:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1413
+#: data/interfaces/bookstrap/config.html:1419
 msgid "webUI only"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1416
+#: data/interfaces/bookstrap/config.html:1422
 msgid "Deluge URL Base:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1422
-#: data/interfaces/bookstrap/config.html:1566
-#: data/interfaces/bookstrap/config.html:1615
+#: data/interfaces/bookstrap/config.html:1428
+#: data/interfaces/bookstrap/config.html:1572
+#: data/interfaces/bookstrap/config.html:1621
 msgid "Username:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1423
+#: data/interfaces/bookstrap/config.html:1429
 msgid "daemon only"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1427
+#: data/interfaces/bookstrap/config.html:1433
 msgid "Deluge Password"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1430
+#: data/interfaces/bookstrap/config.html:1436
 msgid "Deluge Label:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1431
+#: data/interfaces/bookstrap/config.html:1437
 msgid "Deluge Label"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1435
-#: data/interfaces/bookstrap/config.html:1477
-#: data/interfaces/bookstrap/config.html:1632
+#: data/interfaces/bookstrap/config.html:1441
+#: data/interfaces/bookstrap/config.html:1483
+#: data/interfaces/bookstrap/config.html:1638
 msgid "Download directory :"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1436
+#: data/interfaces/bookstrap/config.html:1442
 msgid "use deluge default"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1451
+#: data/interfaces/bookstrap/config.html:1457
 msgid "Test Deluge"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1461
+#: data/interfaces/bookstrap/config.html:1467
 msgid "Transmission Host:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1462
+#: data/interfaces/bookstrap/config.html:1468
 msgid "Transmission host"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1465
+#: data/interfaces/bookstrap/config.html:1471
 msgid "Transmission Port :"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1466
+#: data/interfaces/bookstrap/config.html:1472
 msgid "Transmission port"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1469
+#: data/interfaces/bookstrap/config.html:1475
 msgid "Username :"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1470
+#: data/interfaces/bookstrap/config.html:1476
 msgid "Transmission Username"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1473
+#: data/interfaces/bookstrap/config.html:1479
 msgid "Password :"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1474
+#: data/interfaces/bookstrap/config.html:1480
 msgid "Transmission Password"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1478
+#: data/interfaces/bookstrap/config.html:1484
 msgid "use transmission default"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1481
+#: data/interfaces/bookstrap/config.html:1487
 msgid "Transmission URL Base:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1485
+#: data/interfaces/bookstrap/config.html:1491
 msgid "Transmission label:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1503
+#: data/interfaces/bookstrap/config.html:1509
 msgid "Test Transmission"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1514
+#: data/interfaces/bookstrap/config.html:1520
 msgid "rTorrent Host:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1515
+#: data/interfaces/bookstrap/config.html:1521
 msgid "rTorrent Host"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1518
+#: data/interfaces/bookstrap/config.html:1524
 msgid "rTorrent User:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1519
+#: data/interfaces/bookstrap/config.html:1525
 msgid "rTorrent User"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1522
+#: data/interfaces/bookstrap/config.html:1528
 msgid "rTorrent Password:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1523
+#: data/interfaces/bookstrap/config.html:1529
 msgid "rTorrent Password"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1526
+#: data/interfaces/bookstrap/config.html:1532
 msgid "rTorrent Label:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1527
+#: data/interfaces/bookstrap/config.html:1533
 msgid "rTorrent Label"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1531
+#: data/interfaces/bookstrap/config.html:1537
 msgid "rTorrent Directory:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1532
+#: data/interfaces/bookstrap/config.html:1538
 msgid "use rtorrent default"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1548
+#: data/interfaces/bookstrap/config.html:1554
 msgid "Test rTorrent"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1558
+#: data/interfaces/bookstrap/config.html:1564
 msgid "uTorrent Host:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1559
+#: data/interfaces/bookstrap/config.html:1565
 msgid "uTorrent Host"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1562
+#: data/interfaces/bookstrap/config.html:1568
 msgid "uTorrent Port:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1563
+#: data/interfaces/bookstrap/config.html:1569
 msgid "uTorrent Port"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1567
+#: data/interfaces/bookstrap/config.html:1573
 msgid "uTorrent Username"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1571
+#: data/interfaces/bookstrap/config.html:1577
 msgid "uTorrent Password"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1574
+#: data/interfaces/bookstrap/config.html:1580
 msgid "uTorrent Label:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1575
+#: data/interfaces/bookstrap/config.html:1581
 msgid "uTorrent Label"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1579
+#: data/interfaces/bookstrap/config.html:1585
 msgid "uTorrent URL Base:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1580
-#: data/interfaces/bookstrap/config.html:1629
+#: data/interfaces/bookstrap/config.html:1586
+#: data/interfaces/bookstrap/config.html:1635
 msgid "URL base"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1596
+#: data/interfaces/bookstrap/config.html:1602
 msgid "Test uTorrent"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1607
+#: data/interfaces/bookstrap/config.html:1613
 msgid "qBitTorrent Host:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1608
+#: data/interfaces/bookstrap/config.html:1614
 msgid "qBitTorrent Host"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1611
+#: data/interfaces/bookstrap/config.html:1617
 msgid "qBitTorrent Port:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1612
+#: data/interfaces/bookstrap/config.html:1618
 msgid "qBitTorrent Port"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1616
+#: data/interfaces/bookstrap/config.html:1622
 msgid "qBitTorrent Username"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1620
+#: data/interfaces/bookstrap/config.html:1626
 msgid "qBitTorrent Password"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1623
+#: data/interfaces/bookstrap/config.html:1629
 msgid "qBitTorrent Label/Category:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1624
+#: data/interfaces/bookstrap/config.html:1630
 msgid "qBitTorrent Label/Category"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1628
+#: data/interfaces/bookstrap/config.html:1634
 msgid "qBitTorrent URL Base:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1633
+#: data/interfaces/bookstrap/config.html:1639
 msgid "use qbittorrent default"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1649
+#: data/interfaces/bookstrap/config.html:1655
 msgid "Test qBittorrent"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1661
+#: data/interfaces/bookstrap/config.html:1667
 msgid "Ignore SSL certificate verification"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1672
+#: data/interfaces/bookstrap/config.html:1678
 msgid "Skip qBittorrent login (use HTTP basic auth only)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1681
+#: data/interfaces/bookstrap/config.html:1687
 msgid "Torrent Blackhole Directory:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1682
+#: data/interfaces/bookstrap/config.html:1688
 msgid "Torrent Blackhole Directory"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1689
+#: data/interfaces/bookstrap/config.html:1695
 msgid "Convert magnet links into torrent files"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1696
+#: data/interfaces/bookstrap/config.html:1702
 msgid "Prefer magnet links to torrent files"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1702
+#: data/interfaces/bookstrap/config.html:1708
 msgid "Keep seeding after processing"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1708
+#: data/interfaces/bookstrap/config.html:1714
 msgid "Do not delete if still seeding"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1714
+#: data/interfaces/bookstrap/config.html:1720
 msgid "Delete completed tasks from downloader"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1720
+#: data/interfaces/bookstrap/config.html:1726
 msgid "Delete failed tasks from downloader"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1726
+#: data/interfaces/bookstrap/config.html:1732
 msgid "Delete files if download fails"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1732
+#: data/interfaces/bookstrap/config.html:1738
 msgid "Pause torrents when added"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1748
+#: data/interfaces/bookstrap/config.html:1754
 msgid "Newznab Providers"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1758
-#: data/interfaces/bookstrap/config.html:1817
-#: data/interfaces/bookstrap/config.html:1887
-#: data/interfaces/bookstrap/config.html:2069
-#: data/interfaces/bookstrap/config.html:2295
-#: data/interfaces/bookstrap/config.html:3707
+#: data/interfaces/bookstrap/config.html:1764
+#: data/interfaces/bookstrap/config.html:1823
+#: data/interfaces/bookstrap/config.html:1893
+#: data/interfaces/bookstrap/config.html:2075
+#: data/interfaces/bookstrap/config.html:2301
+#: data/interfaces/bookstrap/config.html:3713
 #: data/interfaces/modern/index.html:93
 msgid "Name"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1759
+#: data/interfaces/bookstrap/config.html:1765
 msgid "Newznab Name"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1760
-#: data/interfaces/bookstrap/config.html:1819
-#: data/interfaces/bookstrap/config.html:1889
-#: data/interfaces/bookstrap/config.html:2071
+#: data/interfaces/bookstrap/config.html:1766
+#: data/interfaces/bookstrap/config.html:1825
+#: data/interfaces/bookstrap/config.html:1895
+#: data/interfaces/bookstrap/config.html:2077
 msgid "display name"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1761
-#: data/interfaces/bookstrap/config.html:1820
-#: data/interfaces/bookstrap/config.html:1890
-#: data/interfaces/bookstrap/config.html:1944
-#: data/interfaces/bookstrap/config.html:1967
-#: data/interfaces/bookstrap/config.html:1990
-#: data/interfaces/bookstrap/config.html:2013
-#: data/interfaces/bookstrap/config.html:2036
-#: data/interfaces/bookstrap/config.html:2072
-#: data/interfaces/bookstrap/config.html:2128
-#: data/interfaces/bookstrap/config.html:2160
-#: data/interfaces/bookstrap/config.html:2215
-#: data/interfaces/bookstrap/config.html:2248
-#: data/interfaces/bookstrap/config.html:2297
+#: data/interfaces/bookstrap/config.html:1767
+#: data/interfaces/bookstrap/config.html:1826
+#: data/interfaces/bookstrap/config.html:1896
+#: data/interfaces/bookstrap/config.html:1950
+#: data/interfaces/bookstrap/config.html:1973
+#: data/interfaces/bookstrap/config.html:1996
+#: data/interfaces/bookstrap/config.html:2019
+#: data/interfaces/bookstrap/config.html:2042
+#: data/interfaces/bookstrap/config.html:2078
+#: data/interfaces/bookstrap/config.html:2134
+#: data/interfaces/bookstrap/config.html:2166
+#: data/interfaces/bookstrap/config.html:2221
+#: data/interfaces/bookstrap/config.html:2254
+#: data/interfaces/bookstrap/config.html:2303
 msgid "Enable provider"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1767
-msgid "Newznab URL"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:1768
-#, python-format
-msgid "Newznab URL #%(number)s"
-msgstr ""
-
 #: data/interfaces/bookstrap/config.html:1773
-msgid "Newznab API Key"
+msgid "Newznab URL"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:1774
 #, python-format
-msgid "Newznab API #%(number)s"
+msgid "Newznab URL #%(number)s"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1778
-#: data/interfaces/bookstrap/config.html:1838
-#: data/interfaces/bookstrap/config.html:1907
-#: data/interfaces/bookstrap/config.html:1949
-#: data/interfaces/bookstrap/config.html:1972
-#: data/interfaces/bookstrap/config.html:1995
-#: data/interfaces/bookstrap/config.html:2018
-#: data/interfaces/bookstrap/config.html:2041
-#: data/interfaces/bookstrap/config.html:2101
-#: data/interfaces/bookstrap/config.html:2145
-#: data/interfaces/bookstrap/config.html:2177
-#: data/interfaces/bookstrap/config.html:2231
-#: data/interfaces/bookstrap/config.html:2277
-#: data/interfaces/bookstrap/config.html:2314
-#: data/interfaces/bookstrap/config.html:3537
-msgid "Priority"
+#: data/interfaces/bookstrap/config.html:1779
+msgid "Newznab API Key"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:1780
-#: data/interfaces/bookstrap/config.html:1840
-#: data/interfaces/bookstrap/config.html:1914
+#, python-format
+msgid "Newznab API #%(number)s"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:1784
+#: data/interfaces/bookstrap/config.html:1844
+#: data/interfaces/bookstrap/config.html:1913
 #: data/interfaces/bookstrap/config.html:1955
 #: data/interfaces/bookstrap/config.html:1978
 #: data/interfaces/bookstrap/config.html:2001
 #: data/interfaces/bookstrap/config.html:2024
 #: data/interfaces/bookstrap/config.html:2047
-#: data/interfaces/bookstrap/config.html:2103
-#: data/interfaces/bookstrap/config.html:2147
-#: data/interfaces/bookstrap/config.html:2179
-#: data/interfaces/bookstrap/config.html:2233
-#: data/interfaces/bookstrap/config.html:2279
-#: data/interfaces/bookstrap/config.html:2316
+#: data/interfaces/bookstrap/config.html:2107
+#: data/interfaces/bookstrap/config.html:2151
+#: data/interfaces/bookstrap/config.html:2183
+#: data/interfaces/bookstrap/config.html:2237
+#: data/interfaces/bookstrap/config.html:2283
+#: data/interfaces/bookstrap/config.html:2320
+#: data/interfaces/bookstrap/config.html:3543
+msgid "Priority"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:1786
+#: data/interfaces/bookstrap/config.html:1846
+#: data/interfaces/bookstrap/config.html:1920
+#: data/interfaces/bookstrap/config.html:1961
+#: data/interfaces/bookstrap/config.html:1984
+#: data/interfaces/bookstrap/config.html:2007
+#: data/interfaces/bookstrap/config.html:2030
+#: data/interfaces/bookstrap/config.html:2053
+#: data/interfaces/bookstrap/config.html:2109
+#: data/interfaces/bookstrap/config.html:2153
+#: data/interfaces/bookstrap/config.html:2185
+#: data/interfaces/bookstrap/config.html:2239
+#: data/interfaces/bookstrap/config.html:2285
+#: data/interfaces/bookstrap/config.html:2322
 msgid "Types"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1787
-#: data/interfaces/bookstrap/config.html:1862
-#: data/interfaces/bookstrap/config.html:2187
-#: data/interfaces/bookstrap/config.html:2287
-#: data/interfaces/bookstrap/config.html:3818
-#: data/interfaces/bookstrap/config.html:3907
+#: data/interfaces/bookstrap/config.html:1793
+#: data/interfaces/bookstrap/config.html:1868
+#: data/interfaces/bookstrap/config.html:2193
+#: data/interfaces/bookstrap/config.html:2293
+#: data/interfaces/bookstrap/config.html:3824
+#: data/interfaces/bookstrap/config.html:3913
 msgid "API Limit"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1789
-#: data/interfaces/bookstrap/config.html:1864
+#: data/interfaces/bookstrap/config.html:1795
+#: data/interfaces/bookstrap/config.html:1870
 msgid "Used"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1793
-#: data/interfaces/bookstrap/config.html:1857
+#: data/interfaces/bookstrap/config.html:1799
+#: data/interfaces/bookstrap/config.html:1863
 msgid "Timeout"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1794
-#: data/interfaces/bookstrap/config.html:1858
+#: data/interfaces/bookstrap/config.html:1800
+#: data/interfaces/bookstrap/config.html:1864
 msgid "general timeout"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1807
+#: data/interfaces/bookstrap/config.html:1813
 msgid "Torznab Providers"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1818
+#: data/interfaces/bookstrap/config.html:1824
 msgid "Torznab Name"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1826
-msgid "Torznab URL"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:1827
-#, python-format
-msgid "Torznab URL #%(number)s"
-msgstr ""
-
 #: data/interfaces/bookstrap/config.html:1832
-msgid "Torznab API Key"
+msgid "Torznab URL"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:1833
 #, python-format
+msgid "Torznab URL #%(number)s"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:1838
+msgid "Torznab API Key"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:1839
+#, python-format
 msgid "Torznab API #%(number)s"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1847
-#: data/interfaces/bookstrap/config.html:1951
-#: data/interfaces/bookstrap/config.html:1974
-#: data/interfaces/bookstrap/config.html:1997
-#: data/interfaces/bookstrap/config.html:2020
-#: data/interfaces/bookstrap/config.html:2043
-#: data/interfaces/bookstrap/config.html:2926
+#: data/interfaces/bookstrap/config.html:1853
+#: data/interfaces/bookstrap/config.html:1957
+#: data/interfaces/bookstrap/config.html:1980
+#: data/interfaces/bookstrap/config.html:2003
+#: data/interfaces/bookstrap/config.html:2026
+#: data/interfaces/bookstrap/config.html:2049
+#: data/interfaces/bookstrap/config.html:2932
 msgid "Seeders"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1849
-#: data/interfaces/bookstrap/config.html:1921
+#: data/interfaces/bookstrap/config.html:1855
+#: data/interfaces/bookstrap/config.html:1927
 msgid "Seed Ratio"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1853
+#: data/interfaces/bookstrap/config.html:1859
 msgid "Seed Duration"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1880
+#: data/interfaces/bookstrap/config.html:1886
 msgid "rss/Wishlist Providers"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1888
+#: data/interfaces/bookstrap/config.html:1894
 msgid "rss Name"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1896
-msgid "rss URL"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:1897
-#, python-format
-msgid "rss URL #%(number)s"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:1901
-msgid "Label"
-msgstr ""
-
 #: data/interfaces/bookstrap/config.html:1902
-msgid "rss label"
+msgid "rss URL"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:1903
 #, python-format
-msgid "rss label #%(number)s"
+msgid "rss URL #%(number)s"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:1907
+msgid "Label"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:1908
+msgid "rss label"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:1909
+#, python-format
+msgid "rss label #%(number)s"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:1915
 #: data/interfaces/modern/book_detail.html:81
 msgid "Pages"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1923
+#: data/interfaces/bookstrap/config.html:1929
 msgid "Seed Minutes"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1936
+#: data/interfaces/bookstrap/config.html:1942
 msgid "Torrent Providers"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1941
-#: data/interfaces/bookstrap/config.html:1943
+#: data/interfaces/bookstrap/config.html:1947
+#: data/interfaces/bookstrap/config.html:1949
 msgid "KAT Host"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1964
-#: data/interfaces/bookstrap/config.html:1966
+#: data/interfaces/bookstrap/config.html:1970
+#: data/interfaces/bookstrap/config.html:1972
 msgid "TPB Host"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:1987
-#: data/interfaces/bookstrap/config.html:1989
+#: data/interfaces/bookstrap/config.html:1993
+#: data/interfaces/bookstrap/config.html:1995
 msgid "torrentdownload host"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2010
-#: data/interfaces/bookstrap/config.html:2012
+#: data/interfaces/bookstrap/config.html:2016
+#: data/interfaces/bookstrap/config.html:2018
 msgid "limetorrent host"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2033
-#: data/interfaces/bookstrap/config.html:2035
+#: data/interfaces/bookstrap/config.html:2039
+#: data/interfaces/bookstrap/config.html:2041
 msgid "audiobookbay host"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2062
+#: data/interfaces/bookstrap/config.html:2068
 msgid "IRC Providers"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2070
+#: data/interfaces/bookstrap/config.html:2076
 msgid "IRC Name"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:2077
-#: data/interfaces/bookstrap/config.html:2078
-#: data/interfaces/bookstrap/config.html:2302
-#: data/interfaces/bookstrap/config.html:2303
-msgid "Server"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:2079
-#, python-format
-msgid "IRC Server #%(number)s"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:2083
 #: data/interfaces/bookstrap/config.html:2084
-msgid "Channel"
+#: data/interfaces/bookstrap/config.html:2308
+#: data/interfaces/bookstrap/config.html:2309
+msgid "Server"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:2085
 #, python-format
-msgid "IRC Channel #%(number)s"
+msgid "IRC Server #%(number)s"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:2089
 #: data/interfaces/bookstrap/config.html:2090
-msgid "BotNick"
+msgid "Channel"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:2091
 #, python-format
-msgid "IRC BotNick #%(number)s"
+msgid "IRC Channel #%(number)s"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:2095
+#: data/interfaces/bookstrap/config.html:2096
+msgid "BotNick"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:2097
 #, python-format
+msgid "IRC BotNick #%(number)s"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:2103
+#, python-format
 msgid "IRC Search #%(number)s"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2119
+#: data/interfaces/bookstrap/config.html:2125
 msgid "Direct Providers"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2124
-#: data/interfaces/bookstrap/config.html:2127
+#: data/interfaces/bookstrap/config.html:2130
+#: data/interfaces/bookstrap/config.html:2133
 msgid "soulseek daemon"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2133
+#: data/interfaces/bookstrap/config.html:2139
 msgid "API Key"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2134
+#: data/interfaces/bookstrap/config.html:2140
 msgid "api key"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2135
+#: data/interfaces/bookstrap/config.html:2141
 msgid "API key to access the daemon"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2140
+#: data/interfaces/bookstrap/config.html:2146
 msgid "normally /"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2156
-#: data/interfaces/bookstrap/config.html:2159
+#: data/interfaces/bookstrap/config.html:2162
+#: data/interfaces/bookstrap/config.html:2165
 msgid "Annas Archive"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2165
+#: data/interfaces/bookstrap/config.html:2171
 msgid "Member Key"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2166
+#: data/interfaces/bookstrap/config.html:2172
 msgid "Key for paid accounts only"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2167
+#: data/interfaces/bookstrap/config.html:2173
 msgid "Member key for API access (paid members only)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2173
+#: data/interfaces/bookstrap/config.html:2179
 msgid ""
 "Downloads from Annas Archive need a paid member key, without one books "
 "are still searched there but not downloaded. For free direct downloads "
 "add a LibGen mirror (e.g. libgen.li) as a Generic (GEN) provider."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2186
+#: data/interfaces/bookstrap/config.html:2192
 #, python-format
 msgid "Daily Downloads: (%(count)s left)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2190
+#: data/interfaces/bookstrap/config.html:2196
 msgid "Max download servers"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2191
+#: data/interfaces/bookstrap/config.html:2197
 msgid "Max servers"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2192
+#: data/interfaces/bookstrap/config.html:2198
 msgid "The maximum number of download servers to try in case of failure"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2244
-#: data/interfaces/bookstrap/config.html:2247
+#: data/interfaces/bookstrap/config.html:2250
+#: data/interfaces/bookstrap/config.html:2253
 msgid "zlibrary host"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2253
-#: data/interfaces/bookstrap/config.html:3231
-#: data/interfaces/bookstrap/config.html:3413
+#: data/interfaces/bookstrap/config.html:2259
+#: data/interfaces/bookstrap/config.html:3237
+#: data/interfaces/bookstrap/config.html:3419
 #: data/interfaces/bookstrap/profile.html:20
 #: data/interfaces/modern/login.html:61 data/interfaces/modern/profile.html:51
 msgid "Email"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2254
+#: data/interfaces/bookstrap/config.html:2260
 msgid "account email"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2255
+#: data/interfaces/bookstrap/config.html:2261
 msgid "Accounts allow greater daily downloads"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2260
+#: data/interfaces/bookstrap/config.html:2266
 msgid "password for user account"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2261
+#: data/interfaces/bookstrap/config.html:2267
 msgid "Password for account"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2266
-#: data/interfaces/bookstrap/config.html:2267
+#: data/interfaces/bookstrap/config.html:2272
 #: data/interfaces/bookstrap/config.html:2273
+#: data/interfaces/bookstrap/config.html:2279
 msgid "Remix userid"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2272
+#: data/interfaces/bookstrap/config.html:2278
 msgid "Remix userkey"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2286
+#: data/interfaces/bookstrap/config.html:2292
 #, python-format
 msgid "Daily Downloads: (used %(count)s)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2304
+#: data/interfaces/bookstrap/config.html:2310
 #, python-format
 msgid "GEN server #%(number)s"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2310
+#: data/interfaces/bookstrap/config.html:2316
 #, python-format
 msgid "GEN Search #%(number)s"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2337
+#: data/interfaces/bookstrap/config.html:2343
 msgid "Intervals"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2339
+#: data/interfaces/bookstrap/config.html:2345
 msgid "Book Search Interval:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2341
-#: data/interfaces/bookstrap/config.html:2350
-#: data/interfaces/bookstrap/config.html:2360
-#: data/interfaces/bookstrap/config.html:2368
-#: data/interfaces/bookstrap/config.html:2376
-#: data/interfaces/bookstrap/config.html:2384
-#: data/interfaces/bookstrap/config.html:2392
-#: data/interfaces/bookstrap/config.html:2400
-#: data/interfaces/bookstrap/config.html:2884
-#: data/interfaces/bookstrap/config.html:2892
-#: data/interfaces/bookstrap/config.html:2901
-#: data/interfaces/bookstrap/config.html:2910
-#: data/interfaces/bookstrap/config.html:2917
-#: data/interfaces/bookstrap/config.html:2925
+#: data/interfaces/bookstrap/config.html:2347
+#: data/interfaces/bookstrap/config.html:2356
+#: data/interfaces/bookstrap/config.html:2366
+#: data/interfaces/bookstrap/config.html:2374
+#: data/interfaces/bookstrap/config.html:2382
+#: data/interfaces/bookstrap/config.html:2390
+#: data/interfaces/bookstrap/config.html:2398
+#: data/interfaces/bookstrap/config.html:2406
+#: data/interfaces/bookstrap/config.html:2890
+#: data/interfaces/bookstrap/config.html:2898
+#: data/interfaces/bookstrap/config.html:2907
+#: data/interfaces/bookstrap/config.html:2916
+#: data/interfaces/bookstrap/config.html:2923
+#: data/interfaces/bookstrap/config.html:2931
 msgid "0 to disable"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2342
-#: data/interfaces/bookstrap/config.html:2351
-#: data/interfaces/bookstrap/config.html:2369
-#: data/interfaces/bookstrap/config.html:2385
+#: data/interfaces/bookstrap/config.html:2348
+#: data/interfaces/bookstrap/config.html:2357
+#: data/interfaces/bookstrap/config.html:2375
+#: data/interfaces/bookstrap/config.html:2391
 msgid "Minutes"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2344
+#: data/interfaces/bookstrap/config.html:2350
 msgid ""
 "How often the providers are searched for the books you want, 0 turns the "
 "search off."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2348
+#: data/interfaces/bookstrap/config.html:2354
 msgid "Magazine Search Interval:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2353
+#: data/interfaces/bookstrap/config.html:2359
 msgid ""
 "How often the providers are searched for new issues of your magazines, 0 "
 "turns the search off."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2358
+#: data/interfaces/bookstrap/config.html:2364
 msgid "Comic Search Interval:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2366
+#: data/interfaces/bookstrap/config.html:2372
 msgid "rss Search Interval:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2371
+#: data/interfaces/bookstrap/config.html:2377
 msgid "How often the rss feeds of your providers are read for books you want."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2374
+#: data/interfaces/bookstrap/config.html:2380
 msgid "Wishlist Search Interval:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2379
+#: data/interfaces/bookstrap/config.html:2385
 msgid "How often your wishlists are checked for books to add."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2382
+#: data/interfaces/bookstrap/config.html:2388
 msgid "Post-Processing Interval:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2385
+#: data/interfaces/bookstrap/config.html:2391
 msgid "How often to check for new downloads"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2387
+#: data/interfaces/bookstrap/config.html:2393
 msgid ""
 "How often the download folders are checked for finished downloads to move"
 " into the library."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2390
+#: data/interfaces/bookstrap/config.html:2396
 msgid "Post-Processing Delay:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2393
+#: data/interfaces/bookstrap/config.html:2399
 msgid "How long to wait after download is complete before processing"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2393
+#: data/interfaces/bookstrap/config.html:2399
 msgid "Seconds"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2395
+#: data/interfaces/bookstrap/config.html:2401
 msgid ""
 "How long to wait after a download is finished before it is processed, so "
 "the downloader has time to unpack it."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2398
+#: data/interfaces/bookstrap/config.html:2404
 msgid "Version Check Interval:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2412
+#: data/interfaces/bookstrap/config.html:2418
 msgid "Auto Update when new version found"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2413
+#: data/interfaces/bookstrap/config.html:2419
 msgid ""
 "This will auto update if the task finds a new version. Does not apply to "
 "manual version checks"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2416
+#: data/interfaces/bookstrap/config.html:2422
 msgid "Setting a scan interval to zero disables the task"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2421
+#: data/interfaces/bookstrap/config.html:2427
 msgid "Missing Book Status:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2432
+#: data/interfaces/bookstrap/config.html:2438
 msgid "Status for missing/deleted ebooks"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2436
+#: data/interfaces/bookstrap/config.html:2442
 msgid "New Book Status:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2447
+#: data/interfaces/bookstrap/config.html:2453
 msgid "Status for new ebooks by existing authors"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2452
+#: data/interfaces/bookstrap/config.html:2458
 msgid "New AudioBook Status:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2463
+#: data/interfaces/bookstrap/config.html:2469
 msgid "Status for new audiobooks by existing authors"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2468
+#: data/interfaces/bookstrap/config.html:2474
 msgid "New Authors eBook Status:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2479
+#: data/interfaces/bookstrap/config.html:2485
 msgid "Status for ebooks by new authors"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2484
+#: data/interfaces/bookstrap/config.html:2490
 msgid "New Authors AudioBook Status:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2495
+#: data/interfaces/bookstrap/config.html:2501
 msgid "Status for audiobooks by new authors"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2499
+#: data/interfaces/bookstrap/config.html:2505
 msgid "New Found Status:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2510
+#: data/interfaces/bookstrap/config.html:2516
 msgid "Status for new downloads and items found on scan"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2513
+#: data/interfaces/bookstrap/config.html:2519
 msgid "New Series Status:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2524
+#: data/interfaces/bookstrap/config.html:2530
 msgid "Should we monitor/download new books in the series"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2533
+#: data/interfaces/bookstrap/config.html:2539
 msgid "Include other books by new authors"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2534
+#: data/interfaces/bookstrap/config.html:2540
 msgid ""
 "This will include details for other books by new authors found in "
 "wishlists or csv files, or when running libraryscan or manually importing"
 " a book by a new author"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2540
+#: data/interfaces/bookstrap/config.html:2546
 msgid "Include all contributing authors for a book"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2541
+#: data/interfaces/bookstrap/config.html:2547
 msgid ""
 "This will import details for contributing authors, not just the "
 "\"primary\" author of a book"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2547
+#: data/interfaces/bookstrap/config.html:2553
 msgid "Periodically delete secondaries"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2548
+#: data/interfaces/bookstrap/config.html:2554
 msgid ""
 "This will delete authors who are only listed as secondary, not as the "
 "\"primary\" author of any book"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2552
+#: data/interfaces/bookstrap/config.html:2558
 msgid "External Programs"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2554
+#: data/interfaces/bookstrap/config.html:2560
 msgid "Additional PreProcessor program:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2556
+#: data/interfaces/bookstrap/config.html:2562
 msgid ""
 "Path to additional preprocessor to run before importing books into the "
 "library"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2557
+#: data/interfaces/bookstrap/config.html:2563
 msgid "Test preprocessor"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2560
+#: data/interfaces/bookstrap/config.html:2566
 msgid "ebook-convert program:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2561
+#: data/interfaces/bookstrap/config.html:2567
 msgid "ebook-convert program"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2562
+#: data/interfaces/bookstrap/config.html:2568
 msgid "Path to \"ebook-convert\" to convert book formats"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2563
+#: data/interfaces/bookstrap/config.html:2569
 msgid "Test ebook-convert"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2566
+#: data/interfaces/bookstrap/config.html:2572
 msgid "ffmpeg program:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2567
+#: data/interfaces/bookstrap/config.html:2573
 msgid "ffmpeg program"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2568
+#: data/interfaces/bookstrap/config.html:2574
 msgid "Path to \"ffmpeg\" to merge audiobook parts or add tags"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2571
+#: data/interfaces/bookstrap/config.html:2577
 msgid "ffmpeg output extension:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2572
+#: data/interfaces/bookstrap/config.html:2578
 msgid "leave blank to use input extension"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2573
+#: data/interfaces/bookstrap/config.html:2579
 msgid "If you need to force a particular output type"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2574
+#: data/interfaces/bookstrap/config.html:2580
 msgid "Test ffmpeg"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2580
+#: data/interfaces/bookstrap/config.html:2586
 msgid "git program:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2581
+#: data/interfaces/bookstrap/config.html:2587
 msgid "git program"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2582
+#: data/interfaces/bookstrap/config.html:2588
 msgid "Git program unless already in your path. Usually leave this blank"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2586
+#: data/interfaces/bookstrap/config.html:2592
 msgid "Link creation program:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2587
+#: data/interfaces/bookstrap/config.html:2593
 msgid "link program"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2588
+#: data/interfaces/bookstrap/config.html:2594
 msgid "Program to create a link to large files"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2593
+#: data/interfaces/bookstrap/config.html:2599
 msgid ""
 "Only if you keep your books in Calibre. LazyLibrarian then hands every "
 "downloaded book over to Calibre: with calibredb, the command line program"
@@ -4971,805 +4971,791 @@ msgid ""
 "use Calibre."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2595
+#: data/interfaces/bookstrap/config.html:2601
 msgid "Calibredb import program:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2596
+#: data/interfaces/bookstrap/config.html:2602
 msgid "calibredb program"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2597
+#: data/interfaces/bookstrap/config.html:2603
 msgid "Path to \"calibredb\" to import books into a calibre library"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2598
+#: data/interfaces/bookstrap/config.html:2604
 msgid "Test calibredb"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2604
+#: data/interfaces/bookstrap/config.html:2610
 msgid "Use Calibre Content Server"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2605
+#: data/interfaces/bookstrap/config.html:2611
 msgid ""
 "calibredb adds the books through a running Calibre content server at the "
 "address below instead of opening the library files itself: for a library "
 "on another computer, or while the Calibre app has the library open."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2609
+#: data/interfaces/bookstrap/config.html:2615
 msgid "Calibre Server:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2614
+#: data/interfaces/bookstrap/config.html:2620
 msgid "Calibre Username:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2618
+#: data/interfaces/bookstrap/config.html:2624
 msgid "Calibre Password:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2624
+#: data/interfaces/bookstrap/config.html:2630
 msgid "Calibre Books Auto Add Directory:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2626
-#: data/interfaces/bookstrap/config.html:2699
+#: data/interfaces/bookstrap/config.html:2632
+#: data/interfaces/bookstrap/config.html:2705
 msgid "Directory for a copy to be placed for auto add process"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2632
+#: data/interfaces/bookstrap/config.html:2638
 msgid "Use calibredb to import ebooks"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2638
+#: data/interfaces/bookstrap/config.html:2644
 msgid "Use calibredb to import comics"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2644
+#: data/interfaces/bookstrap/config.html:2650
 msgid "Use calibredb to import magazines"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2650
+#: data/interfaces/bookstrap/config.html:2656
 msgid "Use magazine title as author"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2656
+#: data/interfaces/bookstrap/config.html:2662
 msgid "Use magazine issue as title"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2662
+#: data/interfaces/bookstrap/config.html:2668
 msgid "Overwrite existing formats on import"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2668
+#: data/interfaces/bookstrap/config.html:2674
 msgid "Keep a copy of the book in the local library"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2674
+#: data/interfaces/bookstrap/config.html:2680
 msgid "Only add eBook, not opf or jpg"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2680
+#: data/interfaces/bookstrap/config.html:2686
 msgid "Add genre and wishlist tags to Calibre"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2686
+#: data/interfaces/bookstrap/config.html:2692
 msgid "Add genres as tags to Calibre"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2692
+#: data/interfaces/bookstrap/config.html:2698
 msgid "Add wishlist name as tag to Calibre"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2697
+#: data/interfaces/bookstrap/config.html:2703
 msgid "Calibre Magazines Auto Add Directory:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2705
+#: data/interfaces/bookstrap/config.html:2711
 msgid "Keep a copy of the magazine in the local library"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2711
+#: data/interfaces/bookstrap/config.html:2717
 msgid "Only add magazine, not opf or jpg"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2718
+#: data/interfaces/bookstrap/config.html:2724
 msgid "Filename Formatting"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2719
+#: data/interfaces/bookstrap/config.html:2725
 msgid "Note: Calibre may override ebook folder and filename patterns"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2721
+#: data/interfaces/bookstrap/config.html:2727
 msgid "Series Pattern: ($Series variable)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2723
+#: data/interfaces/bookstrap/config.html:2729
 msgid ""
 "Options: $SerName, $FmtName, $Language, $SerNum, $FmtNum, $PadNum, "
 "$PubYear, $SerYear, $$, any string."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2724
 #: data/interfaces/bookstrap/config.html:2730
 #: data/interfaces/bookstrap/config.html:2736
-#: data/interfaces/bookstrap/config.html:2743
-#: data/interfaces/bookstrap/config.html:2750
-#: data/interfaces/bookstrap/config.html:2758
-#: data/interfaces/bookstrap/config.html:2765
-#: data/interfaces/bookstrap/config.html:2772
-#: data/interfaces/bookstrap/config.html:2795
-#: data/interfaces/bookstrap/config.html:2814
-#: data/interfaces/bookstrap/config.html:2822
+#: data/interfaces/bookstrap/config.html:2742
+#: data/interfaces/bookstrap/config.html:2749
+#: data/interfaces/bookstrap/config.html:2756
+#: data/interfaces/bookstrap/config.html:2764
+#: data/interfaces/bookstrap/config.html:2771
+#: data/interfaces/bookstrap/config.html:2778
+#: data/interfaces/bookstrap/config.html:2801
+#: data/interfaces/bookstrap/config.html:2820
+#: data/interfaces/bookstrap/config.html:2828
 msgid "Example:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2727
+#: data/interfaces/bookstrap/config.html:2733
 msgid "Series Name Pattern: ($FmtName variable)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2729
+#: data/interfaces/bookstrap/config.html:2735
 msgid "Options: $SerName, $Language, $PubYear, $SerYear, $$, any string."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2733
+#: data/interfaces/bookstrap/config.html:2739
 msgid "Series Number Pattern: ($FmtNum variable)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2735
+#: data/interfaces/bookstrap/config.html:2741
 msgid "Options: $SerNum, $PadNum, $PubYear, $SerYear, $$, any string."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2739
+#: data/interfaces/bookstrap/config.html:2745
 msgid "eBook Foldername Pattern:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2740
+#: data/interfaces/bookstrap/config.html:2746
 msgid "eBook Destination Folder"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2741
-#: data/interfaces/bookstrap/config.html:2748
-#: data/interfaces/bookstrap/config.html:2756
+#: data/interfaces/bookstrap/config.html:2747
+#: data/interfaces/bookstrap/config.html:2754
+#: data/interfaces/bookstrap/config.html:2762
 msgid ""
 "Options: $Author, $SortAuthor, $Title, $SortTitle, $Language, $Series, "
 "$SerName, $SerNum, $FmtName, $FmtNum, $PadNum, $PubYear, $SerYear, "
 "$Abridged, $$, any string."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2742
-#: data/interfaces/bookstrap/config.html:2749
-#: data/interfaces/bookstrap/config.html:2757
+#: data/interfaces/bookstrap/config.html:2748
+#: data/interfaces/bookstrap/config.html:2755
+#: data/interfaces/bookstrap/config.html:2763
 msgid "Current limitation: Each title has to be in unique subfolder"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2746
+#: data/interfaces/bookstrap/config.html:2752
 msgid "eBook Filename Pattern:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2747
+#: data/interfaces/bookstrap/config.html:2753
 msgid "eBook Destination File"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2754
+#: data/interfaces/bookstrap/config.html:2760
 msgid "AudioBook Foldername Pattern:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2755
+#: data/interfaces/bookstrap/config.html:2761
 msgid "AudioBook Destination Folder"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2761
+#: data/interfaces/bookstrap/config.html:2767
 msgid "AudioBook Filename Pattern:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2762
+#: data/interfaces/bookstrap/config.html:2768
 msgid "audioBook Destination File"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2763
+#: data/interfaces/bookstrap/config.html:2769
 msgid ""
 "Options: $Author, $SortAuthor, $Title, $SortTitle, $Language, $Series, "
 "$SerName, $SerNum, $FmtName, $FmtNum, $PadNum, $PubYear, $SerYear, "
 "$Abridged, $Part, $Total, $$, any string."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2764
+#: data/interfaces/bookstrap/config.html:2770
 msgid "Current limitation: Has to include $Title or $SortTitle and $Part"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2768
+#: data/interfaces/bookstrap/config.html:2774
 msgid "AudioBook Filename Pattern for single file:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2769
+#: data/interfaces/bookstrap/config.html:2775
 msgid "Single file audioBook"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2770
+#: data/interfaces/bookstrap/config.html:2776
 msgid ""
 "Options: $Author, $SortAuthor, $Title, $SortTitle, $Language, $Series, "
 "$SerName, $SerNum, $FmtName, $FmtNum, $PadNum, $PubYear, $SerYear, "
 "$Abridged $$, any string."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2771
+#: data/interfaces/bookstrap/config.html:2777
 msgid "Current limitation: Has to include $Title or $SortTitle"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2779
+#: data/interfaces/bookstrap/config.html:2785
 msgid "Keep original files"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2780
+#: data/interfaces/bookstrap/config.html:2786
 msgid ""
 "Copies downloads into the library instead of moving them, the downloader "
 "keeps its files (to go on seeding, for example)."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2786
+#: data/interfaces/bookstrap/config.html:2792
 msgid "Only import one format of an ebook if multiple formats downloaded"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2787
+#: data/interfaces/bookstrap/config.html:2793
 msgid ""
 "When a download holds a book in several formats, only the first of the "
 "eBook formats listed under Filters is imported."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2791
+#: data/interfaces/bookstrap/config.html:2797
 msgid "Magazine Foldername Pattern:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2792
+#: data/interfaces/bookstrap/config.html:2798
 msgid "Magazines Destination Folder"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2793
+#: data/interfaces/bookstrap/config.html:2799
 msgid ""
 "Absolute path, or inside book folder. Options: $Title, $IssueDate, "
 "$IssueYear, $IssueVol, $IssueNum, $IssueMonth, $IssueMNum, $IssueDay, any"
 " string"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2794
+#: data/interfaces/bookstrap/config.html:2800
 msgid ""
 "All options are discretionary but Title is recommended unless included in"
 " Filename to prevent issue name collisions"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2801
+#: data/interfaces/bookstrap/config.html:2807
 msgid "Magazines inside book folder"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2807
+#: data/interfaces/bookstrap/config.html:2813
 msgid "Delete folder and magazine details when last issue is removed"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2810
+#: data/interfaces/bookstrap/config.html:2816
 msgid "Magazine Filename Pattern:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2811
+#: data/interfaces/bookstrap/config.html:2817
 msgid "Magazine Issue Filename"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2812
+#: data/interfaces/bookstrap/config.html:2818
 msgid ""
 "Options: $Title, $IssueDate, $IssueYear, $IssueVol, $IssueNum, "
 "$IssueMonth, $IssueMNum, $IssueDay, any string"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2813
+#: data/interfaces/bookstrap/config.html:2819
 msgid ""
 "Current limitation: Filename must contain IssueDate, or IssueYear and one"
 " of IssueNum/IssueMonth/IssueMNum"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2819
+#: data/interfaces/bookstrap/config.html:2825
 msgid "Comic Foldername Pattern:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2820
+#: data/interfaces/bookstrap/config.html:2826
 msgid "Comics Destination Folder"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2821
+#: data/interfaces/bookstrap/config.html:2827
 msgid "Absolute path, or inside book folder"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2821
+#: data/interfaces/bookstrap/config.html:2827
 msgid "Options: $Title, $Issue, $Publisher, any string"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2828
+#: data/interfaces/bookstrap/config.html:2834
 msgid "Comics inside book folder"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2834
+#: data/interfaces/bookstrap/config.html:2840
 msgid "Delete folder and comic details when last issue is removed"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2841
+#: data/interfaces/bookstrap/config.html:2847
 msgid "Folders"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2843
+#: data/interfaces/bookstrap/config.html:2849
 msgid "Download Directories:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2844
+#: data/interfaces/bookstrap/config.html:2850
 msgid "Download Directory"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2845
+#: data/interfaces/bookstrap/config.html:2851
 msgid "Comma separated list of folders where downloaders place books"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2849
+#: data/interfaces/bookstrap/config.html:2855
 msgid "eBook Library Folder:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2850
+#: data/interfaces/bookstrap/config.html:2856
 msgid "eBook Library Folder"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2851
+#: data/interfaces/bookstrap/config.html:2857
 msgid ""
 "The folder of your eBooks. New books are put here, and a Library Scan "
 "finds the books you already have here."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2856
+#: data/interfaces/bookstrap/config.html:2862
 msgid "AudioBook Library Folder:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2857
+#: data/interfaces/bookstrap/config.html:2863
 msgid "AudioBook Library Folder"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2858
+#: data/interfaces/bookstrap/config.html:2864
 msgid ""
 "The folder of your audiobooks. Keep it apart from the eBook folder: "
 "audiobooks have folder and file name patterns of their own."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2862
+#: data/interfaces/bookstrap/config.html:2868
 msgid "Alternate Import/Export Folder:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2863
+#: data/interfaces/bookstrap/config.html:2869
 msgid "Alternate Directory"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2864
+#: data/interfaces/bookstrap/config.html:2870
 msgid "Directory for wishlists and manually importing books"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2866
+#: data/interfaces/bookstrap/config.html:2872
 msgid ""
 "If \"keep original files\" is not set, LazyLibrarian can delete this "
 "folder after import"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2870
+#: data/interfaces/bookstrap/config.html:2876
 #: data/interfaces/bookstrap/users.html:50
 #: data/interfaces/modern/users.html:113 data/interfaces/modern/users.html:115
 msgid "Permissions"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2872
+#: data/interfaces/bookstrap/config.html:2878
 #: data/interfaces/bookstrap/logs.html:53
 #: data/interfaces/bookstrap/logs.html:68
 msgid "File"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2874
+#: data/interfaces/bookstrap/config.html:2880
 msgid "Directory"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2877
+#: data/interfaces/bookstrap/config.html:2883
 msgid "Permissions should be 3 or 4 digits"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2877
+#: data/interfaces/bookstrap/config.html:2883
 msgid "Defaults are File:644 Directory:755"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2880
+#: data/interfaces/bookstrap/config.html:2886
 msgid "Miscellaneous"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2882
+#: data/interfaces/bookstrap/config.html:2888
 msgid "Cache expire after:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2887
+#: data/interfaces/bookstrap/config.html:2893
 msgid ""
 "How long the details fetched from the info sources are kept before they "
 "are fetched again."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2890
+#: data/interfaces/bookstrap/config.html:2896
 msgid "Backup database every:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2895
+#: data/interfaces/bookstrap/config.html:2901
 msgid "How often a backup copy of the database is made."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2899
+#: data/interfaces/bookstrap/config.html:2905
 msgid "Max Magazine Issue Age:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2904
+#: data/interfaces/bookstrap/config.html:2910
 msgid ""
 "For a magazine you have no issues of yet, older issues than this are not "
 "downloaded."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2908
+#: data/interfaces/bookstrap/config.html:2914
 msgid "Remove failed tasks after:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2915
+#: data/interfaces/bookstrap/config.html:2921
 msgid "Abort stalled downloads after:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2918
+#: data/interfaces/bookstrap/config.html:2924
 msgid "Hours (0% progress)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2920
+#: data/interfaces/bookstrap/config.html:2926
 msgid "A download that makes no progress for this long is stopped."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2923
+#: data/interfaces/bookstrap/config.html:2929
 msgid "Minimum seeders for torrent results:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2928
+#: data/interfaces/bookstrap/config.html:2934
 msgid "Torrents with fewer seeders are left out, 0 turns this off."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2931
+#: data/interfaces/bookstrap/config.html:2937
 msgid "Search Match Ratio:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2933
+#: data/interfaces/bookstrap/config.html:2939
 msgid "Search Match Ratio (percent)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2936
+#: data/interfaces/bookstrap/config.html:2942
 msgid ""
 "How alike (in percent) the title and author of a search result must be to"
 " a book you want to count as a match. A lower number finds more, and more"
 " wrong books too."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2939
+#: data/interfaces/bookstrap/config.html:2945
 msgid "Download Match Ratio:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2941
+#: data/interfaces/bookstrap/config.html:2947
 msgid "Download Match Ratio (percent)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2944
+#: data/interfaces/bookstrap/config.html:2950
 msgid ""
 "How alike (in percent) the name of a downloaded file must be to the book "
 "for it to be imported."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2947
+#: data/interfaces/bookstrap/config.html:2953
 msgid "Provider Priority Weighting:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2949
+#: data/interfaces/bookstrap/config.html:2955
 msgid "Priority weight"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2950
+#: data/interfaces/bookstrap/config.html:2956
 msgid "Multiplier"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2952
+#: data/interfaces/bookstrap/config.html:2958
 msgid ""
 "0 = prefer match percentage. Higher values make downloader priority more "
 "important when selecting \"best\" match"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2955
+#: data/interfaces/bookstrap/config.html:2961
 msgid "Maximum Search Pages:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2956
-#: data/interfaces/bookstrap/config.html:2961
-#: data/interfaces/bookstrap/config.html:2966
+#: data/interfaces/bookstrap/config.html:2962
+#: data/interfaces/bookstrap/config.html:2967
+#: data/interfaces/bookstrap/config.html:2972
 msgid "0 for no limit"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2957
+#: data/interfaces/bookstrap/config.html:2963
 msgid ""
 "How many pages of results are read from a provider in one search, 0 for "
 "all of them."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2960
+#: data/interfaces/bookstrap/config.html:2966
 msgid "Maximum Author Pages:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2962
+#: data/interfaces/bookstrap/config.html:2968
 msgid ""
 "How many pages of the book list of an author are read from the info "
 "source, 0 for all of them."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2965
+#: data/interfaces/bookstrap/config.html:2971
 msgid "Maximum Coverwall Images:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2967
+#: data/interfaces/bookstrap/config.html:2973
 msgid "How many covers the Cover Wall shows at most."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2974
+#: data/interfaces/bookstrap/config.html:2980
 msgid "Cover creation program:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2975
+#: data/interfaces/bookstrap/config.html:2981
 msgid "Cover creation program"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2976
+#: data/interfaces/bookstrap/config.html:2982
 msgid ""
 "Program for creating magazine covers (see wiki for details) Leave blank "
 "to use a local copy of ghostscript, or PythonMagick or Wand interfaces to"
 " ImageMagick"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2982
+#: data/interfaces/bookstrap/config.html:2988
 msgid "Create cover files for magazines"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2983
+#: data/interfaces/bookstrap/config.html:2989
 msgid "Saves the first page of each issue as its cover picture."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:2989
+#: data/interfaces/bookstrap/config.html:2995
 msgid "Create opf files for magazines"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3000
+#: data/interfaces/bookstrap/config.html:3006
 msgid "Create cover files for comics"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3006
+#: data/interfaces/bookstrap/config.html:3012
 msgid "Create opf files for comics"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3016
+#: data/interfaces/bookstrap/config.html:3022
 msgid "Prefer data in opf files over embedded ebook data"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3022
+#: data/interfaces/bookstrap/config.html:3028
 msgid "Create opf files for ebooks"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3028
+#: data/interfaces/bookstrap/config.html:3034
 msgid "Full scan"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3029
+#: data/interfaces/bookstrap/config.html:3035
 msgid ""
 "This will remove database entries for books removed from the download "
 "location or no longer listed at goodreads/googlebooks"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3035
+#: data/interfaces/bookstrap/config.html:3041
 msgid "Import one book per directory"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3036
+#: data/interfaces/bookstrap/config.html:3042
 msgid ""
 "Tick this if you keep multiple formats of the same book in the same "
 "directory"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3042
+#: data/interfaces/bookstrap/config.html:3048
 msgid "Rename existing books on libraryscan"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3043
+#: data/interfaces/bookstrap/config.html:3049
 msgid "Renames the books a library scan finds by the file name patterns."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3050
+#: data/interfaces/bookstrap/config.html:3056
 msgid "Rename existing magazines on libraryscan"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3057
+#: data/interfaces/bookstrap/config.html:3063
 msgid "Add New Authors"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3058
+#: data/interfaces/bookstrap/config.html:3064
 msgid ""
 "A library scan adds the authors of the books it finds who are not in your"
 " library yet."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3064
+#: data/interfaces/bookstrap/config.html:3070
 msgid "Add Series Info"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3070
+#: data/interfaces/bookstrap/config.html:3076
 msgid "Ignore single-book series"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3076
+#: data/interfaces/bookstrap/config.html:3082
 msgid "Ignore non-integer series members"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3082
+#: data/interfaces/bookstrap/config.html:3088
 msgid "Search when added"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3083
+#: data/interfaces/bookstrap/config.html:3089
 msgid "Searches for a book as soon as it is added."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3090
+#: data/interfaces/bookstrap/config.html:3096
 msgid "Quick open single issues of magazines"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3098
+#: data/interfaces/bookstrap/config.html:3104
 msgid "Quick open single issues of comics"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3103
+#: data/interfaces/bookstrap/config.html:3109
 msgid "eBook Conversions"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3105
+#: data/interfaces/bookstrap/config.html:3111
 msgid "eBook wanted formats:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3106
+#: data/interfaces/bookstrap/config.html:3112
 msgid "wanted formats"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3107
+#: data/interfaces/bookstrap/config.html:3113
 msgid ""
 "The formats each eBook is converted to after it is downloaded, with the "
 "ebook-convert program of Calibre (under External Programs)."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3113
+#: data/interfaces/bookstrap/config.html:3119
 msgid "Keep downloaded opf"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3119
+#: data/interfaces/bookstrap/config.html:3125
 msgid "Keep downloaded jpg"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3125
+#: data/interfaces/bookstrap/config.html:3131
 msgid "Delete unwanted filetypes"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3126
+#: data/interfaces/bookstrap/config.html:3132
 msgid "Deletes the formats of a book that are not in the list of wanted formats."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3130
+#: data/interfaces/bookstrap/config.html:3136
 msgid "AudioBook Conversions"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3132
+#: data/interfaces/bookstrap/config.html:3138
 msgid "ffmpeg options:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3133
+#: data/interfaces/bookstrap/config.html:3139
 msgid "audio options"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3139
+#: data/interfaces/bookstrap/config.html:3145
 msgid "Write audio tags"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3140
+#: data/interfaces/bookstrap/config.html:3146
 msgid "Writes the author, title and series into the tags of the audio files."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3146
+#: data/interfaces/bookstrap/config.html:3152
 msgid "Create single file audiobook"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3147
+#: data/interfaces/bookstrap/config.html:3153
 msgid "Joins the parts of an audiobook into one file, with ffmpeg."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3153
+#: data/interfaces/bookstrap/config.html:3159
 msgid "Create zip of audio parts"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3154
+#: data/interfaces/bookstrap/config.html:3160
 msgid ""
 "Packs the parts of an audiobook into one zip file as well, easier to "
 "download."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3160
+#: data/interfaces/bookstrap/config.html:3166
 msgid "Keep separate parts"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3164
+#: data/interfaces/bookstrap/config.html:3170
 msgid "Magazine Conversions"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3169
+#: data/interfaces/bookstrap/config.html:3175
 msgid "Swap Coverpage"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3172
+#: data/interfaces/bookstrap/config.html:3178
 msgid "Resolution (dpi):"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3173
+#: data/interfaces/bookstrap/config.html:3179
 msgid "0 for no change"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3179
+#: data/interfaces/bookstrap/config.html:3185
 msgid "Tag PDF file"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3191
+#: data/interfaces/bookstrap/config.html:3197
 msgid "Options"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3195
+#: data/interfaces/bookstrap/config.html:3201
 msgid "Notification language:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3198
+#: data/interfaces/bookstrap/config.html:3204
 msgid "Same as the interface"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3212
+#: data/interfaces/bookstrap/config.html:3218
 msgid "Show title in download notification"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3218
+#: data/interfaces/bookstrap/config.html:3224
 msgid "Show url in download notification"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3218
+#: data/interfaces/bookstrap/config.html:3224
 msgid "(WARNING may contain api key)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3224
+#: data/interfaces/bookstrap/config.html:3230
 msgid "Notifiers"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3236
-#: data/interfaces/bookstrap/config.html:3658
-msgid "Custom"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:3253
-#: data/interfaces/bookstrap/config.html:3286
-#: data/interfaces/bookstrap/config.html:3312
-#: data/interfaces/bookstrap/config.html:3342
-#: data/interfaces/bookstrap/config.html:3380
-#: data/interfaces/bookstrap/config.html:3419
-#: data/interfaces/bookstrap/config.html:3522
-#: data/interfaces/bookstrap/config.html:3574
-#: data/interfaces/bookstrap/config.html:3602
-#: data/interfaces/bookstrap/config.html:3633
+#: data/interfaces/bookstrap/config.html:3242
 #: data/interfaces/bookstrap/config.html:3664
-msgid "Notify on snatch"
+msgid "Custom"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:3259
@@ -5783,324 +5769,338 @@ msgstr ""
 #: data/interfaces/bookstrap/config.html:3608
 #: data/interfaces/bookstrap/config.html:3639
 #: data/interfaces/bookstrap/config.html:3670
+msgid "Notify on snatch"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:3265
+#: data/interfaces/bookstrap/config.html:3298
+#: data/interfaces/bookstrap/config.html:3324
+#: data/interfaces/bookstrap/config.html:3354
+#: data/interfaces/bookstrap/config.html:3392
+#: data/interfaces/bookstrap/config.html:3431
+#: data/interfaces/bookstrap/config.html:3534
+#: data/interfaces/bookstrap/config.html:3586
+#: data/interfaces/bookstrap/config.html:3614
+#: data/interfaces/bookstrap/config.html:3645
+#: data/interfaces/bookstrap/config.html:3676
 msgid "Notify on download"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3263
+#: data/interfaces/bookstrap/config.html:3269
 msgid "Request Authorization"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3266
+#: data/interfaces/bookstrap/config.html:3272
 msgid "Twitter Key"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3267
+#: data/interfaces/bookstrap/config.html:3273
 msgid "Twitter Authorization Key"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3268
+#: data/interfaces/bookstrap/config.html:3274
 msgid ""
 "Enter the key from the twitter authorization page here, DO NOT press "
 "Enter or save the config. The key is single-use and will not be saved. "
 "Press [Verify Key] to complete authorization."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3271
+#: data/interfaces/bookstrap/config.html:3277
 msgid "Verify Key"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3274
+#: data/interfaces/bookstrap/config.html:3280
 msgid "Test Twitter"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3296
+#: data/interfaces/bookstrap/config.html:3302
 msgid "Boxcar Token"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3297
+#: data/interfaces/bookstrap/config.html:3303
 msgid "Boxcar token"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3300
+#: data/interfaces/bookstrap/config.html:3306
 msgid "Test Boxcar"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3322
-#: data/interfaces/bookstrap/config.html:3323
+#: data/interfaces/bookstrap/config.html:3328
+#: data/interfaces/bookstrap/config.html:3329
 msgid "Pushbullet API"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3326
+#: data/interfaces/bookstrap/config.html:3332
 msgid "Device ID"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3327
+#: data/interfaces/bookstrap/config.html:3333
 msgid "Pushbullet DeviceID"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3330
+#: data/interfaces/bookstrap/config.html:3336
 msgid "Test Pushbullet"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3352
+#: data/interfaces/bookstrap/config.html:3358
 msgid "Pushover API"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3353
+#: data/interfaces/bookstrap/config.html:3359
 msgid "Pushover API Token"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3356
-#: data/interfaces/bookstrap/config.html:3357
+#: data/interfaces/bookstrap/config.html:3362
+#: data/interfaces/bookstrap/config.html:3363
 msgid "Pushover Keys"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3360
-#: data/interfaces/bookstrap/config.html:3361
+#: data/interfaces/bookstrap/config.html:3366
+#: data/interfaces/bookstrap/config.html:3367
 msgid "Pushover Device"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3364
-#: data/interfaces/bookstrap/config.html:3365
+#: data/interfaces/bookstrap/config.html:3370
+#: data/interfaces/bookstrap/config.html:3371
 msgid "Pushover Priority"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3368
+#: data/interfaces/bookstrap/config.html:3374
 msgid "Test Pushover"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3394
+#: data/interfaces/bookstrap/config.html:3400
 msgid "Broadcast notification"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3398
-#: data/interfaces/bookstrap/config.html:3399
+#: data/interfaces/bookstrap/config.html:3404
+#: data/interfaces/bookstrap/config.html:3405
 msgid "AndroidPN Notification URL"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3403
+#: data/interfaces/bookstrap/config.html:3409
 msgid "AndroidPN Username"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3406
+#: data/interfaces/bookstrap/config.html:3412
 msgid "Test AndroidPN"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3433
+#: data/interfaces/bookstrap/config.html:3439
 msgid "Attach book on download"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3438
+#: data/interfaces/bookstrap/config.html:3444
 msgid "Email From"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3439
+#: data/interfaces/bookstrap/config.html:3445
 msgid "Email From Address"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3442
+#: data/interfaces/bookstrap/config.html:3448
 msgid "Email To"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3443
+#: data/interfaces/bookstrap/config.html:3449
 msgid "Email To Address"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3448
-#: data/interfaces/bookstrap/config.html:3449
+#: data/interfaces/bookstrap/config.html:3454
+#: data/interfaces/bookstrap/config.html:3455
 msgid "SMTP Server"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:3452
-#: data/interfaces/bookstrap/config.html:3453
-msgid "SMTP Port"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:3458
 #: data/interfaces/bookstrap/config.html:3459
+msgid "SMTP Port"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:3464
+#: data/interfaces/bookstrap/config.html:3465
 msgid "SMTP User"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3462
-#: data/interfaces/bookstrap/config.html:3463
+#: data/interfaces/bookstrap/config.html:3468
+#: data/interfaces/bookstrap/config.html:3469
 msgid "SMTP Password"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3485
+#: data/interfaces/bookstrap/config.html:3491
 msgid "Enable Email Custom Type (requires full Calibre install)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3488
+#: data/interfaces/bookstrap/config.html:3494
 msgid ""
 "Send a different file type than the one downloaded and convert if "
 "necessary. Useful if you download ePUB files but need to send a MOBI to a"
 " Kindle. Only file types listed here will be converted."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3492
+#: data/interfaces/bookstrap/config.html:3498
 msgid "Filetype to send"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3498
+#: data/interfaces/bookstrap/config.html:3504
 msgid "Filetypes to convert from"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3507
+#: data/interfaces/bookstrap/config.html:3513
 msgid "Test Email"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3532
-#: data/interfaces/bookstrap/config.html:3533
+#: data/interfaces/bookstrap/config.html:3538
+#: data/interfaces/bookstrap/config.html:3539
 msgid "Prowl API Key"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3534
+#: data/interfaces/bookstrap/config.html:3540
 msgid "Separate multiple api keys with commas"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3547
+#: data/interfaces/bookstrap/config.html:3553
 msgid "Very Low"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3549
+#: data/interfaces/bookstrap/config.html:3555
 msgid "Moderate"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3553
+#: data/interfaces/bookstrap/config.html:3559
 msgid "High"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3555
+#: data/interfaces/bookstrap/config.html:3561
 msgid "Emergency"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3562
+#: data/interfaces/bookstrap/config.html:3568
 msgid "Test Prowl"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3587
-#: data/interfaces/bookstrap/config.html:3771
-#: data/interfaces/bookstrap/config.html:3783
-#: data/interfaces/bookstrap/config.html:3795
-#: data/interfaces/bookstrap/config.html:3807
-#: data/interfaces/bookstrap/config.html:3860
-#: data/interfaces/bookstrap/config.html:3872
-#: data/interfaces/bookstrap/config.html:3884
-#: data/interfaces/bookstrap/config.html:3896
+#: data/interfaces/bookstrap/config.html:3593
+#: data/interfaces/bookstrap/config.html:3777
+#: data/interfaces/bookstrap/config.html:3789
+#: data/interfaces/bookstrap/config.html:3801
+#: data/interfaces/bookstrap/config.html:3813
+#: data/interfaces/bookstrap/config.html:3866
+#: data/interfaces/bookstrap/config.html:3878
+#: data/interfaces/bookstrap/config.html:3890
+#: data/interfaces/bookstrap/config.html:3902
 msgid "none"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3590
+#: data/interfaces/bookstrap/config.html:3596
 msgid "Test Growl"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3612
-#: data/interfaces/bookstrap/config.html:3613
+#: data/interfaces/bookstrap/config.html:3618
+#: data/interfaces/bookstrap/config.html:3619
 msgid "Telegram Token"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3613
+#: data/interfaces/bookstrap/config.html:3619
 #, python-format
 msgid "Contact %(bot)s to create a bot and get its token"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3614
+#: data/interfaces/bookstrap/config.html:3620
 msgid "After creating the bot, send it a message from telegram to activate it"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3617
-#: data/interfaces/bookstrap/config.html:3618
+#: data/interfaces/bookstrap/config.html:3623
+#: data/interfaces/bookstrap/config.html:3624
 msgid "Telegram UserID"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3618
+#: data/interfaces/bookstrap/config.html:3624
 #, python-format
 msgid "Contact %(bot)s to get your user ID"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3621
+#: data/interfaces/bookstrap/config.html:3627
 msgid "Test Telegram"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3643
+#: data/interfaces/bookstrap/config.html:3649
 msgid "Slack Webhook URL (usually https://hooks.slack.com/services/)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3644
+#: data/interfaces/bookstrap/config.html:3650
 msgid "Slack Webhook URL"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3647
+#: data/interfaces/bookstrap/config.html:3653
 msgid "Slack Webhook Token (everything after https://hooks.slack.com/services/)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3648
+#: data/interfaces/bookstrap/config.html:3654
 msgid "Slack Webhook Token"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3651
+#: data/interfaces/bookstrap/config.html:3657
 msgid "Test Slack"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3674
+#: data/interfaces/bookstrap/config.html:3680
 msgid "Custom script to run"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3675
+#: data/interfaces/bookstrap/config.html:3681
 msgid "Custom Script"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3678
+#: data/interfaces/bookstrap/config.html:3684
 msgid "Test Custom"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3689
+#: data/interfaces/bookstrap/config.html:3695
 msgid "Apprise Notifiers"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3691
+#: data/interfaces/bookstrap/config.html:3697
 #: data/interfaces/bookstrap/config_functions.js:294
 msgid "Supported Types"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3692
+#: data/interfaces/bookstrap/config.html:3698
 msgid ""
 "Each notifier is an Apprise URL, its format depends on the service, for "
 "example tgram://bottoken/ChatID."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3693
+#: data/interfaces/bookstrap/config.html:3699
 msgid "How to set up the URL of each service"
 msgstr ""
 
 #. TRANSLATORS: one letter abbreviation of Snatch, the label of the 'Notify
 #. Snatch' checkbox
-#: data/interfaces/bookstrap/config.html:3710
+#: data/interfaces/bookstrap/config.html:3716
 msgctxt "apprise notifier"
 msgid "S"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3710
+#: data/interfaces/bookstrap/config.html:3716
 msgid "Notify Snatch"
 msgstr ""
 
 #. TRANSLATORS: one letter abbreviation of Download, the label of the 'Notify
 #. Download' checkbox
-#: data/interfaces/bookstrap/config.html:3713
+#: data/interfaces/bookstrap/config.html:3719
 msgctxt "apprise notifier"
 msgid "D"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3713
+#: data/interfaces/bookstrap/config.html:3719
 msgid "Notify Download"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3719
+#: data/interfaces/bookstrap/config.html:3725
 #, python-format
 msgid "URL #%(number)s see docs for format"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3737
+#: data/interfaces/bookstrap/config.html:3743
 msgid ""
 "You only need to alter category settings if auto-detection fails or "
 "returns incorrect values. If you make any alterations, tick the lock "
@@ -6108,332 +6108,332 @@ msgid ""
 "read from the provider and is not affected by lock."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3759
-#: data/interfaces/bookstrap/config.html:3848
+#: data/interfaces/bookstrap/config.html:3765
+#: data/interfaces/bookstrap/config.html:3854
 msgid "General Search:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3760
-#: data/interfaces/bookstrap/config.html:3849
+#: data/interfaces/bookstrap/config.html:3766
+#: data/interfaces/bookstrap/config.html:3855
 #: data/interfaces/bookstrap/editbook.html:24
 #: data/interfaces/modern/editbook.html:41
 msgid "General Search"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3763
-#: data/interfaces/bookstrap/config.html:3852
+#: data/interfaces/bookstrap/config.html:3769
+#: data/interfaces/bookstrap/config.html:3858
 msgid "Extended Search:"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:3764
-#: data/interfaces/bookstrap/config.html:3853
-msgid "Extended Search"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:3770
 #: data/interfaces/bookstrap/config.html:3859
+msgid "Extended Search"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:3776
+#: data/interfaces/bookstrap/config.html:3865
 msgid "eBook Search:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3774
-#: data/interfaces/bookstrap/config.html:3863
+#: data/interfaces/bookstrap/config.html:3780
+#: data/interfaces/bookstrap/config.html:3869
 msgid "eBook Categories:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3782
-#: data/interfaces/bookstrap/config.html:3871
+#: data/interfaces/bookstrap/config.html:3788
+#: data/interfaces/bookstrap/config.html:3877
 msgid "Magazine Search:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3786
-#: data/interfaces/bookstrap/config.html:3875
+#: data/interfaces/bookstrap/config.html:3792
+#: data/interfaces/bookstrap/config.html:3881
 msgid "Magazine Categories:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3794
-#: data/interfaces/bookstrap/config.html:3883
+#: data/interfaces/bookstrap/config.html:3800
+#: data/interfaces/bookstrap/config.html:3889
 msgid "AudioBook Search:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3798
-#: data/interfaces/bookstrap/config.html:3887
+#: data/interfaces/bookstrap/config.html:3804
+#: data/interfaces/bookstrap/config.html:3893
 msgid "AudioBook Categories:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3806
-#: data/interfaces/bookstrap/config.html:3895
+#: data/interfaces/bookstrap/config.html:3812
+#: data/interfaces/bookstrap/config.html:3901
 msgid "Comic Search:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3810
-#: data/interfaces/bookstrap/config.html:3899
+#: data/interfaces/bookstrap/config.html:3816
+#: data/interfaces/bookstrap/config.html:3905
 msgid "Comic Categories:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3817
-#: data/interfaces/bookstrap/config.html:3906
+#: data/interfaces/bookstrap/config.html:3823
+#: data/interfaces/bookstrap/config.html:3912
 #, python-format
 msgid "Daily API Limit: (used %(count)s)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3821
-#: data/interfaces/bookstrap/config.html:3910
+#: data/interfaces/bookstrap/config.html:3827
+#: data/interfaces/bookstrap/config.html:3916
 msgid "Rate Limit:"
-msgstr ""
-
-#: data/interfaces/bookstrap/config.html:3822
-#: data/interfaces/bookstrap/config.html:3911
-msgid "Rate Limit"
 msgstr ""
 
 #: data/interfaces/bookstrap/config.html:3828
 #: data/interfaces/bookstrap/config.html:3917
+msgid "Rate Limit"
+msgstr ""
+
+#: data/interfaces/bookstrap/config.html:3834
+#: data/interfaces/bookstrap/config.html:3923
 msgid "Tick to lock settings"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3930
+#: data/interfaces/bookstrap/config.html:3936
 msgid "Book Reject List"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3932
-#: data/interfaces/bookstrap/config.html:3943
-#: data/interfaces/bookstrap/config.html:3973
-#: data/interfaces/bookstrap/config.html:3983
-#: data/interfaces/bookstrap/config.html:4046
-#: data/interfaces/bookstrap/config.html:4351
-#: data/interfaces/bookstrap/config.html:4359
+#: data/interfaces/bookstrap/config.html:3938
+#: data/interfaces/bookstrap/config.html:3949
+#: data/interfaces/bookstrap/config.html:3979
+#: data/interfaces/bookstrap/config.html:3989
+#: data/interfaces/bookstrap/config.html:4052
+#: data/interfaces/bookstrap/config.html:4357
+#: data/interfaces/bookstrap/config.html:4365
 msgid "Reject word list"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3933
-#: data/interfaces/bookstrap/config.html:3944
-#: data/interfaces/bookstrap/config.html:3984
+#: data/interfaces/bookstrap/config.html:3939
+#: data/interfaces/bookstrap/config.html:3950
+#: data/interfaces/bookstrap/config.html:3990
 msgid "Comma separated list of words to reject:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3934
-#: data/interfaces/bookstrap/config.html:3945
+#: data/interfaces/bookstrap/config.html:3940
+#: data/interfaces/bookstrap/config.html:3951
 msgid ""
 "Search results with any of these words in the title or filenames (where "
 "available) will be ignored"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3941
+#: data/interfaces/bookstrap/config.html:3947
 msgid "AudioBook Reject List"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3951
+#: data/interfaces/bookstrap/config.html:3957
 msgid "Preferred Words List"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3953
+#: data/interfaces/bookstrap/config.html:3959
 msgid "Prefer word list"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3954
+#: data/interfaces/bookstrap/config.html:3960
 msgid "Comma separated list of words to prefer:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3955
+#: data/interfaces/bookstrap/config.html:3961
 msgid ""
 "Search results with any of these words in the title or filenames (where "
 "available) will be preferred"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3960
+#: data/interfaces/bookstrap/config.html:3966
 msgid "Publisher Reject List"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3962
+#: data/interfaces/bookstrap/config.html:3968
 msgid "Reject publishers"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3963
+#: data/interfaces/bookstrap/config.html:3969
 msgid "Comma separated list of publishers to reject:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3964
+#: data/interfaces/bookstrap/config.html:3970
 msgid ""
 "Libraryscan will ignore books by these publishers on import if found in "
 "opf files or providers info"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3971
+#: data/interfaces/bookstrap/config.html:3977
 msgid "Magazine Reject/Allow Lists (all titles)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3974
+#: data/interfaces/bookstrap/config.html:3980
 msgid "Comma separated list of words to reject in titles and filenames:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3981
+#: data/interfaces/bookstrap/config.html:3987
 msgid "Comic Reject List (all titles)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3985
+#: data/interfaces/bookstrap/config.html:3991
 msgid "Search results with any of these words in the title will be ignored"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3991
+#: data/interfaces/bookstrap/config.html:3997
 msgid "Extension Reject List (all types)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3993
+#: data/interfaces/bookstrap/config.html:3999
 msgid "Reject extensions list"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3994
+#: data/interfaces/bookstrap/config.html:4000
 msgid "Comma separated list of extensions to reject:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:3995
+#: data/interfaces/bookstrap/config.html:4001
 msgid ""
 "Results with any of these extensions in the filenames will be rejected "
 "(where info is available)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4001
+#: data/interfaces/bookstrap/config.html:4007
 msgid "eBook Size Limits"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4007
+#: data/interfaces/bookstrap/config.html:4013
 msgid "AudioBook Size Limits"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4013
+#: data/interfaces/bookstrap/config.html:4019
 msgid "Comic Size Limits"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4018
+#: data/interfaces/bookstrap/config.html:4024
 msgid "Comic Options (per title)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4025
-#: data/interfaces/bookstrap/config.html:4054
+#: data/interfaces/bookstrap/config.html:4031
+#: data/interfaces/bookstrap/config.html:4060
 msgid "Genre list"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4035
+#: data/interfaces/bookstrap/config.html:4041
 msgid "Magazine Size Limits"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4039
+#: data/interfaces/bookstrap/config.html:4045
 msgid "Magazine Options (per title)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4045
+#: data/interfaces/bookstrap/config.html:4051
 msgid "Reject"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4050
+#: data/interfaces/bookstrap/config.html:4056
 msgid "Search expression"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4057
+#: data/interfaces/bookstrap/config.html:4063
 msgid "Date Style"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4061
+#: data/interfaces/bookstrap/config.html:4067
 msgid "Cover Page"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4066
+#: data/interfaces/bookstrap/config.html:4072
 msgid "For opf/pdf"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4082
+#: data/interfaces/bookstrap/config.html:4088
 msgid "Book Languages"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4088
+#: data/interfaces/bookstrap/config.html:4094
 msgid "Import languages:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4097
+#: data/interfaces/bookstrap/config.html:4103
 msgid "Other code, Enter to add"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4097
+#: data/interfaces/bookstrap/config.html:4103
 msgid "Other language code"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4102
-#: data/interfaces/bookstrap/config.html:4177
-#: data/interfaces/bookstrap/config.html:4228
+#: data/interfaces/bookstrap/config.html:4108
+#: data/interfaces/bookstrap/config.html:4183
+#: data/interfaces/bookstrap/config.html:4234
 msgid "Show fewer"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4103
-#: data/interfaces/bookstrap/config.html:4178
-#: data/interfaces/bookstrap/config.html:4229
+#: data/interfaces/bookstrap/config.html:4109
+#: data/interfaces/bookstrap/config.html:4184
+#: data/interfaces/bookstrap/config.html:4235
 #, python-format
 msgid "Show all %d options"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4106
+#: data/interfaces/bookstrap/config.html:4112
 msgid "Each language adds all of its codes, hover a language to see them."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4107
+#: data/interfaces/bookstrap/config.html:4113
 msgid ""
 "The numbers are the order: where a book is in more of these languages, "
 "the first one is preferred, eg Slovak before Czech on Databáze knih. "
 "Click a language off and on again to move it to the end."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4108
+#: data/interfaces/bookstrap/config.html:4114
 msgid ""
 "All languages turns the language check off. Unknown also accepts books "
 "without a language, try it if GoodReads is missing results."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4109
+#: data/interfaces/bookstrap/config.html:4115
 msgid "A code not in the list can be added under Show all."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4110
+#: data/interfaces/bookstrap/config.html:4116
 msgid ""
 "Annas Archive and Z-Library search these languages too, unless you change"
 " theirs below."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4116
+#: data/interfaces/bookstrap/config.html:4122
 msgid "Use Google Translate to identify language from book title"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4120
+#: data/interfaces/bookstrap/config.html:4126
 msgid "Microsoft Azure key:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4125
+#: data/interfaces/bookstrap/config.html:4131
 #, python-format
 msgid ""
 "Create a Translator resource in the %(portal)s, with Region set to "
 "Global, then copy one of its keys from Keys and Endpoint"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4125
+#: data/interfaces/bookstrap/config.html:4131
 msgid "Azure portal"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4126
+#: data/interfaces/bookstrap/config.html:4132
 msgid "Microsoft Azure can be used to identify language from book title"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4127
+#: data/interfaces/bookstrap/config.html:4133
 msgid "The free tier (F0) is enough for language detection."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4130
+#: data/interfaces/bookstrap/config.html:4136
 #: data/interfaces/modern/modern_base.html:1064
 msgid "Language Maintenance:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4132
+#: data/interfaces/bookstrap/config.html:4138
 msgid "Refresh Book Languages Now"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4134
+#: data/interfaces/bookstrap/config.html:4140
 msgid ""
 "Re-evaluates book languages across the database using title, description,"
 " and smart language heuristics. Corrects false-positive foreign "
@@ -6444,310 +6444,310 @@ msgid ""
 "background."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4140
+#: data/interfaces/bookstrap/config.html:4146
 msgid "Search Languages"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4143
+#: data/interfaces/bookstrap/config.html:4149
 msgid "Annas Archive Search Languages:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4145
+#: data/interfaces/bookstrap/config.html:4151
 msgid ""
 "If one of the Import languages is not supported by Annas Archive, it "
 "searches all languages."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4146
+#: data/interfaces/bookstrap/config.html:4152
 msgid "Z-Library Search Languages:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4154
-#: data/interfaces/bookstrap/config.html:4161
+#: data/interfaces/bookstrap/config.html:4160
+#: data/interfaces/bookstrap/config.html:4167
 #, python-format
 msgid "Automatic: %s"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4156
-#: data/interfaces/bookstrap/config.html:4161
-#: data/interfaces/bookstrap/config.html:4182
+#: data/interfaces/bookstrap/config.html:4162
+#: data/interfaces/bookstrap/config.html:4167
+#: data/interfaces/bookstrap/config.html:4188
 #: lazylibrarian/booklanguages.py:122
 msgid "All languages"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4158
-#: data/interfaces/bookstrap/config.html:4161
+#: data/interfaces/bookstrap/config.html:4164
+#: data/interfaces/bookstrap/config.html:4167
 #, python-format
 msgid "Custom: %s"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4166 lazylibrarian/setupwizard.py:634
+#: data/interfaces/bookstrap/config.html:4172 lazylibrarian/setupwizard.py:634
 msgid "Change"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4183
+#: data/interfaces/bookstrap/config.html:4189
 msgid "Back to Automatic"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4186
+#: data/interfaces/bookstrap/config.html:4192
 msgid ""
 "Automatic searches the Import languages above. Magazines and comics are "
 "searched in all languages."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4194
+#: data/interfaces/bookstrap/config.html:4200
 msgid "GoogleBooks Country:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4196 lazylibrarian/setupwizard.py:259
+#: data/interfaces/bookstrap/config.html:4202 lazylibrarian/setupwizard.py:259
 msgid "Automatic (where the server is)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4201
+#: data/interfaces/bookstrap/config.html:4207
 msgid ""
 "Country for geographically restricted content. GoogleBooks takes only one"
 " country. It does not limit the book languages."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4207
+#: data/interfaces/bookstrap/config.html:4213
 msgid "Name and Title Languages"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4212
+#: data/interfaces/bookstrap/config.html:4218
 msgid "Languages of names, titles and dates:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4232
+#: data/interfaces/bookstrap/config.html:4238
 msgid ""
 "Each language adds its month and season names to the Month Names and "
 "Season Names tables, and to Date Language."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4233
+#: data/interfaces/bookstrap/config.html:4239
 msgid ""
 "It also adds its words for issue and volume numbers, words allowed in "
 "magazine titles, author name suffixes and articles for sorting titles. At"
 " least one language stays on."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4234
+#: data/interfaces/bookstrap/config.html:4240
 msgid ""
 "And its titles before author names, words joining several authors, words "
 "for audiobooks in the eBook reject words (under Filters) and comic genres"
 " (under Import)."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4237
+#: data/interfaces/bookstrap/config.html:4243
 msgid "Date Language (for issue names and shown dates):"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4244
+#: data/interfaces/bookstrap/config.html:4250
 msgid ""
 "The language LazyLibrarian writes month names in, e.g. \"The Magpi - "
 "January 2017\" or \"The Magpi - január 2017\"."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4245
+#: data/interfaces/bookstrap/config.html:4251
 msgid ""
 "Used for magazine issue file and folder names, issue titles in Calibre "
 "and OPF metadata, and dates shown with a month name (the date formats are"
 " under Interface)."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4246
+#: data/interfaces/bookstrap/config.html:4252
 msgid ""
 "It does not affect reading dates: month names in magazine titles are "
 "recognised in all the languages switched on above."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4249
+#: data/interfaces/bookstrap/config.html:4255
 msgid "Default language for magazines:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4253 lazylibrarian/setupwizard.py:642
+#: data/interfaces/bookstrap/config.html:4259 lazylibrarian/setupwizard.py:642
 msgid "Not set"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4259
+#: data/interfaces/bookstrap/config.html:4265
 msgid ""
 "The language a magazine gets when it is added. It is written into the "
 "metadata of every issue (the opf file and the pdf), so readers and "
 "Calibre show the right language."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4260
+#: data/interfaces/bookstrap/config.html:4266
 msgid ""
 "It does not filter searches. Each magazine can have its own language, set"
 " it under Magazines below."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4263
+#: data/interfaces/bookstrap/config.html:4269
 msgid "Issue Number Identifiers:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4264
+#: data/interfaces/bookstrap/config.html:4270
 msgid "Allowed issue identifiers"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4267
+#: data/interfaces/bookstrap/config.html:4273
 msgid "Volume Number Identifiers:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4268
+#: data/interfaces/bookstrap/config.html:4274
 msgid "Allowed volume identifiers"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4271
+#: data/interfaces/bookstrap/config.html:4277
 msgid "Words allowed in magazine titles:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4272
+#: data/interfaces/bookstrap/config.html:4278
 msgid "Allowed in magazine titles"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4273
+#: data/interfaces/bookstrap/config.html:4279
 msgid ""
 "Words a magazine title may contain besides its name and date, when the "
 "magazine uses strict rejection (* in its reject words). The season names "
 "below are always allowed too."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4276
+#: data/interfaces/bookstrap/config.html:4282
 msgid "Season Names:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4279
-#: data/interfaces/bookstrap/config.html:4293
+#: data/interfaces/bookstrap/config.html:4285
+#: data/interfaces/bookstrap/config.html:4299
 #, python-format
 msgid "Month %(number)s"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4283
+#: data/interfaces/bookstrap/config.html:4289
 msgid ""
 "An issue named after a season is dated to the month of its row, e.g. "
 "\"Winter 2017\" to January 2017."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4286
+#: data/interfaces/bookstrap/config.html:4292
 msgid "Month Names:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4298
+#: data/interfaces/bookstrap/config.html:4304
 msgid ""
 "Long and short month names of each language, in the order of the "
 "languages. Month names in magazine titles are recognised in all of them, "
 "and the Date Language picks the ones LazyLibrarian writes."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4301
+#: data/interfaces/bookstrap/config.html:4307
 msgid "Author Name suffix"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4303
+#: data/interfaces/bookstrap/config.html:4309
 msgid "Comma separated list of suffixes to ignore when showing surname first"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4306
+#: data/interfaces/bookstrap/config.html:4312
 msgid "Titles before author names"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4308
+#: data/interfaces/bookstrap/config.html:4314
 msgid ""
 "Comma separated list of titles written before the name, like Dr. or Ing. "
 "When showing surname first they go after the forenames, \"Ing. Ján "
 "Novák\" is shown and sorted as \"Novák, Ján, Ing.\""
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4311
+#: data/interfaces/bookstrap/config.html:4317
 msgid "Words joining authors"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4313
+#: data/interfaces/bookstrap/config.html:4319
 msgid ""
 "Comma separated list of words that join several author names, e.g. "
 "\"Terry Pratchett and Neil Gaiman\". Commas, semicolons and & always "
 "split."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4316
+#: data/interfaces/bookstrap/config.html:4322
 msgid "Definite Articles"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4318
+#: data/interfaces/bookstrap/config.html:4324
 msgid "Comma separated list of definite articles for sorting titles"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4321
+#: data/interfaces/bookstrap/config.html:4327
 msgid "Non-splitting titles"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4323
+#: data/interfaces/bookstrap/config.html:4329
 msgid ""
 "Comma separated list of prefixes and (items in braces) to ignore when "
 "splitting titles"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4335
+#: data/interfaces/bookstrap/config.html:4341
 msgid "Genre Settings"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4337
+#: data/interfaces/bookstrap/config.html:4343
 msgid "Genres per book"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4339
+#: data/interfaces/bookstrap/config.html:4345
 msgid "Genre Users"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4349
+#: data/interfaces/bookstrap/config.html:4355
 msgid "Reject Genres"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4352
+#: data/interfaces/bookstrap/config.html:4358
 msgid ""
 "Comma separated list of genres to reject: Results that match any of these"
 " words will be ignored"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4357
+#: data/interfaces/bookstrap/config.html:4363
 msgid "Reject Parts"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4360
+#: data/interfaces/bookstrap/config.html:4366
 msgid ""
 "Comma separated list of part-words in genres to reject: Results that "
 "contain any of these part-words will be ignored"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4365
+#: data/interfaces/bookstrap/config.html:4371
 msgid "Replace Genre"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4366
+#: data/interfaces/bookstrap/config.html:4372
 msgid ""
 "Replace one genre name with another (replace happens before processing "
 "reject lists)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4369
+#: data/interfaces/bookstrap/config.html:4375
 msgid "Replace genre"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4371
+#: data/interfaces/bookstrap/config.html:4377
 msgid "with"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4375
+#: data/interfaces/bookstrap/config.html:4381
 msgid "To remove an existing entry leave the text box below it empty"
 msgstr ""
 
 #. TRANSLATORS: placeholder of an empty replacement, an empty value deletes the
 #. entry
-#: data/interfaces/bookstrap/config.html:4381
+#: data/interfaces/bookstrap/config.html:4387
 msgid "<delete>"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4393
+#: data/interfaces/bookstrap/config.html:4399
 msgid ""
 "LazyLibrarian has the ability to send basic information about the "
 "installation, how it is configured, and how it is used to a server. This "
@@ -6755,129 +6755,129 @@ msgid ""
 "improving, and which parts nobody uses."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4395
+#: data/interfaces/bookstrap/config.html:4401
 msgid ""
 "All telemetry information is 100% anonymized. You can press the button "
 "below to see what telemetry data would be sent for your system."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4400
+#: data/interfaces/bookstrap/config.html:4406
 msgid "Telemetry Settings"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4405
+#: data/interfaces/bookstrap/config.html:4411
 msgid "Enable sending anonymous telemetry data"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4407
+#: data/interfaces/bookstrap/config.html:4413
 msgid ""
 "Sends anonymous statistics that show the developers which features are "
 "used. What is sent is shown under Telemetry Data."
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4411
+#: data/interfaces/bookstrap/config.html:4417
 msgid "Telemetry server"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4413
+#: data/interfaces/bookstrap/config.html:4419
 msgid "Test telemetry server"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4417
+#: data/interfaces/bookstrap/config.html:4423
 msgid "Telemetry send interval (hours)"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4425
+#: data/interfaces/bookstrap/config.html:4431
 msgid "Include configuration summary"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4432
+#: data/interfaces/bookstrap/config.html:4438
 msgid "Include usage summary"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4441
+#: data/interfaces/bookstrap/config.html:4447
 msgid "Telemetry Data"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4442
+#: data/interfaces/bookstrap/config.html:4448
 msgid ""
 "Refresh to see the current telemetry data that will be sent when "
 "telemetry is enabled:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4444
+#: data/interfaces/bookstrap/config.html:4450
 msgid "Click Refresh Telemetry to see the current data"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4446
+#: data/interfaces/bookstrap/config.html:4452
 msgid "Refresh telemetry"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4447
+#: data/interfaces/bookstrap/config.html:4453
 msgid "Reset usage data"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4449
+#: data/interfaces/bookstrap/config.html:4455
 msgid "Submit telemetry"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4461
+#: data/interfaces/bookstrap/config.html:4467
 #, python-format
 msgid "Repo: %(repo)s"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4461
+#: data/interfaces/bookstrap/config.html:4467
 #, python-format
 msgid "Updated: %(date)s"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4461 lazylibrarian/webServe.py:8192
+#: data/interfaces/bookstrap/config.html:4467 lazylibrarian/webServe.py:8192
 #, python-format
 msgid "Branch: %(branch)s"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4462
+#: data/interfaces/bookstrap/config.html:4468
 #, python-format
 msgid "Current Version: %(version)s"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4462
+#: data/interfaces/bookstrap/config.html:4468
 #, python-format
 msgid "Latest Version: %(version)s"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4464
+#: data/interfaces/bookstrap/config.html:4470
 msgid "Documentation"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4475
+#: data/interfaces/bookstrap/config.html:4481
 msgid "Min size"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4476
+#: data/interfaces/bookstrap/config.html:4482
 msgid "Reject minimum size"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4477
-#: data/interfaces/bookstrap/config.html:4482
+#: data/interfaces/bookstrap/config.html:4483
+#: data/interfaces/bookstrap/config.html:4488
 msgid "Mb"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4480
+#: data/interfaces/bookstrap/config.html:4486
 msgid "Max size"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4481
+#: data/interfaces/bookstrap/config.html:4487
 msgid "Reject maximum size"
 msgstr ""
 
 #. TRANSLATORS: label above the checkboxes that switch notification services or
 #. download clients on
-#: data/interfaces/bookstrap/config.html:4490
+#: data/interfaces/bookstrap/config.html:4496
 msgid "Enable:"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4622
+#: data/interfaces/bookstrap/config.html:4628
 #: data/interfaces/modern/config.html:987
 msgid "Hide"
 msgstr ""
