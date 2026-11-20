@@ -916,7 +916,10 @@
                   <fieldset id="gr_options">
                   <div class="form-group">
                     <label for="gr_api">${_('Goodreads API:')}</label>
-                    <input type="text" id="gr_api" name="gr_api" value="${CONFIG['GR_API']}" class="form-control"     placeholder="${_('Goodreads API') | h}">
+                    <div class="input-group">
+                      <input type="text" id="gr_api" name="gr_api" value="${CONFIG['GR_API']}" class="form-control"     placeholder="${_('Goodreads API') | h}">
+                      <span class="input-group-btn"><button class="btn btn-default" type="button" id="test_gr_api">${_('Test')}</button></span>
+                    </div>
                     <span class="help-block help-keep">${_('Get your API key at')} <a href="https://www.goodreads.com/api/keys" target="_blank" rel="noopener noreferrer">goodreads.com/api/keys</a></span>
                     <div class="checkbox">
                       <% checked = 'checked="checked"' if CONFIG['GR_SYNC'] else '' %>
@@ -992,9 +995,12 @@
                   </fieldset>
                   <div class="form-group">
                     <label for="lt_devkey" class="control-label">${_('LibraryThing Developer Key:')}</label>
-                    <input type="text" id="lt_devkey" name="lt_devkey" value="${CONFIG['LT_DEVKEY']}" class="form-control" placeholder="${_('optional, for book covers') | h}">
+                    <div class="input-group">
+                      <input type="text" id="lt_devkey" name="lt_devkey" value="${CONFIG['LT_DEVKEY']}" class="form-control" placeholder="${_('optional, for book covers') | h}">
+                      <span class="input-group-btn"><button class="btn btn-default" type="button" id="test_lt_devkey">${_('Test')}</button></span>
+                    </div>
                     <span class="help-block">${_('LibraryThing gives covers of books the other sources have none for. The key is free with a LibraryThing account.')}</span>
-                    <span class="help-block help-keep">${_('Get your developer key at')} <a href="https://www.librarything.com/services/keys.php" target="_blank" rel="noopener noreferrer">librarything.com/services/keys.php</a></span>
+                    <span class="help-block help-keep">${_('Get your developer key at')} <a href="https://www.librarything.com/developer/tokens" target="_blank" rel="noopener noreferrer">librarything.com/developer/tokens</a></span>
                   </div>
                 </fieldset>
                 <fieldset>
@@ -4080,7 +4086,10 @@
                   </div>
                   <div class="form-group">
                     <label for="ms_trans_id" class="control-label">${_('Microsoft Azure key:')}</label>
-                    <input type="text" id="ms_trans_id" name="ms_trans_id" value="${CONFIG['MS_TRANS_ID']}" class="form-control">
+                    <div class="input-group">
+                      <input type="text" id="ms_trans_id" name="ms_trans_id" value="${CONFIG['MS_TRANS_ID']}" class="form-control">
+                      <span class="input-group-btn"><button class="btn btn-default" type="button" id="test_ms_trans_id">${_('Test')}</button></span>
+                    </div>
                     <small>${_('Create a Translator resource in the %(portal)s, with Region set to Global, then copy one of its keys from Keys and Endpoint') % {'portal': '<a href="https://portal.azure.com/#create/Microsoft.CognitiveServicesTextTranslation" target="_blank" rel="noopener noreferrer">' + _('Azure portal') + '</a>'}}</small>
                     <span class="help-block">${_('Microsoft Azure can be used to identify language from book title')}<br/>
                       ${_('The free tier (F0) is enough for language detection.')}</span>
