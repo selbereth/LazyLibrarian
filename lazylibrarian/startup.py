@@ -33,7 +33,7 @@ import requests
 import urllib3
 
 import lazylibrarian
-from lazylibrarian import bn, bne, database, dbk, dnb, gb, gr, hc, kb, ol, ran, versioncheck
+from lazylibrarian import bn, bne, bnf, database, dbk, dnb, gb, gr, hc, kb, ol, ran, versioncheck
 from lazylibrarian.blockhandler import BLOCKHANDLER
 from lazylibrarian.cache import fetch_url, init_hex_caches
 from lazylibrarian.cleanup import UNBUNDLER
@@ -385,6 +385,11 @@ class StartupLazyLibrarian:
                         # book ids are the Alma record number (MMS id) with a 'BNE' prefix
                         'link_template': 'https://catalogo.bne.es/discovery/fulldisplay?docid=alma{}'
                                          '&context=L&vid=34BNE_INST:CATALOGO', 'id_prefix': 'BNE'},
+                'BNF': {'src': 'BNF', 'author_key': 'authorid', 'book_key': 'bnf_id', 'enabled': 'BNF_API',
+                        'api': bnf.BNF, 'has_subs': 1,
+                        'author_link': None, 'author_about': None,
+                        # book ids are the BnF ark name without its 'cb', with a 'BNF' prefix
+                        'link_template': 'https://catalogue.bnf.fr/ark:/12148/cb{}', 'id_prefix': 'BNF'},
                 'DBK': {'src': 'DBK', 'author_key': 'dbk_id', 'book_key': 'dbk_id', 'enabled': 'DBK_API',
                         'api': dbk.DBK, 'has_subs': 1,
                         'author_link': 'dbk_link', 'author_about': 'dbk_about',
