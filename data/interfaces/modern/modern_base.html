@@ -22,8 +22,7 @@
         nav.append(('magazines', 'magazines', 'fa-newspaper', _('Magazines')))
     if CONFIG['COMIC_TAB'] and perm & lazylibrarian.perm_comics:
         nav.append(('comics', 'comics', 'fa-images', _('Comics')))
-    if perm & lazylibrarian.perm_managebooks and (CONFIG['AUDIO_TAB'] or CONFIG['EBOOK_TAB']):
-        nav.append(('manage', 'manage', 'fa-tasks', _('Manage')))
+    # no manage tab: managers get its status filters, dates and tools on the eBooks and AudioBooks pages
     if perm & lazylibrarian.perm_history:
         nav.append(('history', 'history', 'fa-history', _('History')))
     if perm & lazylibrarian.perm_logs:
