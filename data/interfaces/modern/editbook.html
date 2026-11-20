@@ -12,7 +12,9 @@
   .lle-sub { color: var(--bs-secondary-color); }
   .lle-bar { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: 1rem 0 1.5rem; }
   .lle-bar .form-select { width: auto; max-width: 100%; }
-  .lle-card { border: 1px solid var(--bs-border-color-translucent); border-radius: 14px; padding: 1.1rem 1.1rem .4rem; margin-bottom: 1.25rem; }
+  /* a section like those of the settings: a little lighter than the page */
+  .lle-card { background: color-mix(in srgb, var(--bs-body-color) 6%, var(--bs-body-bg)); border: 1px solid var(--bs-border-color-translucent);
+              border-radius: 14px; padding: 1.1rem 1.1rem .4rem; margin-bottom: 1.25rem; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
   .lle-card h2 { font-size: .8rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--bs-secondary-color); margin: 0 0 .9rem; }
   .lle .form-label { font-size: .82rem; font-weight: 500; margin-bottom: .25rem; }
   .lle .form-control[readonly] { background: var(--bs-tertiary-bg); }
