@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: LazyLibrarian VERSION\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/LazyLibrarian/LazyLibrarian/-/"
 "issues\n"
-"POT-Creation-Date: 2026-11-19 11:05+0000\n"
+"POT-Creation-Date: 2026-11-19 21:22+0000\n"
 "PO-Revision-Date: 2026-11-19 11:05+0000\n"
 "Last-Translator: misko903 <misko903@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Slovak <https://hosted.weblate.org/projects/lazylibrarian/"
@@ -44,14 +44,14 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:110
 #: data/interfaces/bookstrap/searchresults.html:15
 #: data/interfaces/bookstrap/series.html:44
-#: data/interfaces/modern/books.html:124 data/interfaces/modern/comics.html:133
+#: data/interfaces/modern/books.html:131 data/interfaces/modern/comics.html:133
 #: data/interfaces/modern/comics.html:178
 #: data/interfaces/modern/editbook.html:67
 #: data/interfaces/modern/issues.html:139
 #: data/interfaces/modern/issues.html:152
 #: data/interfaces/modern/magazines.html:143
 #: data/interfaces/modern/magazines.html:188
-#: data/interfaces/modern/modern_base.html:1028
+#: data/interfaces/modern/modern_base.html:1022
 msgid "Search"
 msgstr "Hľadať"
 
@@ -61,7 +61,7 @@ msgstr "Hľadať"
 #: data/interfaces/bookstrap/comics.html:13
 #: data/interfaces/bookstrap/issues.html:11
 #: data/interfaces/bookstrap/magazines.html:13
-#: data/interfaces/modern/books.html:210 data/interfaces/modern/comics.html:134
+#: data/interfaces/modern/books.html:217 data/interfaces/modern/comics.html:134
 #: data/interfaces/modern/issues.html:140
 #: data/interfaces/modern/magazines.html:144
 msgid "Run Post-Processor"
@@ -116,7 +116,7 @@ msgstr "Všetci alebo len moji"
 #: data/interfaces/bookstrap/books.html:30
 #: data/interfaces/bookstrap/editauthor.html:54
 #: data/interfaces/bookstrap/editauthor.html:56
-#: data/interfaces/modern/books.html:217
+#: data/interfaces/modern/books.html:224
 msgid "Primary Author, or Contributor"
 msgstr "Hlavný autor alebo spoluautor"
 
@@ -125,8 +125,8 @@ msgstr "Hlavný autor alebo spoluautor"
 #: data/interfaces/bookstrap/config.html:4027
 #: data/interfaces/modern/author.html:217
 #: data/interfaces/modern/book_detail.html:83
-#: data/interfaces/modern/books.html:128
-#: data/interfaces/modern/config.html:1823 lazylibrarian/setupwizard.py:597
+#: data/interfaces/modern/books.html:135
+#: data/interfaces/modern/config.html:1832 lazylibrarian/setupwizard.py:597
 msgid "Language"
 msgstr "Jazyk"
 
@@ -151,8 +151,8 @@ msgstr "Jazyk"
 #: data/interfaces/bookstrap/series.html:75
 #: data/interfaces/bookstrap/series.html:251
 #: data/interfaces/modern/author.html:222
-#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:133
-#: data/interfaces/modern/books.html:306 data/interfaces/modern/issues.html:116
+#: data/interfaces/modern/author.html:379 data/interfaces/modern/books.html:140
+#: data/interfaces/modern/books.html:316 data/interfaces/modern/issues.html:116
 #: data/interfaces/modern/manualsearch.html:71
 #: data/interfaces/modern/members.html:132
 #: data/interfaces/modern/series.html:82 lazylibrarian/i18n.py:401
@@ -165,7 +165,7 @@ msgstr "Všetky"
 #: data/interfaces/bookstrap/comics.html:52
 #: data/interfaces/bookstrap/issues.html:35
 #: data/interfaces/bookstrap/magazines.html:55
-#: data/interfaces/modern/books.html:304 data/interfaces/modern/comics.html:153
+#: data/interfaces/modern/books.html:314 data/interfaces/modern/comics.html:153
 #: data/interfaces/modern/issues.html:167
 #: data/interfaces/modern/magazines.html:164
 msgid "Libraryscan in progress ..."
@@ -347,8 +347,8 @@ msgstr "Stĺpce:"
 #: data/interfaces/bookstrap/searchresults.html:48
 #: data/interfaces/bookstrap/series.html:91
 #: data/interfaces/bookstrap/series.html:110
-#: data/interfaces/modern/books.html:158 data/interfaces/modern/books.html:309
-#: data/interfaces/modern/config.html:1822
+#: data/interfaces/modern/books.html:165 data/interfaces/modern/books.html:319
+#: data/interfaces/modern/config.html:1831
 #: data/interfaces/modern/editauthor.html:80
 #: data/interfaces/modern/history.html:96
 #: data/interfaces/modern/managebooks.html:76
@@ -382,11 +382,11 @@ msgstr "Autor"
 #: data/interfaces/bookstrap/members.html:92
 #: data/interfaces/bookstrap/members.html:108
 #: data/interfaces/bookstrap/searchresults.html:49
-#: data/interfaces/modern/author.html:246 data/interfaces/modern/books.html:159
-#: data/interfaces/modern/books.html:309
+#: data/interfaces/modern/author.html:246 data/interfaces/modern/books.html:166
+#: data/interfaces/modern/books.html:319
 #: data/interfaces/modern/comicresults.html:55
 #: data/interfaces/modern/comics.html:78
-#: data/interfaces/modern/config.html:1822
+#: data/interfaces/modern/config.html:1831
 #: data/interfaces/modern/editissue.html:48
 #: data/interfaces/modern/editmag.html:43
 #: data/interfaces/modern/history.html:58
@@ -415,7 +415,7 @@ msgstr "Názov"
 #: data/interfaces/bookstrap/series.html:92
 #: data/interfaces/modern/author.html:153
 #: data/interfaces/modern/author_detail.html:139
-#: data/interfaces/modern/books.html:309
+#: data/interfaces/modern/books.html:319
 #: data/interfaces/modern/editbook.html:138
 #: data/interfaces/modern/editseries.html:49
 #: data/interfaces/modern/members.html:81
@@ -437,6 +437,7 @@ msgstr "Série"
 #: data/interfaces/bookstrap/managebooks.html:129
 #: data/interfaces/bookstrap/managebooks.html:567
 #: data/interfaces/bookstrap/searchresults.html:51
+#: data/interfaces/modern/author.html:375 data/interfaces/modern/books.html:316
 #: data/interfaces/modern/searchresults.html:143
 #: data/interfaces/modern/searchresults.html:247
 msgid "Rating"
@@ -453,7 +454,7 @@ msgstr "Hodnotenie"
 #: data/interfaces/bookstrap/managebooks.html:106
 #: data/interfaces/bookstrap/managebooks.html:130
 #: data/interfaces/bookstrap/searchresults.html:50
-#: data/interfaces/modern/author.html:245 data/interfaces/modern/books.html:161
+#: data/interfaces/modern/author.html:245 data/interfaces/modern/books.html:168
 #: data/interfaces/modern/managebooks.html:78
 #: data/interfaces/modern/searchresults.html:142
 #: data/interfaces/modern/searchresults.html:247
@@ -478,7 +479,7 @@ msgstr "Vydané"
 #: data/interfaces/bookstrap/magazines.html:113
 #: data/interfaces/modern/author.html:247
 #: data/interfaces/modern/book_detail.html:92
-#: data/interfaces/modern/books.html:160 data/interfaces/modern/comics.html:80
+#: data/interfaces/modern/books.html:167 data/interfaces/modern/comics.html:80
 #: data/interfaces/modern/index.html:94 data/interfaces/modern/issues.html:224
 #: data/interfaces/modern/magazines.html:87
 msgid "Added"
@@ -507,7 +508,7 @@ msgstr "Pridané"
 #: data/interfaces/bookstrap/series.html:113
 #: data/interfaces/modern/author.html:143
 #: data/interfaces/modern/author_detail.html:129
-#: data/interfaces/modern/books.html:147 data/interfaces/modern/books.html:183
+#: data/interfaces/modern/books.html:154 data/interfaces/modern/books.html:190
 #: data/interfaces/modern/managebooks.html:65
 #: data/interfaces/modern/manageissues.html:52
 #: data/interfaces/modern/series.html:107
@@ -528,7 +529,7 @@ msgstr "Zaradené:"
 #: data/interfaces/bookstrap/magazines.html:181
 #: data/interfaces/bookstrap/members.html:151
 #: data/interfaces/bookstrap/members.html:167
-#: data/interfaces/modern/author.html:319
+#: data/interfaces/modern/author.html:322
 #: data/interfaces/modern/issues.html:185
 #: data/interfaces/modern/members.html:191
 msgid "Send"
@@ -540,7 +541,7 @@ msgstr "Poslať"
 #: data/interfaces/bookstrap/managebooks.html:589
 #: data/interfaces/bookstrap/members.html:198
 #: data/interfaces/bookstrap/searchresults.html:238
-#: data/interfaces/modern/author.html:334 data/interfaces/modern/books.html:277
+#: data/interfaces/modern/author.html:337 data/interfaces/modern/books.html:287
 #: data/interfaces/modern/managebooks.html:190
 #: data/interfaces/modern/members.html:208
 #: data/interfaces/modern/searchresults.html:246
@@ -597,7 +598,7 @@ msgstr[2] "Naozaj chcete natrvalo vymazať %(count)s vybraných audiokníh?"
 #: data/interfaces/bookstrap/issues.html:207
 #: data/interfaces/bookstrap/magazines.html:271
 #: data/interfaces/bookstrap/users.html:276
-#: data/interfaces/modern/author.html:345
+#: data/interfaces/modern/author.html:348
 #: data/interfaces/modern/author_detail.html:341
 #: data/interfaces/modern/editseries.html:96
 #: data/interfaces/modern/modern_base.html:640
@@ -621,7 +622,7 @@ msgstr "Áno"
 #: data/interfaces/bookstrap/issues.html:211
 #: data/interfaces/bookstrap/magazines.html:275
 #: data/interfaces/bookstrap/users.html:280
-#: data/interfaces/modern/author.html:344
+#: data/interfaces/modern/author.html:347
 #: data/interfaces/modern/author_detail.html:340
 #: data/interfaces/modern/editauthor.html:241
 #: data/interfaces/modern/editseries.html:95
@@ -722,7 +723,7 @@ msgstr "Označenie kníh dokončené"
 #: data/interfaces/bookstrap/searchresults.html:307
 #: data/interfaces/bookstrap/series.html:331
 #: data/interfaces/modern/config.html:397
-#: data/interfaces/modern/config.html:1236
+#: data/interfaces/modern/config.html:1245
 #: data/interfaces/modern/editmag.html:103
 #: data/interfaces/modern/modern_base.html:771
 #: data/interfaces/modern/searchresults.html:226
@@ -851,8 +852,8 @@ msgstr "Nastala chyba:"
 #: data/interfaces/modern/managebooks.html:209
 #: data/interfaces/modern/modern_base.html:514
 #: data/interfaces/modern/modern_base.html:628
-#: data/interfaces/modern/modern_base.html:851
-#: data/interfaces/modern/modern_base.html:1007
+#: data/interfaces/modern/modern_base.html:845
+#: data/interfaces/modern/modern_base.html:1001
 #: data/interfaces/modern/profile.html:126
 #: data/interfaces/modern/profile.html:130
 #: data/interfaces/modern/response.html:18
@@ -1223,7 +1224,7 @@ msgstr "Audio: Preskočené"
 #: data/interfaces/bookstrap/managebooks.html:165
 #: data/interfaces/bookstrap/members.html:80
 #: data/interfaces/bookstrap/series.html:130
-#: data/interfaces/modern/books.html:189
+#: data/interfaces/modern/books.html:196
 #: data/interfaces/modern/managebooks.html:41
 msgid "Unread"
 msgstr "Neprečítané"
@@ -1234,7 +1235,7 @@ msgstr "Neprečítané"
 #: data/interfaces/bookstrap/managebooks.html:166
 #: data/interfaces/bookstrap/members.html:81
 #: data/interfaces/bookstrap/series.html:131
-#: data/interfaces/modern/books.html:190
+#: data/interfaces/modern/books.html:197
 #: data/interfaces/modern/managebooks.html:35
 #: data/interfaces/modern/managebooks.html:41
 msgid "Read"
@@ -1246,7 +1247,7 @@ msgstr "Prečítané"
 #: data/interfaces/bookstrap/managebooks.html:167
 #: data/interfaces/bookstrap/members.html:82
 #: data/interfaces/bookstrap/series.html:132
-#: data/interfaces/modern/books.html:191
+#: data/interfaces/modern/books.html:198
 #: data/interfaces/modern/managebooks.html:35
 #: data/interfaces/modern/managebooks.html:41
 msgid "To Read"
@@ -1258,7 +1259,7 @@ msgstr "Na prečítanie"
 #: data/interfaces/bookstrap/managebooks.html:168
 #: data/interfaces/bookstrap/members.html:83
 #: data/interfaces/bookstrap/series.html:133
-#: data/interfaces/modern/books.html:192
+#: data/interfaces/modern/books.html:199
 #: data/interfaces/modern/managebooks.html:35
 #: data/interfaces/modern/managebooks.html:41
 msgid "Reading"
@@ -1270,7 +1271,7 @@ msgstr "Čítam"
 #: data/interfaces/bookstrap/managebooks.html:169
 #: data/interfaces/bookstrap/members.html:84
 #: data/interfaces/bookstrap/series.html:134
-#: data/interfaces/modern/books.html:193
+#: data/interfaces/modern/books.html:200
 #: data/interfaces/modern/managebooks.html:35
 #: data/interfaces/modern/managebooks.html:41
 msgid "Abandoned"
@@ -1279,7 +1280,7 @@ msgstr "Nedočítané"
 #: data/interfaces/bookstrap/author.html:352
 #: data/interfaces/bookstrap/author_detail.html:78
 #: data/interfaces/bookstrap/editauthor.html:264
-#: data/interfaces/modern/author.html:342
+#: data/interfaces/modern/author.html:345
 #: data/interfaces/modern/author_detail.html:338
 msgid "Are you sure you want to permanently delete the author?"
 msgstr "Naozaj chcete natrvalo vymazať autora?"
@@ -1291,7 +1292,7 @@ msgstr "Naozaj chcete natrvalo vymazať autora?"
 #: data/interfaces/bookstrap/books.html:216
 #: data/interfaces/bookstrap/books.html:225
 #: data/interfaces/bookstrap/books.html:232
-#: data/interfaces/modern/books.html:261 data/interfaces/modern/books.html:268
+#: data/interfaces/modern/books.html:271 data/interfaces/modern/books.html:278
 msgid "Request"
 msgstr "Požiadať"
 
@@ -1627,7 +1628,7 @@ msgid "Detailed"
 msgstr "Podrobné"
 
 #: data/interfaces/bookstrap/base.html:231
-#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:307
+#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:317
 #: data/interfaces/modern/comics.html:94 data/interfaces/modern/index.html:108
 #: data/interfaces/modern/issues.html:102
 #: data/interfaces/modern/magazines.html:100
@@ -1642,7 +1643,7 @@ msgid "Grid"
 msgstr "Mriežka"
 
 #: data/interfaces/bookstrap/base.html:232
-#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:307
+#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:317
 #: data/interfaces/modern/comics.html:97 data/interfaces/modern/index.html:111
 #: data/interfaces/modern/issues.html:105
 #: data/interfaces/modern/magazines.html:103
@@ -1673,7 +1674,7 @@ msgstr "Autori"
 #: data/interfaces/bookstrap/config.html:135
 #: data/interfaces/bookstrap/config.html:150
 #: data/interfaces/bookstrap/config.html:226
-#: data/interfaces/modern/config.html:1087
+#: data/interfaces/modern/config.html:1096
 #: data/interfaces/modern/modern_base.html:16 lazylibrarian/setupwizard.py:86
 #: lazylibrarian/webServe.py:3769
 msgid "eBooks"
@@ -1687,7 +1688,7 @@ msgstr "Audio"
 #: data/interfaces/bookstrap/config.html:136
 #: data/interfaces/bookstrap/config.html:151
 #: data/interfaces/bookstrap/config.html:226
-#: data/interfaces/modern/config.html:1087
+#: data/interfaces/modern/config.html:1096
 #: data/interfaces/modern/modern_base.html:20 lazylibrarian/setupwizard.py:86
 #: lazylibrarian/webServe.py:3746
 msgid "AudioBooks"
@@ -1701,7 +1702,7 @@ msgstr "Časop."
 #: data/interfaces/bookstrap/config.html:136
 #: data/interfaces/bookstrap/config.html:152
 #: data/interfaces/bookstrap/config.html:2934
-#: data/interfaces/modern/config.html:1088
+#: data/interfaces/modern/config.html:1097
 #: data/interfaces/modern/modern_base.html:22 lazylibrarian/setupwizard.py:86
 #: lazylibrarian/webServe.py:6949
 msgid "Magazines"
@@ -1711,7 +1712,7 @@ msgstr "Časopisy"
 #: data/interfaces/bookstrap/config.html:137
 #: data/interfaces/bookstrap/config.html:153
 #: data/interfaces/bookstrap/config.html:2957
-#: data/interfaces/modern/config.html:1088
+#: data/interfaces/modern/config.html:1097
 #: data/interfaces/modern/modern_base.html:24 lazylibrarian/setupwizard.py:87
 #: lazylibrarian/webServe.py:6239 lazylibrarian/webServe.py:6600
 msgid "Comics"
@@ -1939,10 +1940,10 @@ msgid "Translate LazyLibrarian"
 msgstr "Preložiť LazyLibrarian"
 
 #: data/interfaces/bookstrap/base.html:654
-#: data/interfaces/modern/author.html:371
+#: data/interfaces/modern/author.html:374
 #: data/interfaces/modern/author_detail.html:361
 #: data/interfaces/modern/book_detail.html:280
-#: data/interfaces/modern/books.html:306 data/interfaces/modern/comics.html:225
+#: data/interfaces/modern/books.html:316 data/interfaces/modern/comics.html:225
 #: data/interfaces/modern/dlresult.html:48
 #: data/interfaces/modern/editauthor.html:241
 #: data/interfaces/modern/editbook.html:245
@@ -1956,8 +1957,8 @@ msgstr "Preložiť LazyLibrarian"
 #: data/interfaces/modern/managebooks.html:231
 #: data/interfaces/modern/manageissues.html:128
 #: data/interfaces/modern/members.html:226
-#: data/interfaces/modern/modern_base.html:837
-#: data/interfaces/modern/modern_base.html:851
+#: data/interfaces/modern/modern_base.html:831
+#: data/interfaces/modern/modern_base.html:845
 #: data/interfaces/modern/profile.html:146
 #: data/interfaces/modern/register.html:53
 #: data/interfaces/modern/searchresults.html:245
@@ -2128,7 +2129,7 @@ msgid "Snatched"
 msgstr "Stiahnuté zo zdroja"
 
 #: data/interfaces/bookstrap/books.html:310
-#: data/interfaces/modern/books.html:315
+#: data/interfaces/modern/books.html:325
 #, python-format
 msgid "Are you sure you want to permanently delete the selected book?"
 msgid_plural ""
@@ -2163,7 +2164,7 @@ msgstr "Vybrané čísla:"
 #: data/interfaces/bookstrap/issues.html:52
 #: data/interfaces/bookstrap/issues.html:72
 #: data/interfaces/bookstrap/manageissues.html:32
-#: data/interfaces/modern/config.html:1830
+#: data/interfaces/modern/config.html:1839
 #: data/interfaces/modern/editissue.html:44
 #: data/interfaces/modern/manageissues.html:70
 #: data/interfaces/modern/manageissues.html:128
@@ -2178,7 +2179,7 @@ msgstr "Číslo"
 #: data/interfaces/bookstrap/issues.html:74
 #: data/interfaces/bookstrap/magazines.html:92
 #: data/interfaces/bookstrap/magazines.html:116
-#: data/interfaces/modern/author.html:370 data/interfaces/modern/books.html:303
+#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:313
 #: data/interfaces/modern/comics.html:224 data/interfaces/modern/index.html:234
 #: data/interfaces/modern/issues.html:224
 #: data/interfaces/modern/magazines.html:234
@@ -2195,8 +2196,8 @@ msgstr "Vybrať"
 #: data/interfaces/bookstrap/magazines.html:178
 #: data/interfaces/bookstrap/members.html:149
 #: data/interfaces/bookstrap/members.html:165
-#: data/interfaces/modern/author.html:316
-#: data/interfaces/modern/config.html:1455
+#: data/interfaces/modern/author.html:319
+#: data/interfaces/modern/config.html:1464
 #: data/interfaces/modern/issues.html:183
 #: data/interfaces/modern/members.html:188 lazylibrarian/i18n.py:402
 msgid "Open"
@@ -2234,7 +2235,7 @@ msgstr "Zhoda"
 #: data/interfaces/bookstrap/comicresults.html:20
 #: data/interfaces/modern/book_detail.html:85
 #: data/interfaces/modern/comicresults.html:56
-#: data/interfaces/modern/config.html:1830
+#: data/interfaces/modern/config.html:1839
 msgid "Publisher"
 msgstr "Vydavateľ"
 
@@ -3433,7 +3434,7 @@ msgstr "Token typu Bearer"
 #: data/interfaces/bookstrap/config.html:3683
 #: data/interfaces/bookstrap/profile.html:64
 #: data/interfaces/bookstrap/users.html:96
-#: data/interfaces/modern/config.html:1459
+#: data/interfaces/modern/config.html:1468
 #: data/interfaces/modern/profile.html:82 data/interfaces/modern/users.html:166
 #: lazylibrarian/notifiers/telegram.py:72
 msgid "Test"
@@ -7125,7 +7126,7 @@ msgid "Enable:"
 msgstr "Povoliť:"
 
 #: data/interfaces/bookstrap/config.html:4581
-#: data/interfaces/modern/config.html:974
+#: data/interfaces/modern/config.html:983
 msgid "Hide"
 msgstr "Skryť"
 
@@ -7912,7 +7913,7 @@ msgstr "Typ"
 #: data/interfaces/bookstrap/manageissues.html:33
 #: data/interfaces/bookstrap/manageissues.html:46
 #: data/interfaces/bookstrap/manualsearch.html:20
-#: data/interfaces/modern/config.html:1084
+#: data/interfaces/modern/config.html:1093
 #: data/interfaces/modern/history.html:59
 #: data/interfaces/modern/manageissues.html:71
 #: data/interfaces/modern/manualsearch.html:67
@@ -7984,13 +7985,13 @@ msgstr "Hlavný autor alebo všetci spoluautori"
 #: data/interfaces/bookstrap/index.html:39
 #: data/interfaces/bookstrap/searchresults.html:17
 #: data/interfaces/bookstrap/series.html:46
-#: data/interfaces/modern/modern_base.html:1018
+#: data/interfaces/modern/modern_base.html:1012
 #: data/interfaces/modern/searchresults.html:123
 msgid "Title / Author / ISBN"
 msgstr "Názov / autor / ISBN"
 
 #: data/interfaces/bookstrap/index.html:41
-#: data/interfaces/modern/modern_base.html:1016
+#: data/interfaces/modern/modern_base.html:1010
 msgid "Search for author/book"
 msgstr "Hľadať autora alebo knihu"
 
@@ -8351,7 +8352,7 @@ msgid "HardCover Sync"
 msgstr "Synchronizácia s HardCover"
 
 #: data/interfaces/bookstrap/managebooks.html:41
-#: data/interfaces/modern/config.html:567
+#: data/interfaces/modern/config.html:576
 #: data/interfaces/modern/members.html:120
 msgid "Library"
 msgstr "Knižnica"
@@ -8540,7 +8541,7 @@ msgstr "Označiť vybrané"
 
 #: data/interfaces/bookstrap/members.html:51
 #: data/interfaces/bookstrap/members.html:61
-#: data/interfaces/modern/author.html:372
+#: data/interfaces/modern/author.html:375
 #: data/interfaces/modern/book_detail.html:61
 #: data/interfaces/modern/history.html:177
 #: data/interfaces/modern/managebooks.html:105
@@ -8551,7 +8552,7 @@ msgstr "E-kniha"
 
 #: data/interfaces/bookstrap/members.html:51
 #: data/interfaces/bookstrap/members.html:67
-#: data/interfaces/modern/author.html:372
+#: data/interfaces/modern/author.html:375
 #: data/interfaces/modern/book_detail.html:61
 #: data/interfaces/modern/book_detail.html:135
 #: data/interfaces/modern/history.html:177
@@ -8701,9 +8702,9 @@ msgstr "Počet hodnotení"
 #: data/interfaces/modern/comicresults.html:76
 #: data/interfaces/modern/comics.html:124
 #: data/interfaces/modern/magazines.html:133
-#: data/interfaces/modern/modern_base.html:997
-#: data/interfaces/modern/modern_base.html:1006
-#: data/interfaces/modern/modern_base.html:1026
+#: data/interfaces/modern/modern_base.html:991
+#: data/interfaces/modern/modern_base.html:1000
+#: data/interfaces/modern/modern_base.html:1020
 msgid "Add"
 msgstr "Pridať"
 
@@ -9020,7 +9021,7 @@ msgstr "Sledovať"
 #: data/interfaces/modern/author.html:164
 #: data/interfaces/modern/author_detail.html:150
 #: data/interfaces/modern/book_detail.html:169
-#: data/interfaces/modern/books.html:206 data/interfaces/modern/comics.html:128
+#: data/interfaces/modern/books.html:213 data/interfaces/modern/comics.html:128
 #: data/interfaces/modern/history.html:68 data/interfaces/modern/index.html:140
 #: data/interfaces/modern/issues.html:133 data/interfaces/modern/logs.html:69
 #: data/interfaces/modern/magazines.html:137
@@ -9068,7 +9069,7 @@ msgstr "Filtrovať knihy"
 msgid "Switch to"
 msgstr "Prepnúť na"
 
-#: data/interfaces/modern/author.html:244 data/interfaces/modern/books.html:157
+#: data/interfaces/modern/author.html:244 data/interfaces/modern/books.html:164
 #: data/interfaces/modern/comicresults.html:53
 #: data/interfaces/modern/comics.html:77 data/interfaces/modern/history.html:55
 #: data/interfaces/modern/index.html:92 data/interfaces/modern/issues.html:87
@@ -9081,22 +9082,22 @@ msgstr "Prepnúť na"
 msgid "Sort"
 msgstr "Zoradiť"
 
-#: data/interfaces/modern/author.html:325 data/interfaces/modern/books.html:259
+#: data/interfaces/modern/author.html:328 data/interfaces/modern/books.html:269
 #: data/interfaces/modern/members.html:202
 msgid "Search now"
 msgstr "Hľadať teraz"
 
-#: data/interfaces/modern/author.html:370
+#: data/interfaces/modern/author.html:373
 #: data/interfaces/modern/book_detail.html:279
 msgid "Show more"
 msgstr "Zobraziť viac"
 
-#: data/interfaces/modern/author.html:370
+#: data/interfaces/modern/author.html:373
 #: data/interfaces/modern/book_detail.html:279
 msgid "Show less"
 msgstr "Zobraziť menej"
 
-#: data/interfaces/modern/author.html:370 data/interfaces/modern/books.html:303
+#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:313
 #: data/interfaces/modern/comics.html:224
 #: data/interfaces/modern/editauthor.html:241
 #: data/interfaces/modern/history.html:172
@@ -9111,7 +9112,7 @@ msgstr "Zobraziť menej"
 msgid "Done"
 msgstr "Hotovo"
 
-#: data/interfaces/modern/author.html:370 data/interfaces/modern/books.html:303
+#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:313
 #: data/interfaces/modern/comics.html:224
 #: data/interfaces/modern/history.html:171
 #: data/interfaces/modern/index.html:234 data/interfaces/modern/issues.html:224
@@ -9123,21 +9124,21 @@ msgstr "Hotovo"
 msgid "That is all"
 msgstr "To je všetko"
 
-#: data/interfaces/modern/author.html:371
+#: data/interfaces/modern/author.html:374
 #: data/interfaces/modern/book_detail.html:279
-#: data/interfaces/modern/books.html:305 data/interfaces/modern/comics.html:226
+#: data/interfaces/modern/books.html:315 data/interfaces/modern/comics.html:226
 #: data/interfaces/modern/magazines.html:236
 #: data/interfaces/modern/members.html:226
 msgid "Searching..."
 msgstr "Vyhľadáva sa..."
 
-#: data/interfaces/modern/author.html:371 data/interfaces/modern/books.html:305
+#: data/interfaces/modern/author.html:374 data/interfaces/modern/books.html:315
 #: data/interfaces/modern/managebooks.html:231
 #: data/interfaces/modern/members.html:225
 msgid "Select at least one book first"
 msgstr "Najprv vyberte aspoň jednu knihu"
 
-#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:165
+#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:172
 #: data/interfaces/modern/comics.html:86 data/interfaces/modern/index.html:100
 #: data/interfaces/modern/issues.html:94
 #: data/interfaces/modern/magazines.html:92
@@ -9147,9 +9148,9 @@ msgstr "Najprv vyberte aspoň jednu knihu"
 msgid "View"
 msgstr "Zobrazenie"
 
-#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:307
+#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:317
 #: data/interfaces/modern/comics.html:91
-#: data/interfaces/modern/config.html:1743
+#: data/interfaces/modern/config.html:1752
 #: data/interfaces/modern/issues.html:99
 #: data/interfaces/modern/magazines.html:97
 #: data/interfaces/modern/managebooks.html:229
@@ -9158,7 +9159,7 @@ msgstr "Zobrazenie"
 msgid "Covers"
 msgstr "Obálky"
 
-#: data/interfaces/modern/author.html:374 data/interfaces/modern/books.html:312
+#: data/interfaces/modern/author.html:377 data/interfaces/modern/books.html:322
 #: data/interfaces/modern/comics.html:227 data/interfaces/modern/index.html:237
 #: data/interfaces/modern/issues.html:227
 #: data/interfaces/modern/magazines.html:237
@@ -9174,7 +9175,7 @@ msgstr[0] "Vybrané: %(count)s"
 msgstr[1] "Vybrané: %(count)s"
 msgstr[2] "Vybrané: %(count)s"
 
-#: data/interfaces/modern/author.html:375 data/interfaces/modern/books.html:314
+#: data/interfaces/modern/author.html:378 data/interfaces/modern/books.html:324
 #: data/interfaces/modern/managebooks.html:237
 #: data/interfaces/modern/members.html:228
 #, python-format
@@ -9184,7 +9185,7 @@ msgstr[0] "%(count)s kniha"
 msgstr[1] "%(count)s knihy"
 msgstr[2] "%(count)s kníh"
 
-#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:313
+#: data/interfaces/modern/author.html:379 data/interfaces/modern/books.html:323
 #, python-format
 msgid "%(count)s language"
 msgid_plural "%(count)s languages"
@@ -9252,52 +9253,52 @@ msgstr ""
 msgid "Found, but not downloaded"
 msgstr "Nájdené, ale nestiahnuté"
 
-#: data/interfaces/modern/books.html:196 data/interfaces/modern/comics.html:112
+#: data/interfaces/modern/books.html:203 data/interfaces/modern/comics.html:112
 #: data/interfaces/modern/index.html:125 data/interfaces/modern/issues.html:125
 #: data/interfaces/modern/magazines.html:121
 msgid "Remove from library"
 msgstr "Odstrániť z knižnice"
 
-#: data/interfaces/modern/books.html:197 data/interfaces/modern/comics.html:114
+#: data/interfaces/modern/books.html:204 data/interfaces/modern/comics.html:114
 #: data/interfaces/modern/index.html:127 data/interfaces/modern/issues.html:127
 #: data/interfaces/modern/magazines.html:123
 msgid "Delete from disk"
 msgstr "Vymazať z disku"
 
-#: data/interfaces/modern/books.html:209
+#: data/interfaces/modern/books.html:216
 msgid "Search wanted"
 msgstr "Vyhľadať hľadané"
 
-#: data/interfaces/modern/books.html:211
+#: data/interfaces/modern/books.html:218
 msgid "Scan library folder"
 msgstr "Skenovať priečinok knižnice"
 
-#: data/interfaces/modern/books.html:266
+#: data/interfaces/modern/books.html:276
 #: data/interfaces/modern/members.html:197
 msgid "Want"
 msgstr "Chcem"
 
-#: data/interfaces/modern/books.html:308
+#: data/interfaces/modern/books.html:318
 msgid "Search in:"
 msgstr "Hľadať v:"
 
-#: data/interfaces/modern/books.html:308
+#: data/interfaces/modern/books.html:318
 msgid "Title, author and series"
 msgstr "Názov, autor a séria"
 
-#: data/interfaces/modern/books.html:310
+#: data/interfaces/modern/books.html:320
 msgid "Title, author, series"
 msgstr "Názov, autor, séria"
 
-#: data/interfaces/modern/books.html:310
+#: data/interfaces/modern/books.html:320
 msgid "Search titles"
 msgstr "Hľadať názvy"
 
-#: data/interfaces/modern/books.html:311
+#: data/interfaces/modern/books.html:321
 msgid "Search authors"
 msgstr "Hľadať autorov"
 
-#: data/interfaces/modern/books.html:311
+#: data/interfaces/modern/books.html:321
 msgid "Search series"
 msgstr "Hľadať série"
 
@@ -9360,8 +9361,8 @@ msgstr[1] "%(count)s komiksy"
 msgstr[2] "%(count)s komiksov"
 
 #: data/interfaces/modern/config.html:333
-#: data/interfaces/modern/config.html:563
-#: data/interfaces/modern/config.html:571
+#: data/interfaces/modern/config.html:572
+#: data/interfaces/modern/config.html:580
 msgid "System"
 msgstr "Systém"
 
@@ -9371,7 +9372,7 @@ msgstr "Hľadať v nastaveniach"
 
 #: data/interfaces/modern/config.html:344
 #: data/interfaces/modern/config.html:354
-#: data/interfaces/modern/config.html:640
+#: data/interfaces/modern/config.html:649
 msgid "Settings sections"
 msgstr "Sekcie nastavení"
 
@@ -9421,24 +9422,24 @@ msgstr "Nenašli sa žiadne nastavenia"
 msgid "Info Sources"
 msgstr "Zdroje informácií"
 
-#: data/interfaces/modern/config.html:561
+#: data/interfaces/modern/config.html:570
 msgid "Basics"
 msgstr "Základy"
 
-#: data/interfaces/modern/config.html:562
+#: data/interfaces/modern/config.html:571
 #: data/interfaces/modern/modern_base.html:517
 msgid "Downloading"
 msgstr "Sťahovanie"
 
-#: data/interfaces/modern/config.html:568
+#: data/interfaces/modern/config.html:577
 msgid "Searching"
 msgstr "Vyhľadávanie"
 
-#: data/interfaces/modern/config.html:569
+#: data/interfaces/modern/config.html:578
 msgid "Server and Access"
 msgstr "Server a prístup"
 
-#: data/interfaces/modern/config.html:575
+#: data/interfaces/modern/config.html:584
 msgid ""
 "How LazyLibrarian looks: its language, colors, the pages in the menu and how "
 "lists and dates are shown."
@@ -9446,7 +9447,7 @@ msgstr ""
 "Ako LazyLibrarian vyzerá: jeho jazyk, farby, stránky v ponuke a spôsob "
 "zobrazenia zoznamov a dátumov."
 
-#: data/interfaces/modern/config.html:576
+#: data/interfaces/modern/config.html:585
 msgid ""
 "Where your books are kept and how their folders and files are named. Start "
 "here: set the folder of your eBook library, and of your AudioBook library if "
@@ -9456,7 +9457,7 @@ msgstr ""
 "Začnite tu: nastavte priečinok knižnice e-kníh a knižnice audiokníh, ak ju "
 "máte."
 
-#: data/interfaces/modern/config.html:577
+#: data/interfaces/modern/config.html:586
 msgid ""
 "Where LazyLibrarian gets details about authors and books: titles, series, "
 "covers and descriptions. The defaults work, add an API key only for a source "
@@ -9466,7 +9467,7 @@ msgstr ""
 "obálky a popisy. Predvolené nastavenia fungujú, kľúč API pridajte len pre "
 "zdroj, ktorý chcete používať."
 
-#: data/interfaces/modern/config.html:578
+#: data/interfaces/modern/config.html:587
 msgid ""
 "Which languages your books are in, how the language of a book is found out "
 "and in which language names and dates are written."
@@ -9474,7 +9475,7 @@ msgstr ""
 "V akých jazykoch sú vaše knihy, ako sa zisťuje jazyk knihy a v akom jazyku "
 "sa píšu názvy a dátumy."
 
-#: data/interfaces/modern/config.html:579
+#: data/interfaces/modern/config.html:588
 msgid ""
 "How the genres from the info sources are tidied up: renamed, merged or left "
 "out."
@@ -9482,7 +9483,7 @@ msgstr ""
 "Ako sa upravujú žánre zo zdrojov informácií: premenúvajú, zlučujú alebo "
 "vynechávajú."
 
-#: data/interfaces/modern/config.html:580
+#: data/interfaces/modern/config.html:589
 msgid ""
 "The places LazyLibrarian searches for books: indexers (Newznab, Torznab, "
 "often through Prowlarr or Jackett), torrent sites, rss feeds and direct "
@@ -9492,7 +9493,7 @@ msgstr ""
 "Prowlarr alebo Jackett), torrentové stránky, RSS kanály a stránky na priame "
 "sťahovanie. Povoľte aspoň jedno."
 
-#: data/interfaces/modern/config.html:581
+#: data/interfaces/modern/config.html:590
 msgid ""
 "The programs that download what was found: a usenet client for Newznab "
 "results, a torrent client for torrents. Direct download sites need no "
@@ -9502,7 +9503,7 @@ msgstr ""
 "Newznab, torrentový klient pre torrenty. Stránky na priame sťahovanie "
 "sťahovač nepotrebujú."
 
-#: data/interfaces/modern/config.html:582
+#: data/interfaces/modern/config.html:591
 msgid ""
 "When LazyLibrarian searches, which books it looks for and how closely a "
 "result must match a book to be downloaded."
@@ -9510,7 +9511,7 @@ msgstr ""
 "Kedy LazyLibrarian vyhľadáva, ktoré knihy hľadá a nakoľko sa výsledok musí "
 "zhodovať s knihou, aby sa stiahol."
 
-#: data/interfaces/modern/config.html:583
+#: data/interfaces/modern/config.html:592
 msgid ""
 "What is never downloaded: words you do not want, file types, sizes out of "
 "the limits, and which books are left out of the library."
@@ -9518,7 +9519,7 @@ msgstr ""
 "Čo sa nikdy nesťahuje: nechcené slová, typy súborov, veľkosti mimo limitov a "
 "ktoré knihy sa do knižnice nezaradia."
 
-#: data/interfaces/modern/config.html:584
+#: data/interfaces/modern/config.html:593
 msgid ""
 "What happens to a download before it goes into the library: conversions of "
 "eBooks and audiobooks, magazine covers and the programs used for them."
@@ -9526,7 +9527,7 @@ msgstr ""
 "Čo sa deje so stiahnutým súborom, kým sa dostane do knižnice: konverzie e-"
 "kníh a audiokníh, obálky časopisov a programy, ktoré sa na to používajú."
 
-#: data/interfaces/modern/config.html:585
+#: data/interfaces/modern/config.html:594
 msgid ""
 "A message when a book is found or downloaded: by e-mail, Telegram, Pushover "
 "and many other services through Apprise."
@@ -9534,7 +9535,7 @@ msgstr ""
 "Správa, keď sa kniha nájde alebo stiahne: e-mailom, cez Telegram, Pushover a "
 "mnoho ďalších služieb cez Apprise."
 
-#: data/interfaces/modern/config.html:586
+#: data/interfaces/modern/config.html:595
 msgid ""
 "How LazyLibrarian is reached: its address and port, HTTPS, user accounts, "
 "and what it offers other apps (rss feeds, OPDS for e-readers, the API). Most "
@@ -9544,7 +9545,7 @@ msgstr ""
 "účty a čo ponúka iným aplikáciám (RSS kanály, OPDS pre čítačky, API). "
 "Väčšina zmien tu vyžaduje reštart."
 
-#: data/interfaces/modern/config.html:587
+#: data/interfaces/modern/config.html:596
 msgid ""
 "Updates, logs, the upkeep of the cache and the database, and anonymous usage "
 "statistics."
@@ -9552,31 +9553,31 @@ msgstr ""
 "Aktualizácie, záznamy, údržba vyrovnávacej pamäte a databázy a anonymné "
 "štatistiky používania."
 
-#: data/interfaces/modern/config.html:660
+#: data/interfaces/modern/config.html:669
 msgid "On this page:"
 msgstr "Na tejto stránke:"
 
-#: data/interfaces/modern/config.html:896
+#: data/interfaces/modern/config.html:905
 msgid "Recommended for books in German"
 msgstr "Odporúča sa pre knihy v nemčine"
 
-#: data/interfaces/modern/config.html:897
+#: data/interfaces/modern/config.html:906
 msgid "Recommended for books in Polish"
 msgstr "Odporúča sa pre knihy v poľštine"
 
-#: data/interfaces/modern/config.html:898
+#: data/interfaces/modern/config.html:907
 msgid "Recommended for books in Czech and Slovak"
 msgstr "Odporúča sa pre knihy v češtine a slovenčine"
 
-#: data/interfaces/modern/config.html:900
+#: data/interfaces/modern/config.html:909
 msgid "For audiobooks"
 msgstr "Pre audioknihy"
 
-#: data/interfaces/modern/config.html:901
+#: data/interfaces/modern/config.html:910
 msgid "For Japanese light novels"
 msgstr "Pre japonské light novely"
 
-#: data/interfaces/modern/config.html:952
+#: data/interfaces/modern/config.html:961
 msgid ""
 "The categories of each Newznab and Torznab provider show here once its "
 "address is saved. Add one under Newznab or Torznab providers above, save, "
@@ -9586,15 +9587,15 @@ msgstr ""
 "uloží jeho adresa. Pridajte ho vyššie v časti Poskytovatelia Newznab alebo "
 "Torznab, uložte a LazyLibrarian si jeho kategórie načíta sám."
 
-#: data/interfaces/modern/config.html:953
+#: data/interfaces/modern/config.html:962
 msgid "Go to the providers"
 msgstr "Prejsť na poskytovateľov"
 
-#: data/interfaces/modern/config.html:974
+#: data/interfaces/modern/config.html:983
 msgid "Getting started"
 msgstr "Začíname"
 
-#: data/interfaces/modern/config.html:975
+#: data/interfaces/modern/config.html:984
 msgid ""
 "To find and download books LazyLibrarian needs these three settings, the "
 "rest can stay as it is for now."
@@ -9602,58 +9603,58 @@ msgstr ""
 "Na vyhľadávanie a sťahovanie kníh potrebuje LazyLibrarian tieto tri "
 "nastavenia, zvyšok môže zatiaľ ostať, ako je."
 
-#: data/interfaces/modern/config.html:976
+#: data/interfaces/modern/config.html:985
 msgid "the folder of your books"
 msgstr "priečinok vašich kníh"
 
-#: data/interfaces/modern/config.html:976
+#: data/interfaces/modern/config.html:985
 msgid "at least one place to search"
 msgstr "aspoň jedno miesto na vyhľadávanie"
 
-#: data/interfaces/modern/config.html:977
+#: data/interfaces/modern/config.html:986
 msgid "a download client"
 msgstr "klient na sťahovanie"
 
-#: data/interfaces/modern/config.html:977
+#: data/interfaces/modern/config.html:986
 msgid "not needed for direct download sites"
 msgstr "nie je potrebný pre stránky na priame sťahovanie"
 
-#: data/interfaces/modern/config.html:1084
+#: data/interfaces/modern/config.html:1093
 msgid "Enabled"
 msgstr "Povolené"
 
-#: data/interfaces/modern/config.html:1084
+#: data/interfaces/modern/config.html:1093
 msgid "Show or hide details"
 msgstr "Zobraziť alebo skryť podrobnosti"
 
-#: data/interfaces/modern/config.html:1085
+#: data/interfaces/modern/config.html:1094
 msgid "Word Lists"
 msgstr "Zoznamy slov"
 
-#: data/interfaces/modern/config.html:1085
+#: data/interfaces/modern/config.html:1094
 msgid "Size Limits"
 msgstr "Obmedzenia veľkosti"
 
-#: data/interfaces/modern/config.html:1236
+#: data/interfaces/modern/config.html:1245
 msgid "Blocked"
 msgstr "Zablokované"
 
-#: data/interfaces/modern/config.html:1236
+#: data/interfaces/modern/config.html:1245
 #: data/interfaces/modern/modern_base.html:771
 msgid "Unblock"
 msgstr "Odblokovať"
 
-#: data/interfaces/modern/config.html:1237
+#: data/interfaces/modern/config.html:1246
 msgid "Other blocked sources"
 msgstr "Ďalšie zablokované zdroje"
 
-#: data/interfaces/modern/config.html:1237
+#: data/interfaces/modern/config.html:1246
 #: data/interfaces/modern/modern_base.html:771
 #, python-format
 msgid "Blocked for %(time)s"
 msgstr "Zablokované na %(time)s"
 
-#: data/interfaces/modern/config.html:1238
+#: data/interfaces/modern/config.html:1247
 #: data/interfaces/modern/modern_base.html:773
 #, python-format
 msgid "%(count)s minute"
@@ -9662,7 +9663,7 @@ msgstr[0] "%(count)s minúta"
 msgstr[1] "%(count)s minúty"
 msgstr[2] "%(count)s minút"
 
-#: data/interfaces/modern/config.html:1238
+#: data/interfaces/modern/config.html:1247
 #: data/interfaces/modern/modern_base.html:773
 #, python-format
 msgid "%(count)s hour"
@@ -9671,58 +9672,58 @@ msgstr[0] "%(count)s hodina"
 msgstr[1] "%(count)s hodiny"
 msgstr[2] "%(count)s hodín"
 
-#: data/interfaces/modern/config.html:1601
+#: data/interfaces/modern/config.html:1610
 msgid "Search and Matching"
 msgstr "Vyhľadávanie a zhoda"
 
-#: data/interfaces/modern/config.html:1620
+#: data/interfaces/modern/config.html:1629
 msgid "Maintenance"
 msgstr "Údržba"
 
-#: data/interfaces/modern/config.html:1624
+#: data/interfaces/modern/config.html:1633
 msgid "Updates"
 msgstr "Aktualizácie"
 
-#: data/interfaces/modern/config.html:1675
+#: data/interfaces/modern/config.html:1684
 #, python-format
 msgid ""
 "The words of each language are filled in by the language buttons in "
 "%(card)s. The lists can also be edited by hand."
 msgstr ""
 
-#: data/interfaces/modern/config.html:1693
+#: data/interfaces/modern/config.html:1702
 msgid "Language Detection"
 msgstr "Rozpoznávanie jazyka"
 
-#: data/interfaces/modern/config.html:1695
+#: data/interfaces/modern/config.html:1704
 msgid "Magazine Titles"
 msgstr "Názvy časopisov"
 
-#: data/interfaces/modern/config.html:1696
+#: data/interfaces/modern/config.html:1705
 msgid "Sorting"
 msgstr "Triedenie"
 
-#: data/interfaces/modern/config.html:1738
+#: data/interfaces/modern/config.html:1747
 msgid "Book Databases"
 msgstr "Databázy kníh"
 
-#: data/interfaces/modern/config.html:1740
+#: data/interfaces/modern/config.html:1749
 msgid "National Libraries"
 msgstr "Národné knižnice"
 
-#: data/interfaces/modern/config.html:1741
+#: data/interfaces/modern/config.html:1750
 msgid "Audiobooks, Comics and Light Novels"
 msgstr "Audioknihy, komiksy a light novely"
 
-#: data/interfaces/modern/config.html:1783
+#: data/interfaces/modern/config.html:1792
 msgid "Needs user accounts, switch them on under Access Control"
 msgstr "Vyžaduje používateľské účty, zapnite ich v časti Riadenie prístupu"
 
-#: data/interfaces/modern/config.html:1818
+#: data/interfaces/modern/config.html:1827
 msgid "Insert at the cursor"
 msgstr "Vložiť na pozíciu kurzora"
 
-#: data/interfaces/modern/config.html:1819
+#: data/interfaces/modern/config.html:1828
 msgid ""
 "The buttons under the field insert the details of the book at the cursor; "
 "any other text you type stays as it is."
@@ -9730,87 +9731,87 @@ msgstr ""
 "Tlačidlá pod poľom vložia údaje o knihe na miesto kurzora; akýkoľvek iný "
 "text, ktorý napíšete, ostane, ako je."
 
-#: data/interfaces/modern/config.html:1822
+#: data/interfaces/modern/config.html:1831
 msgid "Author, surname first"
 msgstr "Autor, najprv priezvisko"
 
-#: data/interfaces/modern/config.html:1823
+#: data/interfaces/modern/config.html:1832
 msgid "Title for sorting"
 msgstr "Názov na triedenie"
 
-#: data/interfaces/modern/config.html:1823
+#: data/interfaces/modern/config.html:1832
 msgid "Series (pattern)"
 msgstr "Séria (vzor)"
 
-#: data/interfaces/modern/config.html:1824
+#: data/interfaces/modern/config.html:1833
 msgid "Series name"
 msgstr "Názov série"
 
-#: data/interfaces/modern/config.html:1824
+#: data/interfaces/modern/config.html:1833
 msgid "Series number"
 msgstr "Číslo v sérii"
 
-#: data/interfaces/modern/config.html:1824
+#: data/interfaces/modern/config.html:1833
 msgid "Formatted series name"
 msgstr "Formátovaný názov série"
 
-#: data/interfaces/modern/config.html:1825
+#: data/interfaces/modern/config.html:1834
 msgid "Formatted series number"
 msgstr "Formátované číslo v sérii"
 
-#: data/interfaces/modern/config.html:1825
+#: data/interfaces/modern/config.html:1834
 msgid "Padded series number"
 msgstr "Číslo v sérii doplnené nulami"
 
-#: data/interfaces/modern/config.html:1826
+#: data/interfaces/modern/config.html:1835
 msgid "Publication year"
 msgstr "Rok vydania"
 
-#: data/interfaces/modern/config.html:1826
+#: data/interfaces/modern/config.html:1835
 msgid "Series year"
 msgstr "Rok série"
 
-#: data/interfaces/modern/config.html:1826
+#: data/interfaces/modern/config.html:1835
 msgid "Abridged"
 msgstr "Skrátené"
 
-#: data/interfaces/modern/config.html:1827
+#: data/interfaces/modern/config.html:1836
 msgid "Part"
 msgstr "Časť"
 
-#: data/interfaces/modern/config.html:1827
+#: data/interfaces/modern/config.html:1836
 msgid "Number of parts"
 msgstr "Počet častí"
 
-#: data/interfaces/modern/config.html:1827
+#: data/interfaces/modern/config.html:1836
 msgid "$ sign"
 msgstr "Znak $"
 
-#: data/interfaces/modern/config.html:1828
+#: data/interfaces/modern/config.html:1837
 msgid "Issue date"
 msgstr "Dátum čísla"
 
-#: data/interfaces/modern/config.html:1828
+#: data/interfaces/modern/config.html:1837
 msgid "Year"
 msgstr "Rok"
 
-#: data/interfaces/modern/config.html:1828
+#: data/interfaces/modern/config.html:1837
 msgid "Volume"
 msgstr "Ročník"
 
-#: data/interfaces/modern/config.html:1829
+#: data/interfaces/modern/config.html:1838
 msgid "Issue number"
 msgstr "Číslo vydania"
 
-#: data/interfaces/modern/config.html:1829
+#: data/interfaces/modern/config.html:1838
 msgid "Month name"
 msgstr "Názov mesiaca"
 
-#: data/interfaces/modern/config.html:1829
+#: data/interfaces/modern/config.html:1838
 msgid "Month number"
 msgstr "Číslo mesiaca"
 
-#: data/interfaces/modern/config.html:1830
+#: data/interfaces/modern/config.html:1839
 msgid "Day"
 msgstr "Deň"
 
@@ -10150,7 +10151,7 @@ msgstr[0] "%(count)s poskytovateľ zablokovaný"
 msgstr[1] "%(count)s poskytovatelia zablokovaní"
 msgstr[2] "%(count)s poskytovateľov zablokovaných"
 
-#: data/interfaces/modern/modern_base.html:852
+#: data/interfaces/modern/modern_base.html:846
 #, python-format
 msgid "%(count)s more notification"
 msgid_plural "%(count)s more notifications"
@@ -10158,19 +10159,19 @@ msgstr[0] "Ďalšie %(count)s oznámenie"
 msgstr[1] "Ďalšie %(count)s oznámenia"
 msgstr[2] "Ďalších %(count)s oznámení"
 
-#: data/interfaces/modern/modern_base.html:1006 lazylibrarian/webServe.py:2227
+#: data/interfaces/modern/modern_base.html:1000 lazylibrarian/webServe.py:2227
 msgid "Add series"
 msgstr "Pridať sériu"
 
-#: data/interfaces/modern/modern_base.html:1011
+#: data/interfaces/modern/modern_base.html:1005
 msgid "Series ID or link"
 msgstr "ID alebo odkaz série"
 
-#: data/interfaces/modern/modern_base.html:1013
+#: data/interfaces/modern/modern_base.html:1007
 msgid "HC12345 / GR12345 / OL12345"
 msgstr "HC12345 / GR12345 / OL12345"
 
-#: data/interfaces/modern/modern_base.html:1014
+#: data/interfaces/modern/modern_base.html:1008
 msgid ""
 "A Hardcover, Goodreads or LibraryThing series ID, or a Goodreads or "
 "LibraryThing series link."

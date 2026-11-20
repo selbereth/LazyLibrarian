@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: LazyLibrarian VERSION\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/LazyLibrarian/LazyLibrarian/-/"
 "issues\n"
-"POT-Creation-Date: 2026-11-19 11:05+0000\n"
+"POT-Creation-Date: 2026-11-19 21:22+0000\n"
 "PO-Revision-Date: 2026-11-13 12:56+0000\n"
 "Last-Translator: misko903 <misko903@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/lazylibrarian/"
@@ -45,14 +45,14 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:110
 #: data/interfaces/bookstrap/searchresults.html:15
 #: data/interfaces/bookstrap/series.html:44
-#: data/interfaces/modern/books.html:124 data/interfaces/modern/comics.html:133
+#: data/interfaces/modern/books.html:131 data/interfaces/modern/comics.html:133
 #: data/interfaces/modern/comics.html:178
 #: data/interfaces/modern/editbook.html:67
 #: data/interfaces/modern/issues.html:139
 #: data/interfaces/modern/issues.html:152
 #: data/interfaces/modern/magazines.html:143
 #: data/interfaces/modern/magazines.html:188
-#: data/interfaces/modern/modern_base.html:1028
+#: data/interfaces/modern/modern_base.html:1022
 msgid "Search"
 msgstr "Поиск"
 
@@ -62,7 +62,7 @@ msgstr "Поиск"
 #: data/interfaces/bookstrap/comics.html:13
 #: data/interfaces/bookstrap/issues.html:11
 #: data/interfaces/bookstrap/magazines.html:13
-#: data/interfaces/modern/books.html:210 data/interfaces/modern/comics.html:134
+#: data/interfaces/modern/books.html:217 data/interfaces/modern/comics.html:134
 #: data/interfaces/modern/issues.html:140
 #: data/interfaces/modern/magazines.html:144
 msgid "Run Post-Processor"
@@ -117,7 +117,7 @@ msgstr "Все или только мои"
 #: data/interfaces/bookstrap/books.html:30
 #: data/interfaces/bookstrap/editauthor.html:54
 #: data/interfaces/bookstrap/editauthor.html:56
-#: data/interfaces/modern/books.html:217
+#: data/interfaces/modern/books.html:224
 msgid "Primary Author, or Contributor"
 msgstr "Основной автор или соавтор"
 
@@ -126,8 +126,8 @@ msgstr "Основной автор или соавтор"
 #: data/interfaces/bookstrap/config.html:4027
 #: data/interfaces/modern/author.html:217
 #: data/interfaces/modern/book_detail.html:83
-#: data/interfaces/modern/books.html:128
-#: data/interfaces/modern/config.html:1823 lazylibrarian/setupwizard.py:597
+#: data/interfaces/modern/books.html:135
+#: data/interfaces/modern/config.html:1832 lazylibrarian/setupwizard.py:597
 msgid "Language"
 msgstr "Язык"
 
@@ -152,8 +152,8 @@ msgstr "Язык"
 #: data/interfaces/bookstrap/series.html:75
 #: data/interfaces/bookstrap/series.html:251
 #: data/interfaces/modern/author.html:222
-#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:133
-#: data/interfaces/modern/books.html:306 data/interfaces/modern/issues.html:116
+#: data/interfaces/modern/author.html:379 data/interfaces/modern/books.html:140
+#: data/interfaces/modern/books.html:316 data/interfaces/modern/issues.html:116
 #: data/interfaces/modern/manualsearch.html:71
 #: data/interfaces/modern/members.html:132
 #: data/interfaces/modern/series.html:82 lazylibrarian/i18n.py:401
@@ -166,7 +166,7 @@ msgstr "Все"
 #: data/interfaces/bookstrap/comics.html:52
 #: data/interfaces/bookstrap/issues.html:35
 #: data/interfaces/bookstrap/magazines.html:55
-#: data/interfaces/modern/books.html:304 data/interfaces/modern/comics.html:153
+#: data/interfaces/modern/books.html:314 data/interfaces/modern/comics.html:153
 #: data/interfaces/modern/issues.html:167
 #: data/interfaces/modern/magazines.html:164
 msgid "Libraryscan in progress ..."
@@ -348,8 +348,8 @@ msgstr "Показать/скрыть:"
 #: data/interfaces/bookstrap/searchresults.html:48
 #: data/interfaces/bookstrap/series.html:91
 #: data/interfaces/bookstrap/series.html:110
-#: data/interfaces/modern/books.html:158 data/interfaces/modern/books.html:309
-#: data/interfaces/modern/config.html:1822
+#: data/interfaces/modern/books.html:165 data/interfaces/modern/books.html:319
+#: data/interfaces/modern/config.html:1831
 #: data/interfaces/modern/editauthor.html:80
 #: data/interfaces/modern/history.html:96
 #: data/interfaces/modern/managebooks.html:76
@@ -383,11 +383,11 @@ msgstr "Автор"
 #: data/interfaces/bookstrap/members.html:92
 #: data/interfaces/bookstrap/members.html:108
 #: data/interfaces/bookstrap/searchresults.html:49
-#: data/interfaces/modern/author.html:246 data/interfaces/modern/books.html:159
-#: data/interfaces/modern/books.html:309
+#: data/interfaces/modern/author.html:246 data/interfaces/modern/books.html:166
+#: data/interfaces/modern/books.html:319
 #: data/interfaces/modern/comicresults.html:55
 #: data/interfaces/modern/comics.html:78
-#: data/interfaces/modern/config.html:1822
+#: data/interfaces/modern/config.html:1831
 #: data/interfaces/modern/editissue.html:48
 #: data/interfaces/modern/editmag.html:43
 #: data/interfaces/modern/history.html:58
@@ -416,7 +416,7 @@ msgstr "Название"
 #: data/interfaces/bookstrap/series.html:92
 #: data/interfaces/modern/author.html:153
 #: data/interfaces/modern/author_detail.html:139
-#: data/interfaces/modern/books.html:309
+#: data/interfaces/modern/books.html:319
 #: data/interfaces/modern/editbook.html:138
 #: data/interfaces/modern/editseries.html:49
 #: data/interfaces/modern/members.html:81
@@ -438,6 +438,7 @@ msgstr "Серия"
 #: data/interfaces/bookstrap/managebooks.html:129
 #: data/interfaces/bookstrap/managebooks.html:567
 #: data/interfaces/bookstrap/searchresults.html:51
+#: data/interfaces/modern/author.html:375 data/interfaces/modern/books.html:316
 #: data/interfaces/modern/searchresults.html:143
 #: data/interfaces/modern/searchresults.html:247
 msgid "Rating"
@@ -454,7 +455,7 @@ msgstr "Рейтинг"
 #: data/interfaces/bookstrap/managebooks.html:106
 #: data/interfaces/bookstrap/managebooks.html:130
 #: data/interfaces/bookstrap/searchresults.html:50
-#: data/interfaces/modern/author.html:245 data/interfaces/modern/books.html:161
+#: data/interfaces/modern/author.html:245 data/interfaces/modern/books.html:168
 #: data/interfaces/modern/managebooks.html:78
 #: data/interfaces/modern/searchresults.html:142
 #: data/interfaces/modern/searchresults.html:247
@@ -479,7 +480,7 @@ msgstr "Выпущена"
 #: data/interfaces/bookstrap/magazines.html:113
 #: data/interfaces/modern/author.html:247
 #: data/interfaces/modern/book_detail.html:92
-#: data/interfaces/modern/books.html:160 data/interfaces/modern/comics.html:80
+#: data/interfaces/modern/books.html:167 data/interfaces/modern/comics.html:80
 #: data/interfaces/modern/index.html:94 data/interfaces/modern/issues.html:224
 #: data/interfaces/modern/magazines.html:87
 msgid "Added"
@@ -508,7 +509,7 @@ msgstr "Добавлена"
 #: data/interfaces/bookstrap/series.html:113
 #: data/interfaces/modern/author.html:143
 #: data/interfaces/modern/author_detail.html:129
-#: data/interfaces/modern/books.html:147 data/interfaces/modern/books.html:183
+#: data/interfaces/modern/books.html:154 data/interfaces/modern/books.html:190
 #: data/interfaces/modern/managebooks.html:65
 #: data/interfaces/modern/manageissues.html:52
 #: data/interfaces/modern/series.html:107
@@ -529,7 +530,7 @@ msgstr "В списке:"
 #: data/interfaces/bookstrap/magazines.html:181
 #: data/interfaces/bookstrap/members.html:151
 #: data/interfaces/bookstrap/members.html:167
-#: data/interfaces/modern/author.html:319
+#: data/interfaces/modern/author.html:322
 #: data/interfaces/modern/issues.html:185
 #: data/interfaces/modern/members.html:191
 msgid "Send"
@@ -541,7 +542,7 @@ msgstr "Отправить"
 #: data/interfaces/bookstrap/managebooks.html:589
 #: data/interfaces/bookstrap/members.html:198
 #: data/interfaces/bookstrap/searchresults.html:238
-#: data/interfaces/modern/author.html:334 data/interfaces/modern/books.html:277
+#: data/interfaces/modern/author.html:337 data/interfaces/modern/books.html:287
 #: data/interfaces/modern/managebooks.html:190
 #: data/interfaces/modern/members.html:208
 #: data/interfaces/modern/searchresults.html:246
@@ -601,7 +602,7 @@ msgstr[2] ""
 #: data/interfaces/bookstrap/issues.html:207
 #: data/interfaces/bookstrap/magazines.html:271
 #: data/interfaces/bookstrap/users.html:276
-#: data/interfaces/modern/author.html:345
+#: data/interfaces/modern/author.html:348
 #: data/interfaces/modern/author_detail.html:341
 #: data/interfaces/modern/editseries.html:96
 #: data/interfaces/modern/modern_base.html:640
@@ -625,7 +626,7 @@ msgstr "Да"
 #: data/interfaces/bookstrap/issues.html:211
 #: data/interfaces/bookstrap/magazines.html:275
 #: data/interfaces/bookstrap/users.html:280
-#: data/interfaces/modern/author.html:344
+#: data/interfaces/modern/author.html:347
 #: data/interfaces/modern/author_detail.html:340
 #: data/interfaces/modern/editauthor.html:241
 #: data/interfaces/modern/editseries.html:95
@@ -726,7 +727,7 @@ msgstr "Отметить книги как завершённые"
 #: data/interfaces/bookstrap/searchresults.html:307
 #: data/interfaces/bookstrap/series.html:331
 #: data/interfaces/modern/config.html:397
-#: data/interfaces/modern/config.html:1236
+#: data/interfaces/modern/config.html:1245
 #: data/interfaces/modern/editmag.html:103
 #: data/interfaces/modern/modern_base.html:771
 #: data/interfaces/modern/searchresults.html:226
@@ -855,8 +856,8 @@ msgstr "Произошла ошибка:"
 #: data/interfaces/modern/managebooks.html:209
 #: data/interfaces/modern/modern_base.html:514
 #: data/interfaces/modern/modern_base.html:628
-#: data/interfaces/modern/modern_base.html:851
-#: data/interfaces/modern/modern_base.html:1007
+#: data/interfaces/modern/modern_base.html:845
+#: data/interfaces/modern/modern_base.html:1001
 #: data/interfaces/modern/profile.html:126
 #: data/interfaces/modern/profile.html:130
 #: data/interfaces/modern/response.html:18
@@ -1227,7 +1228,7 @@ msgstr "Аудио пропущено"
 #: data/interfaces/bookstrap/managebooks.html:165
 #: data/interfaces/bookstrap/members.html:80
 #: data/interfaces/bookstrap/series.html:130
-#: data/interfaces/modern/books.html:189
+#: data/interfaces/modern/books.html:196
 #: data/interfaces/modern/managebooks.html:41
 msgid "Unread"
 msgstr "Не прочитана"
@@ -1238,7 +1239,7 @@ msgstr "Не прочитана"
 #: data/interfaces/bookstrap/managebooks.html:166
 #: data/interfaces/bookstrap/members.html:81
 #: data/interfaces/bookstrap/series.html:131
-#: data/interfaces/modern/books.html:190
+#: data/interfaces/modern/books.html:197
 #: data/interfaces/modern/managebooks.html:35
 #: data/interfaces/modern/managebooks.html:41
 msgid "Read"
@@ -1250,7 +1251,7 @@ msgstr "Прочитана"
 #: data/interfaces/bookstrap/managebooks.html:167
 #: data/interfaces/bookstrap/members.html:82
 #: data/interfaces/bookstrap/series.html:132
-#: data/interfaces/modern/books.html:191
+#: data/interfaces/modern/books.html:198
 #: data/interfaces/modern/managebooks.html:35
 #: data/interfaces/modern/managebooks.html:41
 msgid "To Read"
@@ -1262,7 +1263,7 @@ msgstr "Прочитать"
 #: data/interfaces/bookstrap/managebooks.html:168
 #: data/interfaces/bookstrap/members.html:83
 #: data/interfaces/bookstrap/series.html:133
-#: data/interfaces/modern/books.html:192
+#: data/interfaces/modern/books.html:199
 #: data/interfaces/modern/managebooks.html:35
 #: data/interfaces/modern/managebooks.html:41
 msgid "Reading"
@@ -1274,7 +1275,7 @@ msgstr "Читаю"
 #: data/interfaces/bookstrap/managebooks.html:169
 #: data/interfaces/bookstrap/members.html:84
 #: data/interfaces/bookstrap/series.html:134
-#: data/interfaces/modern/books.html:193
+#: data/interfaces/modern/books.html:200
 #: data/interfaces/modern/managebooks.html:35
 #: data/interfaces/modern/managebooks.html:41
 msgid "Abandoned"
@@ -1283,7 +1284,7 @@ msgstr "Брошена"
 #: data/interfaces/bookstrap/author.html:352
 #: data/interfaces/bookstrap/author_detail.html:78
 #: data/interfaces/bookstrap/editauthor.html:264
-#: data/interfaces/modern/author.html:342
+#: data/interfaces/modern/author.html:345
 #: data/interfaces/modern/author_detail.html:338
 msgid "Are you sure you want to permanently delete the author?"
 msgstr "Вы уверены, что хотите безвозвратно удалить автора?"
@@ -1295,7 +1296,7 @@ msgstr "Вы уверены, что хотите безвозвратно уда
 #: data/interfaces/bookstrap/books.html:216
 #: data/interfaces/bookstrap/books.html:225
 #: data/interfaces/bookstrap/books.html:232
-#: data/interfaces/modern/books.html:261 data/interfaces/modern/books.html:268
+#: data/interfaces/modern/books.html:271 data/interfaces/modern/books.html:278
 msgid "Request"
 msgstr "Запросить"
 
@@ -1631,7 +1632,7 @@ msgid "Detailed"
 msgstr "Подробно"
 
 #: data/interfaces/bookstrap/base.html:231
-#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:307
+#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:317
 #: data/interfaces/modern/comics.html:94 data/interfaces/modern/index.html:108
 #: data/interfaces/modern/issues.html:102
 #: data/interfaces/modern/magazines.html:100
@@ -1646,7 +1647,7 @@ msgid "Grid"
 msgstr "Сетка"
 
 #: data/interfaces/bookstrap/base.html:232
-#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:307
+#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:317
 #: data/interfaces/modern/comics.html:97 data/interfaces/modern/index.html:111
 #: data/interfaces/modern/issues.html:105
 #: data/interfaces/modern/magazines.html:103
@@ -1677,7 +1678,7 @@ msgstr "Авторы"
 #: data/interfaces/bookstrap/config.html:135
 #: data/interfaces/bookstrap/config.html:150
 #: data/interfaces/bookstrap/config.html:226
-#: data/interfaces/modern/config.html:1087
+#: data/interfaces/modern/config.html:1096
 #: data/interfaces/modern/modern_base.html:16 lazylibrarian/setupwizard.py:86
 #: lazylibrarian/webServe.py:3769
 msgid "eBooks"
@@ -1691,7 +1692,7 @@ msgstr "Аудио"
 #: data/interfaces/bookstrap/config.html:136
 #: data/interfaces/bookstrap/config.html:151
 #: data/interfaces/bookstrap/config.html:226
-#: data/interfaces/modern/config.html:1087
+#: data/interfaces/modern/config.html:1096
 #: data/interfaces/modern/modern_base.html:20 lazylibrarian/setupwizard.py:86
 #: lazylibrarian/webServe.py:3746
 msgid "AudioBooks"
@@ -1705,7 +1706,7 @@ msgstr "Журн."
 #: data/interfaces/bookstrap/config.html:136
 #: data/interfaces/bookstrap/config.html:152
 #: data/interfaces/bookstrap/config.html:2934
-#: data/interfaces/modern/config.html:1088
+#: data/interfaces/modern/config.html:1097
 #: data/interfaces/modern/modern_base.html:22 lazylibrarian/setupwizard.py:86
 #: lazylibrarian/webServe.py:6949
 msgid "Magazines"
@@ -1715,7 +1716,7 @@ msgstr "Журналы"
 #: data/interfaces/bookstrap/config.html:137
 #: data/interfaces/bookstrap/config.html:153
 #: data/interfaces/bookstrap/config.html:2957
-#: data/interfaces/modern/config.html:1088
+#: data/interfaces/modern/config.html:1097
 #: data/interfaces/modern/modern_base.html:24 lazylibrarian/setupwizard.py:87
 #: lazylibrarian/webServe.py:6239 lazylibrarian/webServe.py:6600
 msgid "Comics"
@@ -1944,10 +1945,10 @@ msgid "Translate LazyLibrarian"
 msgstr "Перевести LazyLibrarian"
 
 #: data/interfaces/bookstrap/base.html:654
-#: data/interfaces/modern/author.html:371
+#: data/interfaces/modern/author.html:374
 #: data/interfaces/modern/author_detail.html:361
 #: data/interfaces/modern/book_detail.html:280
-#: data/interfaces/modern/books.html:306 data/interfaces/modern/comics.html:225
+#: data/interfaces/modern/books.html:316 data/interfaces/modern/comics.html:225
 #: data/interfaces/modern/dlresult.html:48
 #: data/interfaces/modern/editauthor.html:241
 #: data/interfaces/modern/editbook.html:245
@@ -1961,8 +1962,8 @@ msgstr "Перевести LazyLibrarian"
 #: data/interfaces/modern/managebooks.html:231
 #: data/interfaces/modern/manageissues.html:128
 #: data/interfaces/modern/members.html:226
-#: data/interfaces/modern/modern_base.html:837
-#: data/interfaces/modern/modern_base.html:851
+#: data/interfaces/modern/modern_base.html:831
+#: data/interfaces/modern/modern_base.html:845
 #: data/interfaces/modern/profile.html:146
 #: data/interfaces/modern/register.html:53
 #: data/interfaces/modern/searchresults.html:245
@@ -2133,7 +2134,7 @@ msgid "Snatched"
 msgstr "Захвачена"
 
 #: data/interfaces/bookstrap/books.html:310
-#: data/interfaces/modern/books.html:315
+#: data/interfaces/modern/books.html:325
 #, python-format
 msgid "Are you sure you want to permanently delete the selected book?"
 msgid_plural ""
@@ -2171,7 +2172,7 @@ msgstr "Выбранные выпуски:"
 #: data/interfaces/bookstrap/issues.html:52
 #: data/interfaces/bookstrap/issues.html:72
 #: data/interfaces/bookstrap/manageissues.html:32
-#: data/interfaces/modern/config.html:1830
+#: data/interfaces/modern/config.html:1839
 #: data/interfaces/modern/editissue.html:44
 #: data/interfaces/modern/manageissues.html:70
 #: data/interfaces/modern/manageissues.html:128
@@ -2186,7 +2187,7 @@ msgstr "Выпуск"
 #: data/interfaces/bookstrap/issues.html:74
 #: data/interfaces/bookstrap/magazines.html:92
 #: data/interfaces/bookstrap/magazines.html:116
-#: data/interfaces/modern/author.html:370 data/interfaces/modern/books.html:303
+#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:313
 #: data/interfaces/modern/comics.html:224 data/interfaces/modern/index.html:234
 #: data/interfaces/modern/issues.html:224
 #: data/interfaces/modern/magazines.html:234
@@ -2203,8 +2204,8 @@ msgstr "Выбрать"
 #: data/interfaces/bookstrap/magazines.html:178
 #: data/interfaces/bookstrap/members.html:149
 #: data/interfaces/bookstrap/members.html:165
-#: data/interfaces/modern/author.html:316
-#: data/interfaces/modern/config.html:1455
+#: data/interfaces/modern/author.html:319
+#: data/interfaces/modern/config.html:1464
 #: data/interfaces/modern/issues.html:183
 #: data/interfaces/modern/members.html:188 lazylibrarian/i18n.py:402
 msgid "Open"
@@ -2245,7 +2246,7 @@ msgstr "Совпадение"
 #: data/interfaces/bookstrap/comicresults.html:20
 #: data/interfaces/modern/book_detail.html:85
 #: data/interfaces/modern/comicresults.html:56
-#: data/interfaces/modern/config.html:1830
+#: data/interfaces/modern/config.html:1839
 msgid "Publisher"
 msgstr "Издательство"
 
@@ -3451,7 +3452,7 @@ msgstr "Bearer-токен"
 #: data/interfaces/bookstrap/config.html:3683
 #: data/interfaces/bookstrap/profile.html:64
 #: data/interfaces/bookstrap/users.html:96
-#: data/interfaces/modern/config.html:1459
+#: data/interfaces/modern/config.html:1468
 #: data/interfaces/modern/profile.html:82 data/interfaces/modern/users.html:166
 #: lazylibrarian/notifiers/telegram.py:72
 msgid "Test"
@@ -7140,7 +7141,7 @@ msgid "Enable:"
 msgstr "Включить:"
 
 #: data/interfaces/bookstrap/config.html:4581
-#: data/interfaces/modern/config.html:974
+#: data/interfaces/modern/config.html:983
 msgid "Hide"
 msgstr "Скрыть"
 
@@ -7928,7 +7929,7 @@ msgstr "Тип"
 #: data/interfaces/bookstrap/manageissues.html:33
 #: data/interfaces/bookstrap/manageissues.html:46
 #: data/interfaces/bookstrap/manualsearch.html:20
-#: data/interfaces/modern/config.html:1084
+#: data/interfaces/modern/config.html:1093
 #: data/interfaces/modern/history.html:59
 #: data/interfaces/modern/manageissues.html:71
 #: data/interfaces/modern/manualsearch.html:67
@@ -8000,13 +8001,13 @@ msgstr "Основной автор или все соавторы"
 #: data/interfaces/bookstrap/index.html:39
 #: data/interfaces/bookstrap/searchresults.html:17
 #: data/interfaces/bookstrap/series.html:46
-#: data/interfaces/modern/modern_base.html:1018
+#: data/interfaces/modern/modern_base.html:1012
 #: data/interfaces/modern/searchresults.html:123
 msgid "Title / Author / ISBN"
 msgstr "Название / автор / ISBN"
 
 #: data/interfaces/bookstrap/index.html:41
-#: data/interfaces/modern/modern_base.html:1016
+#: data/interfaces/modern/modern_base.html:1010
 msgid "Search for author/book"
 msgstr "Искать автора/книгу"
 
@@ -8378,7 +8379,7 @@ msgid "HardCover Sync"
 msgstr "Синхронизация с HardCover"
 
 #: data/interfaces/bookstrap/managebooks.html:41
-#: data/interfaces/modern/config.html:567
+#: data/interfaces/modern/config.html:576
 #: data/interfaces/modern/members.html:120
 msgid "Library"
 msgstr "Библиотека"
@@ -8567,7 +8568,7 @@ msgstr "Отметить выбранные"
 
 #: data/interfaces/bookstrap/members.html:51
 #: data/interfaces/bookstrap/members.html:61
-#: data/interfaces/modern/author.html:372
+#: data/interfaces/modern/author.html:375
 #: data/interfaces/modern/book_detail.html:61
 #: data/interfaces/modern/history.html:177
 #: data/interfaces/modern/managebooks.html:105
@@ -8578,7 +8579,7 @@ msgstr "Эл. книга"
 
 #: data/interfaces/bookstrap/members.html:51
 #: data/interfaces/bookstrap/members.html:67
-#: data/interfaces/modern/author.html:372
+#: data/interfaces/modern/author.html:375
 #: data/interfaces/modern/book_detail.html:61
 #: data/interfaces/modern/book_detail.html:135
 #: data/interfaces/modern/history.html:177
@@ -8728,9 +8729,9 @@ msgstr "Число оценок"
 #: data/interfaces/modern/comicresults.html:76
 #: data/interfaces/modern/comics.html:124
 #: data/interfaces/modern/magazines.html:133
-#: data/interfaces/modern/modern_base.html:997
-#: data/interfaces/modern/modern_base.html:1006
-#: data/interfaces/modern/modern_base.html:1026
+#: data/interfaces/modern/modern_base.html:991
+#: data/interfaces/modern/modern_base.html:1000
+#: data/interfaces/modern/modern_base.html:1020
 msgid "Add"
 msgstr "Добавить"
 
@@ -9047,7 +9048,7 @@ msgstr "Отслеживать"
 #: data/interfaces/modern/author.html:164
 #: data/interfaces/modern/author_detail.html:150
 #: data/interfaces/modern/book_detail.html:169
-#: data/interfaces/modern/books.html:206 data/interfaces/modern/comics.html:128
+#: data/interfaces/modern/books.html:213 data/interfaces/modern/comics.html:128
 #: data/interfaces/modern/history.html:68 data/interfaces/modern/index.html:140
 #: data/interfaces/modern/issues.html:133 data/interfaces/modern/logs.html:69
 #: data/interfaces/modern/magazines.html:137
@@ -9099,7 +9100,7 @@ msgstr "Фильтр книг"
 msgid "Switch to"
 msgstr "Сменить тему"
 
-#: data/interfaces/modern/author.html:244 data/interfaces/modern/books.html:157
+#: data/interfaces/modern/author.html:244 data/interfaces/modern/books.html:164
 #: data/interfaces/modern/comicresults.html:53
 #: data/interfaces/modern/comics.html:77 data/interfaces/modern/history.html:55
 #: data/interfaces/modern/index.html:92 data/interfaces/modern/issues.html:87
@@ -9112,22 +9113,22 @@ msgstr "Сменить тему"
 msgid "Sort"
 msgstr "Сортировка"
 
-#: data/interfaces/modern/author.html:325 data/interfaces/modern/books.html:259
+#: data/interfaces/modern/author.html:328 data/interfaces/modern/books.html:269
 #: data/interfaces/modern/members.html:202
 msgid "Search now"
 msgstr "Искать сейчас"
 
-#: data/interfaces/modern/author.html:370
+#: data/interfaces/modern/author.html:373
 #: data/interfaces/modern/book_detail.html:279
 msgid "Show more"
 msgstr "Показать больше"
 
-#: data/interfaces/modern/author.html:370
+#: data/interfaces/modern/author.html:373
 #: data/interfaces/modern/book_detail.html:279
 msgid "Show less"
 msgstr "Показать меньше"
 
-#: data/interfaces/modern/author.html:370 data/interfaces/modern/books.html:303
+#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:313
 #: data/interfaces/modern/comics.html:224
 #: data/interfaces/modern/editauthor.html:241
 #: data/interfaces/modern/history.html:172
@@ -9142,7 +9143,7 @@ msgstr "Показать меньше"
 msgid "Done"
 msgstr "Готово"
 
-#: data/interfaces/modern/author.html:370 data/interfaces/modern/books.html:303
+#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:313
 #: data/interfaces/modern/comics.html:224
 #: data/interfaces/modern/history.html:171
 #: data/interfaces/modern/index.html:234 data/interfaces/modern/issues.html:224
@@ -9154,21 +9155,21 @@ msgstr "Готово"
 msgid "That is all"
 msgstr "Это всё"
 
-#: data/interfaces/modern/author.html:371
+#: data/interfaces/modern/author.html:374
 #: data/interfaces/modern/book_detail.html:279
-#: data/interfaces/modern/books.html:305 data/interfaces/modern/comics.html:226
+#: data/interfaces/modern/books.html:315 data/interfaces/modern/comics.html:226
 #: data/interfaces/modern/magazines.html:236
 #: data/interfaces/modern/members.html:226
 msgid "Searching..."
 msgstr "Поиск..."
 
-#: data/interfaces/modern/author.html:371 data/interfaces/modern/books.html:305
+#: data/interfaces/modern/author.html:374 data/interfaces/modern/books.html:315
 #: data/interfaces/modern/managebooks.html:231
 #: data/interfaces/modern/members.html:225
 msgid "Select at least one book first"
 msgstr "Сначала выберите хотя бы одну книгу"
 
-#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:165
+#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:172
 #: data/interfaces/modern/comics.html:86 data/interfaces/modern/index.html:100
 #: data/interfaces/modern/issues.html:94
 #: data/interfaces/modern/magazines.html:92
@@ -9178,9 +9179,9 @@ msgstr "Сначала выберите хотя бы одну книгу"
 msgid "View"
 msgstr "Вид"
 
-#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:307
+#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:317
 #: data/interfaces/modern/comics.html:91
-#: data/interfaces/modern/config.html:1743
+#: data/interfaces/modern/config.html:1752
 #: data/interfaces/modern/issues.html:99
 #: data/interfaces/modern/magazines.html:97
 #: data/interfaces/modern/managebooks.html:229
@@ -9189,7 +9190,7 @@ msgstr "Вид"
 msgid "Covers"
 msgstr "Обложки"
 
-#: data/interfaces/modern/author.html:374 data/interfaces/modern/books.html:312
+#: data/interfaces/modern/author.html:377 data/interfaces/modern/books.html:322
 #: data/interfaces/modern/comics.html:227 data/interfaces/modern/index.html:237
 #: data/interfaces/modern/issues.html:227
 #: data/interfaces/modern/magazines.html:237
@@ -9205,7 +9206,7 @@ msgstr[0] "Выбрано: %(count)s"
 msgstr[1] "Выбрано: %(count)s"
 msgstr[2] "Выбрано: %(count)s"
 
-#: data/interfaces/modern/author.html:375 data/interfaces/modern/books.html:314
+#: data/interfaces/modern/author.html:378 data/interfaces/modern/books.html:324
 #: data/interfaces/modern/managebooks.html:237
 #: data/interfaces/modern/members.html:228
 #, python-format
@@ -9215,7 +9216,7 @@ msgstr[0] "%(count)s книга"
 msgstr[1] "%(count)s книги"
 msgstr[2] "%(count)s книг"
 
-#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:313
+#: data/interfaces/modern/author.html:379 data/interfaces/modern/books.html:323
 #, fuzzy, python-format
 #| msgid "%(count)s line"
 #| msgid_plural "%(count)s lines"
@@ -9289,55 +9290,55 @@ msgstr ""
 msgid "Found, but not downloaded"
 msgstr "Найдена, но не загружена"
 
-#: data/interfaces/modern/books.html:196 data/interfaces/modern/comics.html:112
+#: data/interfaces/modern/books.html:203 data/interfaces/modern/comics.html:112
 #: data/interfaces/modern/index.html:125 data/interfaces/modern/issues.html:125
 #: data/interfaces/modern/magazines.html:121
 #, fuzzy
 msgid "Remove from library"
 msgstr "Открыть библиотеку снова"
 
-#: data/interfaces/modern/books.html:197 data/interfaces/modern/comics.html:114
+#: data/interfaces/modern/books.html:204 data/interfaces/modern/comics.html:114
 #: data/interfaces/modern/index.html:127 data/interfaces/modern/issues.html:127
 #: data/interfaces/modern/magazines.html:123
 #, fuzzy
 msgid "Delete from disk"
 msgstr "Удалить комикс"
 
-#: data/interfaces/modern/books.html:209
+#: data/interfaces/modern/books.html:216
 msgid "Search wanted"
 msgstr "Искать нужные"
 
-#: data/interfaces/modern/books.html:211
+#: data/interfaces/modern/books.html:218
 #, fuzzy
 msgid "Scan library folder"
 msgstr "Папка библиотеки эл. книг"
 
-#: data/interfaces/modern/books.html:266
+#: data/interfaces/modern/books.html:276
 #: data/interfaces/modern/members.html:197
 msgid "Want"
 msgstr "Хочу"
 
-#: data/interfaces/modern/books.html:308
+#: data/interfaces/modern/books.html:318
 msgid "Search in:"
 msgstr "Искать в:"
 
-#: data/interfaces/modern/books.html:308
+#: data/interfaces/modern/books.html:318
 msgid "Title, author and series"
 msgstr "Название, автор и серия"
 
-#: data/interfaces/modern/books.html:310
+#: data/interfaces/modern/books.html:320
 msgid "Title, author, series"
 msgstr "Название, автор, серия"
 
-#: data/interfaces/modern/books.html:310
+#: data/interfaces/modern/books.html:320
 msgid "Search titles"
 msgstr "Искать по названиям"
 
-#: data/interfaces/modern/books.html:311
+#: data/interfaces/modern/books.html:321
 msgid "Search authors"
 msgstr "Искать по авторам"
 
-#: data/interfaces/modern/books.html:311
+#: data/interfaces/modern/books.html:321
 msgid "Search series"
 msgstr "Искать по сериям"
 
@@ -9402,8 +9403,8 @@ msgstr[1] "%(count)s комикса"
 msgstr[2] "%(count)s комиксов"
 
 #: data/interfaces/modern/config.html:333
-#: data/interfaces/modern/config.html:563
-#: data/interfaces/modern/config.html:571
+#: data/interfaces/modern/config.html:572
+#: data/interfaces/modern/config.html:580
 msgid "System"
 msgstr "Система"
 
@@ -9413,7 +9414,7 @@ msgstr "Поиск по настройкам"
 
 #: data/interfaces/modern/config.html:344
 #: data/interfaces/modern/config.html:354
-#: data/interfaces/modern/config.html:640
+#: data/interfaces/modern/config.html:649
 msgid "Settings sections"
 msgstr "Разделы настроек"
 
@@ -9463,24 +9464,24 @@ msgstr "Настройки не найдены"
 msgid "Info Sources"
 msgstr "Источники информации"
 
-#: data/interfaces/modern/config.html:561
+#: data/interfaces/modern/config.html:570
 msgid "Basics"
 msgstr "Основное"
 
-#: data/interfaces/modern/config.html:562
+#: data/interfaces/modern/config.html:571
 #: data/interfaces/modern/modern_base.html:517
 msgid "Downloading"
 msgstr "Загрузка"
 
-#: data/interfaces/modern/config.html:568
+#: data/interfaces/modern/config.html:577
 msgid "Searching"
 msgstr "Поиск"
 
-#: data/interfaces/modern/config.html:569
+#: data/interfaces/modern/config.html:578
 msgid "Server and Access"
 msgstr "Сервер и доступ"
 
-#: data/interfaces/modern/config.html:575
+#: data/interfaces/modern/config.html:584
 msgid ""
 "How LazyLibrarian looks: its language, colors, the pages in the menu and how "
 "lists and dates are shown."
@@ -9488,7 +9489,7 @@ msgstr ""
 "Как выглядит LazyLibrarian: язык, цвета, страницы в меню и отображение "
 "списков и дат."
 
-#: data/interfaces/modern/config.html:576
+#: data/interfaces/modern/config.html:585
 msgid ""
 "Where your books are kept and how their folders and files are named. Start "
 "here: set the folder of your eBook library, and of your AudioBook library if "
@@ -9497,7 +9498,7 @@ msgstr ""
 "Где хранятся ваши книги и как называются их папки и файлы. Начните отсюда: "
 "укажите папку библиотеки эл. книг и, если есть, папку библиотеки аудиокниг."
 
-#: data/interfaces/modern/config.html:577
+#: data/interfaces/modern/config.html:586
 msgid ""
 "Where LazyLibrarian gets details about authors and books: titles, series, "
 "covers and descriptions. The defaults work, add an API key only for a source "
@@ -9507,7 +9508,7 @@ msgstr ""
 "обложки и описания. Настройки по умолчанию работают; ключ API добавляйте "
 "только для источника, которым хотите пользоваться."
 
-#: data/interfaces/modern/config.html:578
+#: data/interfaces/modern/config.html:587
 msgid ""
 "Which languages your books are in, how the language of a book is found out "
 "and in which language names and dates are written."
@@ -9515,7 +9516,7 @@ msgstr ""
 "На каких языках ваши книги, как определяется язык книги и на каком языке "
 "пишутся названия и даты."
 
-#: data/interfaces/modern/config.html:579
+#: data/interfaces/modern/config.html:588
 msgid ""
 "How the genres from the info sources are tidied up: renamed, merged or left "
 "out."
@@ -9523,7 +9524,7 @@ msgstr ""
 "Как упорядочиваются жанры из источников информации: переименовываются, "
 "объединяются или отбрасываются."
 
-#: data/interfaces/modern/config.html:580
+#: data/interfaces/modern/config.html:589
 msgid ""
 "The places LazyLibrarian searches for books: indexers (Newznab, Torznab, "
 "often through Prowlarr or Jackett), torrent sites, rss feeds and direct "
@@ -9533,7 +9534,7 @@ msgstr ""
 "Prowlarr или Jackett), торрент-сайты, RSS-ленты и сайты прямой загрузки. "
 "Включите хотя бы один."
 
-#: data/interfaces/modern/config.html:581
+#: data/interfaces/modern/config.html:590
 msgid ""
 "The programs that download what was found: a usenet client for Newznab "
 "results, a torrent client for torrents. Direct download sites need no "
@@ -9542,7 +9543,7 @@ msgstr ""
 "Программы, загружающие найденное: Usenet-клиент для результатов Newznab, "
 "торрент-клиент для торрентов. Сайтам прямой загрузки загрузчик не нужен."
 
-#: data/interfaces/modern/config.html:582
+#: data/interfaces/modern/config.html:591
 msgid ""
 "When LazyLibrarian searches, which books it looks for and how closely a "
 "result must match a book to be downloaded."
@@ -9550,7 +9551,7 @@ msgstr ""
 "Когда LazyLibrarian ищет, какие книги ищет и насколько точно результат "
 "должен совпадать с книгой, чтобы его загрузить."
 
-#: data/interfaces/modern/config.html:583
+#: data/interfaces/modern/config.html:592
 msgid ""
 "What is never downloaded: words you do not want, file types, sizes out of "
 "the limits, and which books are left out of the library."
@@ -9558,7 +9559,7 @@ msgstr ""
 "Что никогда не загружается: нежелательные слова, типы файлов, размеры вне "
 "пределов, а также какие книги не попадают в библиотеку."
 
-#: data/interfaces/modern/config.html:584
+#: data/interfaces/modern/config.html:593
 msgid ""
 "What happens to a download before it goes into the library: conversions of "
 "eBooks and audiobooks, magazine covers and the programs used for them."
@@ -9566,7 +9567,7 @@ msgstr ""
 "Что происходит с загрузкой перед попаданием в библиотеку: преобразование эл. "
 "книг и аудиокниг, обложки журналов и используемые для этого программы."
 
-#: data/interfaces/modern/config.html:585
+#: data/interfaces/modern/config.html:594
 msgid ""
 "A message when a book is found or downloaded: by e-mail, Telegram, Pushover "
 "and many other services through Apprise."
@@ -9574,7 +9575,7 @@ msgstr ""
 "Сообщение, когда книга найдена или загружена: по e-mail, в Telegram, "
 "Pushover и многие другие сервисы через Apprise."
 
-#: data/interfaces/modern/config.html:586
+#: data/interfaces/modern/config.html:595
 msgid ""
 "How LazyLibrarian is reached: its address and port, HTTPS, user accounts, "
 "and what it offers other apps (rss feeds, OPDS for e-readers, the API). Most "
@@ -9584,7 +9585,7 @@ msgstr ""
 "пользователей и что он предоставляет другим приложениям (RSS-ленты, OPDS для "
 "читалок, API). Большинство изменений здесь требуют перезапуска."
 
-#: data/interfaces/modern/config.html:587
+#: data/interfaces/modern/config.html:596
 msgid ""
 "Updates, logs, the upkeep of the cache and the database, and anonymous usage "
 "statistics."
@@ -9592,31 +9593,31 @@ msgstr ""
 "Обновления, журналы, обслуживание кэша и базы данных, а также анонимная "
 "статистика использования."
 
-#: data/interfaces/modern/config.html:660
+#: data/interfaces/modern/config.html:669
 msgid "On this page:"
 msgstr "На этой странице:"
 
-#: data/interfaces/modern/config.html:896
+#: data/interfaces/modern/config.html:905
 msgid "Recommended for books in German"
 msgstr "Рекомендуется для книг на немецком"
 
-#: data/interfaces/modern/config.html:897
+#: data/interfaces/modern/config.html:906
 msgid "Recommended for books in Polish"
 msgstr "Рекомендуется для книг на польском"
 
-#: data/interfaces/modern/config.html:898
+#: data/interfaces/modern/config.html:907
 msgid "Recommended for books in Czech and Slovak"
 msgstr "Рекомендуется для книг на чешском и словацком"
 
-#: data/interfaces/modern/config.html:900
+#: data/interfaces/modern/config.html:909
 msgid "For audiobooks"
 msgstr "Для аудиокниг"
 
-#: data/interfaces/modern/config.html:901
+#: data/interfaces/modern/config.html:910
 msgid "For Japanese light novels"
 msgstr "Для японских ранобэ"
 
-#: data/interfaces/modern/config.html:952
+#: data/interfaces/modern/config.html:961
 msgid ""
 "The categories of each Newznab and Torznab provider show here once its "
 "address is saved. Add one under Newznab or Torznab providers above, save, "
@@ -9626,15 +9627,15 @@ msgstr ""
 "сохранения его адреса. Добавьте провайдера в разделах Newznab или Torznab "
 "выше, сохраните, и LazyLibrarian сам прочитает его категории."
 
-#: data/interfaces/modern/config.html:953
+#: data/interfaces/modern/config.html:962
 msgid "Go to the providers"
 msgstr "Перейти к провайдерам"
 
-#: data/interfaces/modern/config.html:974
+#: data/interfaces/modern/config.html:983
 msgid "Getting started"
 msgstr "Начало работы"
 
-#: data/interfaces/modern/config.html:975
+#: data/interfaces/modern/config.html:984
 msgid ""
 "To find and download books LazyLibrarian needs these three settings, the "
 "rest can stay as it is for now."
@@ -9642,58 +9643,58 @@ msgstr ""
 "Чтобы находить и загружать книги, LazyLibrarian нужны эти три настройки; "
 "остальное пока можно оставить как есть."
 
-#: data/interfaces/modern/config.html:976
+#: data/interfaces/modern/config.html:985
 msgid "the folder of your books"
 msgstr "папка ваших книг"
 
-#: data/interfaces/modern/config.html:976
+#: data/interfaces/modern/config.html:985
 msgid "at least one place to search"
 msgstr "хотя бы одно место для поиска"
 
-#: data/interfaces/modern/config.html:977
+#: data/interfaces/modern/config.html:986
 msgid "a download client"
 msgstr "клиент загрузки"
 
-#: data/interfaces/modern/config.html:977
+#: data/interfaces/modern/config.html:986
 msgid "not needed for direct download sites"
 msgstr "не нужен для сайтов прямой загрузки"
 
-#: data/interfaces/modern/config.html:1084
+#: data/interfaces/modern/config.html:1093
 msgid "Enabled"
 msgstr "Включено"
 
-#: data/interfaces/modern/config.html:1084
+#: data/interfaces/modern/config.html:1093
 msgid "Show or hide details"
 msgstr "Показать или скрыть подробности"
 
-#: data/interfaces/modern/config.html:1085
+#: data/interfaces/modern/config.html:1094
 msgid "Word Lists"
 msgstr "Списки слов"
 
-#: data/interfaces/modern/config.html:1085
+#: data/interfaces/modern/config.html:1094
 msgid "Size Limits"
 msgstr "Ограничения размера"
 
-#: data/interfaces/modern/config.html:1236
+#: data/interfaces/modern/config.html:1245
 msgid "Blocked"
 msgstr "Заблокирован"
 
-#: data/interfaces/modern/config.html:1236
+#: data/interfaces/modern/config.html:1245
 #: data/interfaces/modern/modern_base.html:771
 msgid "Unblock"
 msgstr "Разблокировать"
 
-#: data/interfaces/modern/config.html:1237
+#: data/interfaces/modern/config.html:1246
 msgid "Other blocked sources"
 msgstr "Другие заблокированные источники"
 
-#: data/interfaces/modern/config.html:1237
+#: data/interfaces/modern/config.html:1246
 #: data/interfaces/modern/modern_base.html:771
 #, python-format
 msgid "Blocked for %(time)s"
 msgstr "Заблокирован на %(time)s"
 
-#: data/interfaces/modern/config.html:1238
+#: data/interfaces/modern/config.html:1247
 #: data/interfaces/modern/modern_base.html:773
 #, python-format
 msgid "%(count)s minute"
@@ -9702,7 +9703,7 @@ msgstr[0] "%(count)s минута"
 msgstr[1] "%(count)s минуты"
 msgstr[2] "%(count)s минут"
 
-#: data/interfaces/modern/config.html:1238
+#: data/interfaces/modern/config.html:1247
 #: data/interfaces/modern/modern_base.html:773
 #, python-format
 msgid "%(count)s hour"
@@ -9711,60 +9712,60 @@ msgstr[0] "%(count)s час"
 msgstr[1] "%(count)s часа"
 msgstr[2] "%(count)s часов"
 
-#: data/interfaces/modern/config.html:1601
+#: data/interfaces/modern/config.html:1610
 msgid "Search and Matching"
 msgstr "Поиск и сопоставление"
 
-#: data/interfaces/modern/config.html:1620
+#: data/interfaces/modern/config.html:1629
 msgid "Maintenance"
 msgstr "Обслуживание"
 
-#: data/interfaces/modern/config.html:1624
+#: data/interfaces/modern/config.html:1633
 msgid "Updates"
 msgstr "Обновления"
 
-#: data/interfaces/modern/config.html:1675
+#: data/interfaces/modern/config.html:1684
 #, python-format
 msgid ""
 "The words of each language are filled in by the language buttons in "
 "%(card)s. The lists can also be edited by hand."
 msgstr ""
 
-#: data/interfaces/modern/config.html:1693
+#: data/interfaces/modern/config.html:1702
 msgid "Language Detection"
 msgstr "Определение языка"
 
-#: data/interfaces/modern/config.html:1695
+#: data/interfaces/modern/config.html:1704
 msgid "Magazine Titles"
 msgstr "Названия журналов"
 
-#: data/interfaces/modern/config.html:1696
+#: data/interfaces/modern/config.html:1705
 msgid "Sorting"
 msgstr "Сортировка"
 
-#: data/interfaces/modern/config.html:1738
+#: data/interfaces/modern/config.html:1747
 msgid "Book Databases"
 msgstr "Базы данных книг"
 
-#: data/interfaces/modern/config.html:1740
+#: data/interfaces/modern/config.html:1749
 msgid "National Libraries"
 msgstr "Национальные библиотеки"
 
-#: data/interfaces/modern/config.html:1741
+#: data/interfaces/modern/config.html:1750
 msgid "Audiobooks, Comics and Light Novels"
 msgstr "Аудиокниги, комиксы и ранобэ"
 
-#: data/interfaces/modern/config.html:1783
+#: data/interfaces/modern/config.html:1792
 msgid "Needs user accounts, switch them on under Access Control"
 msgstr ""
 "Нужны учётные записи пользователей, включите их в разделе «Управление "
 "доступом»"
 
-#: data/interfaces/modern/config.html:1818
+#: data/interfaces/modern/config.html:1827
 msgid "Insert at the cursor"
 msgstr "Вставить в позицию курсора"
 
-#: data/interfaces/modern/config.html:1819
+#: data/interfaces/modern/config.html:1828
 msgid ""
 "The buttons under the field insert the details of the book at the cursor; "
 "any other text you type stays as it is."
@@ -9772,87 +9773,87 @@ msgstr ""
 "Кнопки под полем вставляют сведения о книге в позицию курсора; любой другой "
 "введённый текст остаётся как есть."
 
-#: data/interfaces/modern/config.html:1822
+#: data/interfaces/modern/config.html:1831
 msgid "Author, surname first"
 msgstr "Автор, сначала фамилия"
 
-#: data/interfaces/modern/config.html:1823
+#: data/interfaces/modern/config.html:1832
 msgid "Title for sorting"
 msgstr "Название для сортировки"
 
-#: data/interfaces/modern/config.html:1823
+#: data/interfaces/modern/config.html:1832
 msgid "Series (pattern)"
 msgstr "Серия (шаблон)"
 
-#: data/interfaces/modern/config.html:1824
+#: data/interfaces/modern/config.html:1833
 msgid "Series name"
 msgstr "Название серии"
 
-#: data/interfaces/modern/config.html:1824
+#: data/interfaces/modern/config.html:1833
 msgid "Series number"
 msgstr "Номер в серии"
 
-#: data/interfaces/modern/config.html:1824
+#: data/interfaces/modern/config.html:1833
 msgid "Formatted series name"
 msgstr "Форматированное название серии"
 
-#: data/interfaces/modern/config.html:1825
+#: data/interfaces/modern/config.html:1834
 msgid "Formatted series number"
 msgstr "Форматированный номер в серии"
 
-#: data/interfaces/modern/config.html:1825
+#: data/interfaces/modern/config.html:1834
 msgid "Padded series number"
 msgstr "Номер в серии с ведущими нулями"
 
-#: data/interfaces/modern/config.html:1826
+#: data/interfaces/modern/config.html:1835
 msgid "Publication year"
 msgstr "Год публикации"
 
-#: data/interfaces/modern/config.html:1826
+#: data/interfaces/modern/config.html:1835
 msgid "Series year"
 msgstr "Год серии"
 
-#: data/interfaces/modern/config.html:1826
+#: data/interfaces/modern/config.html:1835
 msgid "Abridged"
 msgstr "Сокращённая"
 
-#: data/interfaces/modern/config.html:1827
+#: data/interfaces/modern/config.html:1836
 msgid "Part"
 msgstr "Часть"
 
-#: data/interfaces/modern/config.html:1827
+#: data/interfaces/modern/config.html:1836
 msgid "Number of parts"
 msgstr "Число частей"
 
-#: data/interfaces/modern/config.html:1827
+#: data/interfaces/modern/config.html:1836
 msgid "$ sign"
 msgstr "Знак $"
 
-#: data/interfaces/modern/config.html:1828
+#: data/interfaces/modern/config.html:1837
 msgid "Issue date"
 msgstr "Дата выпуска"
 
-#: data/interfaces/modern/config.html:1828
+#: data/interfaces/modern/config.html:1837
 msgid "Year"
 msgstr "Год"
 
-#: data/interfaces/modern/config.html:1828
+#: data/interfaces/modern/config.html:1837
 msgid "Volume"
 msgstr "Том"
 
-#: data/interfaces/modern/config.html:1829
+#: data/interfaces/modern/config.html:1838
 msgid "Issue number"
 msgstr "Номер выпуска"
 
-#: data/interfaces/modern/config.html:1829
+#: data/interfaces/modern/config.html:1838
 msgid "Month name"
 msgstr "Название месяца"
 
-#: data/interfaces/modern/config.html:1829
+#: data/interfaces/modern/config.html:1838
 msgid "Month number"
 msgstr "Номер месяца"
 
-#: data/interfaces/modern/config.html:1830
+#: data/interfaces/modern/config.html:1839
 msgid "Day"
 msgstr "День"
 
@@ -10201,7 +10202,7 @@ msgstr[0] "Заблокирован %(count)s провайдер"
 msgstr[1] "Заблокировано %(count)s провайдера"
 msgstr[2] "Заблокировано %(count)s провайдеров"
 
-#: data/interfaces/modern/modern_base.html:852
+#: data/interfaces/modern/modern_base.html:846
 #, python-format
 msgid "%(count)s more notification"
 msgid_plural "%(count)s more notifications"
@@ -10209,19 +10210,19 @@ msgstr[0] "Ещё %(count)s уведомление"
 msgstr[1] "Ещё %(count)s уведомления"
 msgstr[2] "Ещё %(count)s уведомлений"
 
-#: data/interfaces/modern/modern_base.html:1006 lazylibrarian/webServe.py:2227
+#: data/interfaces/modern/modern_base.html:1000 lazylibrarian/webServe.py:2227
 msgid "Add series"
 msgstr "Добавить серию"
 
-#: data/interfaces/modern/modern_base.html:1011
+#: data/interfaces/modern/modern_base.html:1005
 msgid "Series ID or link"
 msgstr "ID или ссылка серии"
 
-#: data/interfaces/modern/modern_base.html:1013
+#: data/interfaces/modern/modern_base.html:1007
 msgid "HC12345 / GR12345 / OL12345"
 msgstr "HC12345 / GR12345 / OL12345"
 
-#: data/interfaces/modern/modern_base.html:1014
+#: data/interfaces/modern/modern_base.html:1008
 msgid ""
 "A Hardcover, Goodreads or LibraryThing series ID, or a Goodreads or "
 "LibraryThing series link."

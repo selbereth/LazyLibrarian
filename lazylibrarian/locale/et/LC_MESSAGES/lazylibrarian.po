@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: LazyLibrarian VERSION\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/LazyLibrarian/LazyLibrarian/-/"
 "issues\n"
-"POT-Creation-Date: 2026-11-19 11:05+0000\n"
+"POT-Creation-Date: 2026-11-19 21:22+0000\n"
 "PO-Revision-Date: 2026-11-13 12:55+0000\n"
 "Last-Translator: misko903 <misko903@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lazylibrarian/"
@@ -44,14 +44,14 @@ msgstr ""
 #: data/interfaces/bookstrap/managebooks.html:110
 #: data/interfaces/bookstrap/searchresults.html:15
 #: data/interfaces/bookstrap/series.html:44
-#: data/interfaces/modern/books.html:124 data/interfaces/modern/comics.html:133
+#: data/interfaces/modern/books.html:131 data/interfaces/modern/comics.html:133
 #: data/interfaces/modern/comics.html:178
 #: data/interfaces/modern/editbook.html:67
 #: data/interfaces/modern/issues.html:139
 #: data/interfaces/modern/issues.html:152
 #: data/interfaces/modern/magazines.html:143
 #: data/interfaces/modern/magazines.html:188
-#: data/interfaces/modern/modern_base.html:1028
+#: data/interfaces/modern/modern_base.html:1022
 msgid "Search"
 msgstr "Otsi"
 
@@ -61,7 +61,7 @@ msgstr "Otsi"
 #: data/interfaces/bookstrap/comics.html:13
 #: data/interfaces/bookstrap/issues.html:11
 #: data/interfaces/bookstrap/magazines.html:13
-#: data/interfaces/modern/books.html:210 data/interfaces/modern/comics.html:134
+#: data/interfaces/modern/books.html:217 data/interfaces/modern/comics.html:134
 #: data/interfaces/modern/issues.html:140
 #: data/interfaces/modern/magazines.html:144
 msgid "Run Post-Processor"
@@ -116,7 +116,7 @@ msgstr "Kõik või ainult minu omad"
 #: data/interfaces/bookstrap/books.html:30
 #: data/interfaces/bookstrap/editauthor.html:54
 #: data/interfaces/bookstrap/editauthor.html:56
-#: data/interfaces/modern/books.html:217
+#: data/interfaces/modern/books.html:224
 msgid "Primary Author, or Contributor"
 msgstr "Peaautor või kaasautor"
 
@@ -125,8 +125,8 @@ msgstr "Peaautor või kaasautor"
 #: data/interfaces/bookstrap/config.html:4027
 #: data/interfaces/modern/author.html:217
 #: data/interfaces/modern/book_detail.html:83
-#: data/interfaces/modern/books.html:128
-#: data/interfaces/modern/config.html:1823 lazylibrarian/setupwizard.py:597
+#: data/interfaces/modern/books.html:135
+#: data/interfaces/modern/config.html:1832 lazylibrarian/setupwizard.py:597
 msgid "Language"
 msgstr "Keel"
 
@@ -151,8 +151,8 @@ msgstr "Keel"
 #: data/interfaces/bookstrap/series.html:75
 #: data/interfaces/bookstrap/series.html:251
 #: data/interfaces/modern/author.html:222
-#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:133
-#: data/interfaces/modern/books.html:306 data/interfaces/modern/issues.html:116
+#: data/interfaces/modern/author.html:379 data/interfaces/modern/books.html:140
+#: data/interfaces/modern/books.html:316 data/interfaces/modern/issues.html:116
 #: data/interfaces/modern/manualsearch.html:71
 #: data/interfaces/modern/members.html:132
 #: data/interfaces/modern/series.html:82 lazylibrarian/i18n.py:401
@@ -165,7 +165,7 @@ msgstr "Kõik"
 #: data/interfaces/bookstrap/comics.html:52
 #: data/interfaces/bookstrap/issues.html:35
 #: data/interfaces/bookstrap/magazines.html:55
-#: data/interfaces/modern/books.html:304 data/interfaces/modern/comics.html:153
+#: data/interfaces/modern/books.html:314 data/interfaces/modern/comics.html:153
 #: data/interfaces/modern/issues.html:167
 #: data/interfaces/modern/magazines.html:164
 msgid "Libraryscan in progress ..."
@@ -347,8 +347,8 @@ msgstr "Näita:"
 #: data/interfaces/bookstrap/searchresults.html:48
 #: data/interfaces/bookstrap/series.html:91
 #: data/interfaces/bookstrap/series.html:110
-#: data/interfaces/modern/books.html:158 data/interfaces/modern/books.html:309
-#: data/interfaces/modern/config.html:1822
+#: data/interfaces/modern/books.html:165 data/interfaces/modern/books.html:319
+#: data/interfaces/modern/config.html:1831
 #: data/interfaces/modern/editauthor.html:80
 #: data/interfaces/modern/history.html:96
 #: data/interfaces/modern/managebooks.html:76
@@ -382,11 +382,11 @@ msgstr "Autor"
 #: data/interfaces/bookstrap/members.html:92
 #: data/interfaces/bookstrap/members.html:108
 #: data/interfaces/bookstrap/searchresults.html:49
-#: data/interfaces/modern/author.html:246 data/interfaces/modern/books.html:159
-#: data/interfaces/modern/books.html:309
+#: data/interfaces/modern/author.html:246 data/interfaces/modern/books.html:166
+#: data/interfaces/modern/books.html:319
 #: data/interfaces/modern/comicresults.html:55
 #: data/interfaces/modern/comics.html:78
-#: data/interfaces/modern/config.html:1822
+#: data/interfaces/modern/config.html:1831
 #: data/interfaces/modern/editissue.html:48
 #: data/interfaces/modern/editmag.html:43
 #: data/interfaces/modern/history.html:58
@@ -415,7 +415,7 @@ msgstr "Pealkiri"
 #: data/interfaces/bookstrap/series.html:92
 #: data/interfaces/modern/author.html:153
 #: data/interfaces/modern/author_detail.html:139
-#: data/interfaces/modern/books.html:309
+#: data/interfaces/modern/books.html:319
 #: data/interfaces/modern/editbook.html:138
 #: data/interfaces/modern/editseries.html:49
 #: data/interfaces/modern/members.html:81
@@ -437,6 +437,7 @@ msgstr "Sari"
 #: data/interfaces/bookstrap/managebooks.html:129
 #: data/interfaces/bookstrap/managebooks.html:567
 #: data/interfaces/bookstrap/searchresults.html:51
+#: data/interfaces/modern/author.html:375 data/interfaces/modern/books.html:316
 #: data/interfaces/modern/searchresults.html:143
 #: data/interfaces/modern/searchresults.html:247
 msgid "Rating"
@@ -453,7 +454,7 @@ msgstr "Hinnang"
 #: data/interfaces/bookstrap/managebooks.html:106
 #: data/interfaces/bookstrap/managebooks.html:130
 #: data/interfaces/bookstrap/searchresults.html:50
-#: data/interfaces/modern/author.html:245 data/interfaces/modern/books.html:161
+#: data/interfaces/modern/author.html:245 data/interfaces/modern/books.html:168
 #: data/interfaces/modern/managebooks.html:78
 #: data/interfaces/modern/searchresults.html:142
 #: data/interfaces/modern/searchresults.html:247
@@ -478,7 +479,7 @@ msgstr "Ilmunud"
 #: data/interfaces/bookstrap/magazines.html:113
 #: data/interfaces/modern/author.html:247
 #: data/interfaces/modern/book_detail.html:92
-#: data/interfaces/modern/books.html:160 data/interfaces/modern/comics.html:80
+#: data/interfaces/modern/books.html:167 data/interfaces/modern/comics.html:80
 #: data/interfaces/modern/index.html:94 data/interfaces/modern/issues.html:224
 #: data/interfaces/modern/magazines.html:87
 msgid "Added"
@@ -507,7 +508,7 @@ msgstr "Lisatud"
 #: data/interfaces/bookstrap/series.html:113
 #: data/interfaces/modern/author.html:143
 #: data/interfaces/modern/author_detail.html:129
-#: data/interfaces/modern/books.html:147 data/interfaces/modern/books.html:183
+#: data/interfaces/modern/books.html:154 data/interfaces/modern/books.html:190
 #: data/interfaces/modern/managebooks.html:65
 #: data/interfaces/modern/manageissues.html:52
 #: data/interfaces/modern/series.html:107
@@ -528,7 +529,7 @@ msgstr "Loetletud:"
 #: data/interfaces/bookstrap/magazines.html:181
 #: data/interfaces/bookstrap/members.html:151
 #: data/interfaces/bookstrap/members.html:167
-#: data/interfaces/modern/author.html:319
+#: data/interfaces/modern/author.html:322
 #: data/interfaces/modern/issues.html:185
 #: data/interfaces/modern/members.html:191
 msgid "Send"
@@ -540,7 +541,7 @@ msgstr "Saada"
 #: data/interfaces/bookstrap/managebooks.html:589
 #: data/interfaces/bookstrap/members.html:198
 #: data/interfaces/bookstrap/searchresults.html:238
-#: data/interfaces/modern/author.html:334 data/interfaces/modern/books.html:277
+#: data/interfaces/modern/author.html:337 data/interfaces/modern/books.html:287
 #: data/interfaces/modern/managebooks.html:190
 #: data/interfaces/modern/members.html:208
 #: data/interfaces/modern/searchresults.html:246
@@ -596,7 +597,7 @@ msgstr[1] "Kas soovite %(count)s valitud audioraamatut jäädavalt kustutada?"
 #: data/interfaces/bookstrap/issues.html:207
 #: data/interfaces/bookstrap/magazines.html:271
 #: data/interfaces/bookstrap/users.html:276
-#: data/interfaces/modern/author.html:345
+#: data/interfaces/modern/author.html:348
 #: data/interfaces/modern/author_detail.html:341
 #: data/interfaces/modern/editseries.html:96
 #: data/interfaces/modern/modern_base.html:640
@@ -620,7 +621,7 @@ msgstr "Jah"
 #: data/interfaces/bookstrap/issues.html:211
 #: data/interfaces/bookstrap/magazines.html:275
 #: data/interfaces/bookstrap/users.html:280
-#: data/interfaces/modern/author.html:344
+#: data/interfaces/modern/author.html:347
 #: data/interfaces/modern/author_detail.html:340
 #: data/interfaces/modern/editauthor.html:241
 #: data/interfaces/modern/editseries.html:95
@@ -721,7 +722,7 @@ msgstr "Märgi raamatud lõpetatuks"
 #: data/interfaces/bookstrap/searchresults.html:307
 #: data/interfaces/bookstrap/series.html:331
 #: data/interfaces/modern/config.html:397
-#: data/interfaces/modern/config.html:1236
+#: data/interfaces/modern/config.html:1245
 #: data/interfaces/modern/editmag.html:103
 #: data/interfaces/modern/modern_base.html:771
 #: data/interfaces/modern/searchresults.html:226
@@ -850,8 +851,8 @@ msgstr "Tekkis viga:"
 #: data/interfaces/modern/managebooks.html:209
 #: data/interfaces/modern/modern_base.html:514
 #: data/interfaces/modern/modern_base.html:628
-#: data/interfaces/modern/modern_base.html:851
-#: data/interfaces/modern/modern_base.html:1007
+#: data/interfaces/modern/modern_base.html:845
+#: data/interfaces/modern/modern_base.html:1001
 #: data/interfaces/modern/profile.html:126
 #: data/interfaces/modern/profile.html:130
 #: data/interfaces/modern/response.html:18
@@ -1222,7 +1223,7 @@ msgstr "Audio vahele jäetud"
 #: data/interfaces/bookstrap/managebooks.html:165
 #: data/interfaces/bookstrap/members.html:80
 #: data/interfaces/bookstrap/series.html:130
-#: data/interfaces/modern/books.html:189
+#: data/interfaces/modern/books.html:196
 #: data/interfaces/modern/managebooks.html:41
 msgid "Unread"
 msgstr "Lugemata"
@@ -1233,7 +1234,7 @@ msgstr "Lugemata"
 #: data/interfaces/bookstrap/managebooks.html:166
 #: data/interfaces/bookstrap/members.html:81
 #: data/interfaces/bookstrap/series.html:131
-#: data/interfaces/modern/books.html:190
+#: data/interfaces/modern/books.html:197
 #: data/interfaces/modern/managebooks.html:35
 #: data/interfaces/modern/managebooks.html:41
 msgid "Read"
@@ -1245,7 +1246,7 @@ msgstr "Loetud"
 #: data/interfaces/bookstrap/managebooks.html:167
 #: data/interfaces/bookstrap/members.html:82
 #: data/interfaces/bookstrap/series.html:132
-#: data/interfaces/modern/books.html:191
+#: data/interfaces/modern/books.html:198
 #: data/interfaces/modern/managebooks.html:35
 #: data/interfaces/modern/managebooks.html:41
 msgid "To Read"
@@ -1257,7 +1258,7 @@ msgstr "Loetavate nimekirjas"
 #: data/interfaces/bookstrap/managebooks.html:168
 #: data/interfaces/bookstrap/members.html:83
 #: data/interfaces/bookstrap/series.html:133
-#: data/interfaces/modern/books.html:192
+#: data/interfaces/modern/books.html:199
 #: data/interfaces/modern/managebooks.html:35
 #: data/interfaces/modern/managebooks.html:41
 msgid "Reading"
@@ -1269,7 +1270,7 @@ msgstr "Loen"
 #: data/interfaces/bookstrap/managebooks.html:169
 #: data/interfaces/bookstrap/members.html:84
 #: data/interfaces/bookstrap/series.html:134
-#: data/interfaces/modern/books.html:193
+#: data/interfaces/modern/books.html:200
 #: data/interfaces/modern/managebooks.html:35
 #: data/interfaces/modern/managebooks.html:41
 msgid "Abandoned"
@@ -1278,7 +1279,7 @@ msgstr "Pooleli jäetud"
 #: data/interfaces/bookstrap/author.html:352
 #: data/interfaces/bookstrap/author_detail.html:78
 #: data/interfaces/bookstrap/editauthor.html:264
-#: data/interfaces/modern/author.html:342
+#: data/interfaces/modern/author.html:345
 #: data/interfaces/modern/author_detail.html:338
 msgid "Are you sure you want to permanently delete the author?"
 msgstr "Kas soovite autori jäädavalt kustutada?"
@@ -1290,7 +1291,7 @@ msgstr "Kas soovite autori jäädavalt kustutada?"
 #: data/interfaces/bookstrap/books.html:216
 #: data/interfaces/bookstrap/books.html:225
 #: data/interfaces/bookstrap/books.html:232
-#: data/interfaces/modern/books.html:261 data/interfaces/modern/books.html:268
+#: data/interfaces/modern/books.html:271 data/interfaces/modern/books.html:278
 msgid "Request"
 msgstr "Taotle"
 
@@ -1624,7 +1625,7 @@ msgid "Detailed"
 msgstr "Üksikasjalik"
 
 #: data/interfaces/bookstrap/base.html:231
-#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:307
+#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:317
 #: data/interfaces/modern/comics.html:94 data/interfaces/modern/index.html:108
 #: data/interfaces/modern/issues.html:102
 #: data/interfaces/modern/magazines.html:100
@@ -1639,7 +1640,7 @@ msgid "Grid"
 msgstr "Ruudustik"
 
 #: data/interfaces/bookstrap/base.html:232
-#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:307
+#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:317
 #: data/interfaces/modern/comics.html:97 data/interfaces/modern/index.html:111
 #: data/interfaces/modern/issues.html:105
 #: data/interfaces/modern/magazines.html:103
@@ -1670,7 +1671,7 @@ msgstr "Autorid"
 #: data/interfaces/bookstrap/config.html:135
 #: data/interfaces/bookstrap/config.html:150
 #: data/interfaces/bookstrap/config.html:226
-#: data/interfaces/modern/config.html:1087
+#: data/interfaces/modern/config.html:1096
 #: data/interfaces/modern/modern_base.html:16 lazylibrarian/setupwizard.py:86
 #: lazylibrarian/webServe.py:3769
 msgid "eBooks"
@@ -1684,7 +1685,7 @@ msgstr "Audio"
 #: data/interfaces/bookstrap/config.html:136
 #: data/interfaces/bookstrap/config.html:151
 #: data/interfaces/bookstrap/config.html:226
-#: data/interfaces/modern/config.html:1087
+#: data/interfaces/modern/config.html:1096
 #: data/interfaces/modern/modern_base.html:20 lazylibrarian/setupwizard.py:86
 #: lazylibrarian/webServe.py:3746
 msgid "AudioBooks"
@@ -1698,7 +1699,7 @@ msgstr "Ajakirjad"
 #: data/interfaces/bookstrap/config.html:136
 #: data/interfaces/bookstrap/config.html:152
 #: data/interfaces/bookstrap/config.html:2934
-#: data/interfaces/modern/config.html:1088
+#: data/interfaces/modern/config.html:1097
 #: data/interfaces/modern/modern_base.html:22 lazylibrarian/setupwizard.py:86
 #: lazylibrarian/webServe.py:6949
 msgid "Magazines"
@@ -1708,7 +1709,7 @@ msgstr "Ajakirjad"
 #: data/interfaces/bookstrap/config.html:137
 #: data/interfaces/bookstrap/config.html:153
 #: data/interfaces/bookstrap/config.html:2957
-#: data/interfaces/modern/config.html:1088
+#: data/interfaces/modern/config.html:1097
 #: data/interfaces/modern/modern_base.html:24 lazylibrarian/setupwizard.py:87
 #: lazylibrarian/webServe.py:6239 lazylibrarian/webServe.py:6600
 msgid "Comics"
@@ -1935,10 +1936,10 @@ msgid "Translate LazyLibrarian"
 msgstr "Tõlgi LazyLibrarian"
 
 #: data/interfaces/bookstrap/base.html:654
-#: data/interfaces/modern/author.html:371
+#: data/interfaces/modern/author.html:374
 #: data/interfaces/modern/author_detail.html:361
 #: data/interfaces/modern/book_detail.html:280
-#: data/interfaces/modern/books.html:306 data/interfaces/modern/comics.html:225
+#: data/interfaces/modern/books.html:316 data/interfaces/modern/comics.html:225
 #: data/interfaces/modern/dlresult.html:48
 #: data/interfaces/modern/editauthor.html:241
 #: data/interfaces/modern/editbook.html:245
@@ -1952,8 +1953,8 @@ msgstr "Tõlgi LazyLibrarian"
 #: data/interfaces/modern/managebooks.html:231
 #: data/interfaces/modern/manageissues.html:128
 #: data/interfaces/modern/members.html:226
-#: data/interfaces/modern/modern_base.html:837
-#: data/interfaces/modern/modern_base.html:851
+#: data/interfaces/modern/modern_base.html:831
+#: data/interfaces/modern/modern_base.html:845
 #: data/interfaces/modern/profile.html:146
 #: data/interfaces/modern/register.html:53
 #: data/interfaces/modern/searchresults.html:245
@@ -2123,7 +2124,7 @@ msgid "Snatched"
 msgstr "Haaratud"
 
 #: data/interfaces/bookstrap/books.html:310
-#: data/interfaces/modern/books.html:315
+#: data/interfaces/modern/books.html:325
 #, python-format
 msgid "Are you sure you want to permanently delete the selected book?"
 msgid_plural ""
@@ -2157,7 +2158,7 @@ msgstr "Valitud numbrid:"
 #: data/interfaces/bookstrap/issues.html:52
 #: data/interfaces/bookstrap/issues.html:72
 #: data/interfaces/bookstrap/manageissues.html:32
-#: data/interfaces/modern/config.html:1830
+#: data/interfaces/modern/config.html:1839
 #: data/interfaces/modern/editissue.html:44
 #: data/interfaces/modern/manageissues.html:70
 #: data/interfaces/modern/manageissues.html:128
@@ -2172,7 +2173,7 @@ msgstr "Number"
 #: data/interfaces/bookstrap/issues.html:74
 #: data/interfaces/bookstrap/magazines.html:92
 #: data/interfaces/bookstrap/magazines.html:116
-#: data/interfaces/modern/author.html:370 data/interfaces/modern/books.html:303
+#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:313
 #: data/interfaces/modern/comics.html:224 data/interfaces/modern/index.html:234
 #: data/interfaces/modern/issues.html:224
 #: data/interfaces/modern/magazines.html:234
@@ -2189,8 +2190,8 @@ msgstr "Vali"
 #: data/interfaces/bookstrap/magazines.html:178
 #: data/interfaces/bookstrap/members.html:149
 #: data/interfaces/bookstrap/members.html:165
-#: data/interfaces/modern/author.html:316
-#: data/interfaces/modern/config.html:1455
+#: data/interfaces/modern/author.html:319
+#: data/interfaces/modern/config.html:1464
 #: data/interfaces/modern/issues.html:183
 #: data/interfaces/modern/members.html:188 lazylibrarian/i18n.py:402
 msgid "Open"
@@ -2227,7 +2228,7 @@ msgstr "Vaste"
 #: data/interfaces/bookstrap/comicresults.html:20
 #: data/interfaces/modern/book_detail.html:85
 #: data/interfaces/modern/comicresults.html:56
-#: data/interfaces/modern/config.html:1830
+#: data/interfaces/modern/config.html:1839
 msgid "Publisher"
 msgstr "Kirjastaja"
 
@@ -3429,7 +3430,7 @@ msgstr "Bearer-tõend"
 #: data/interfaces/bookstrap/config.html:3683
 #: data/interfaces/bookstrap/profile.html:64
 #: data/interfaces/bookstrap/users.html:96
-#: data/interfaces/modern/config.html:1459
+#: data/interfaces/modern/config.html:1468
 #: data/interfaces/modern/profile.html:82 data/interfaces/modern/users.html:166
 #: lazylibrarian/notifiers/telegram.py:72
 msgid "Test"
@@ -7115,7 +7116,7 @@ msgid "Enable:"
 msgstr "Luba:"
 
 #: data/interfaces/bookstrap/config.html:4581
-#: data/interfaces/modern/config.html:974
+#: data/interfaces/modern/config.html:983
 msgid "Hide"
 msgstr "Peida"
 
@@ -7902,7 +7903,7 @@ msgstr "Tüüp"
 #: data/interfaces/bookstrap/manageissues.html:33
 #: data/interfaces/bookstrap/manageissues.html:46
 #: data/interfaces/bookstrap/manualsearch.html:20
-#: data/interfaces/modern/config.html:1084
+#: data/interfaces/modern/config.html:1093
 #: data/interfaces/modern/history.html:59
 #: data/interfaces/modern/manageissues.html:71
 #: data/interfaces/modern/manualsearch.html:67
@@ -7974,13 +7975,13 @@ msgstr "Peaautor või kõik kaasautorid"
 #: data/interfaces/bookstrap/index.html:39
 #: data/interfaces/bookstrap/searchresults.html:17
 #: data/interfaces/bookstrap/series.html:46
-#: data/interfaces/modern/modern_base.html:1018
+#: data/interfaces/modern/modern_base.html:1012
 #: data/interfaces/modern/searchresults.html:123
 msgid "Title / Author / ISBN"
 msgstr "Pealkiri / autor / ISBN"
 
 #: data/interfaces/bookstrap/index.html:41
-#: data/interfaces/modern/modern_base.html:1016
+#: data/interfaces/modern/modern_base.html:1010
 msgid "Search for author/book"
 msgstr "Otsi autorit/raamatut"
 
@@ -8335,7 +8336,7 @@ msgid "HardCover Sync"
 msgstr "HardCoveri sünkroonimine"
 
 #: data/interfaces/bookstrap/managebooks.html:41
-#: data/interfaces/modern/config.html:567
+#: data/interfaces/modern/config.html:576
 #: data/interfaces/modern/members.html:120
 msgid "Library"
 msgstr "Raamatukogu"
@@ -8522,7 +8523,7 @@ msgstr "Märgi valitud"
 
 #: data/interfaces/bookstrap/members.html:51
 #: data/interfaces/bookstrap/members.html:61
-#: data/interfaces/modern/author.html:372
+#: data/interfaces/modern/author.html:375
 #: data/interfaces/modern/book_detail.html:61
 #: data/interfaces/modern/history.html:177
 #: data/interfaces/modern/managebooks.html:105
@@ -8533,7 +8534,7 @@ msgstr "E-raamat"
 
 #: data/interfaces/bookstrap/members.html:51
 #: data/interfaces/bookstrap/members.html:67
-#: data/interfaces/modern/author.html:372
+#: data/interfaces/modern/author.html:375
 #: data/interfaces/modern/book_detail.html:61
 #: data/interfaces/modern/book_detail.html:135
 #: data/interfaces/modern/history.html:177
@@ -8683,9 +8684,9 @@ msgstr "Hinnangute arv"
 #: data/interfaces/modern/comicresults.html:76
 #: data/interfaces/modern/comics.html:124
 #: data/interfaces/modern/magazines.html:133
-#: data/interfaces/modern/modern_base.html:997
-#: data/interfaces/modern/modern_base.html:1006
-#: data/interfaces/modern/modern_base.html:1026
+#: data/interfaces/modern/modern_base.html:991
+#: data/interfaces/modern/modern_base.html:1000
+#: data/interfaces/modern/modern_base.html:1020
 msgid "Add"
 msgstr "Lisa"
 
@@ -9003,7 +9004,7 @@ msgstr "Jälgi"
 #: data/interfaces/modern/author.html:164
 #: data/interfaces/modern/author_detail.html:150
 #: data/interfaces/modern/book_detail.html:169
-#: data/interfaces/modern/books.html:206 data/interfaces/modern/comics.html:128
+#: data/interfaces/modern/books.html:213 data/interfaces/modern/comics.html:128
 #: data/interfaces/modern/history.html:68 data/interfaces/modern/index.html:140
 #: data/interfaces/modern/issues.html:133 data/interfaces/modern/logs.html:69
 #: data/interfaces/modern/magazines.html:137
@@ -9055,7 +9056,7 @@ msgstr "Filtreeri raamatuid"
 msgid "Switch to"
 msgstr "Vaheta teemat"
 
-#: data/interfaces/modern/author.html:244 data/interfaces/modern/books.html:157
+#: data/interfaces/modern/author.html:244 data/interfaces/modern/books.html:164
 #: data/interfaces/modern/comicresults.html:53
 #: data/interfaces/modern/comics.html:77 data/interfaces/modern/history.html:55
 #: data/interfaces/modern/index.html:92 data/interfaces/modern/issues.html:87
@@ -9068,22 +9069,22 @@ msgstr "Vaheta teemat"
 msgid "Sort"
 msgstr "Sordi"
 
-#: data/interfaces/modern/author.html:325 data/interfaces/modern/books.html:259
+#: data/interfaces/modern/author.html:328 data/interfaces/modern/books.html:269
 #: data/interfaces/modern/members.html:202
 msgid "Search now"
 msgstr "Otsi kohe"
 
-#: data/interfaces/modern/author.html:370
+#: data/interfaces/modern/author.html:373
 #: data/interfaces/modern/book_detail.html:279
 msgid "Show more"
 msgstr "Näita rohkem"
 
-#: data/interfaces/modern/author.html:370
+#: data/interfaces/modern/author.html:373
 #: data/interfaces/modern/book_detail.html:279
 msgid "Show less"
 msgstr "Näita vähem"
 
-#: data/interfaces/modern/author.html:370 data/interfaces/modern/books.html:303
+#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:313
 #: data/interfaces/modern/comics.html:224
 #: data/interfaces/modern/editauthor.html:241
 #: data/interfaces/modern/history.html:172
@@ -9098,7 +9099,7 @@ msgstr "Näita vähem"
 msgid "Done"
 msgstr "Valmis"
 
-#: data/interfaces/modern/author.html:370 data/interfaces/modern/books.html:303
+#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:313
 #: data/interfaces/modern/comics.html:224
 #: data/interfaces/modern/history.html:171
 #: data/interfaces/modern/index.html:234 data/interfaces/modern/issues.html:224
@@ -9110,21 +9111,21 @@ msgstr "Valmis"
 msgid "That is all"
 msgstr "Rohkem pole"
 
-#: data/interfaces/modern/author.html:371
+#: data/interfaces/modern/author.html:374
 #: data/interfaces/modern/book_detail.html:279
-#: data/interfaces/modern/books.html:305 data/interfaces/modern/comics.html:226
+#: data/interfaces/modern/books.html:315 data/interfaces/modern/comics.html:226
 #: data/interfaces/modern/magazines.html:236
 #: data/interfaces/modern/members.html:226
 msgid "Searching..."
 msgstr "Otsimine ..."
 
-#: data/interfaces/modern/author.html:371 data/interfaces/modern/books.html:305
+#: data/interfaces/modern/author.html:374 data/interfaces/modern/books.html:315
 #: data/interfaces/modern/managebooks.html:231
 #: data/interfaces/modern/members.html:225
 msgid "Select at least one book first"
 msgstr "Valige esmalt vähemalt üks raamat"
 
-#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:165
+#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:172
 #: data/interfaces/modern/comics.html:86 data/interfaces/modern/index.html:100
 #: data/interfaces/modern/issues.html:94
 #: data/interfaces/modern/magazines.html:92
@@ -9134,9 +9135,9 @@ msgstr "Valige esmalt vähemalt üks raamat"
 msgid "View"
 msgstr "Vaade"
 
-#: data/interfaces/modern/author.html:373 data/interfaces/modern/books.html:307
+#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:317
 #: data/interfaces/modern/comics.html:91
-#: data/interfaces/modern/config.html:1743
+#: data/interfaces/modern/config.html:1752
 #: data/interfaces/modern/issues.html:99
 #: data/interfaces/modern/magazines.html:97
 #: data/interfaces/modern/managebooks.html:229
@@ -9145,7 +9146,7 @@ msgstr "Vaade"
 msgid "Covers"
 msgstr "Kaanepildid"
 
-#: data/interfaces/modern/author.html:374 data/interfaces/modern/books.html:312
+#: data/interfaces/modern/author.html:377 data/interfaces/modern/books.html:322
 #: data/interfaces/modern/comics.html:227 data/interfaces/modern/index.html:237
 #: data/interfaces/modern/issues.html:227
 #: data/interfaces/modern/magazines.html:237
@@ -9160,7 +9161,7 @@ msgid_plural "%(count)s selected"
 msgstr[0] "%(count)s valitud"
 msgstr[1] "%(count)s valitud"
 
-#: data/interfaces/modern/author.html:375 data/interfaces/modern/books.html:314
+#: data/interfaces/modern/author.html:378 data/interfaces/modern/books.html:324
 #: data/interfaces/modern/managebooks.html:237
 #: data/interfaces/modern/members.html:228
 #, python-format
@@ -9169,7 +9170,7 @@ msgid_plural "%(count)s books"
 msgstr[0] "%(count)s raamat"
 msgstr[1] "%(count)s raamatut"
 
-#: data/interfaces/modern/author.html:376 data/interfaces/modern/books.html:313
+#: data/interfaces/modern/author.html:379 data/interfaces/modern/books.html:323
 #, fuzzy, python-format
 #| msgid "%(count)s line"
 #| msgid_plural "%(count)s lines"
@@ -9242,55 +9243,55 @@ msgstr ""
 msgid "Found, but not downloaded"
 msgstr "Leitud, kuid alla laadimata"
 
-#: data/interfaces/modern/books.html:196 data/interfaces/modern/comics.html:112
+#: data/interfaces/modern/books.html:203 data/interfaces/modern/comics.html:112
 #: data/interfaces/modern/index.html:125 data/interfaces/modern/issues.html:125
 #: data/interfaces/modern/magazines.html:121
 #, fuzzy
 msgid "Remove from library"
 msgstr "Ava raamatukogu uuesti"
 
-#: data/interfaces/modern/books.html:197 data/interfaces/modern/comics.html:114
+#: data/interfaces/modern/books.html:204 data/interfaces/modern/comics.html:114
 #: data/interfaces/modern/index.html:127 data/interfaces/modern/issues.html:127
 #: data/interfaces/modern/magazines.html:123
 #, fuzzy
 msgid "Delete from disk"
 msgstr "Kustuta koomiks"
 
-#: data/interfaces/modern/books.html:209
+#: data/interfaces/modern/books.html:216
 msgid "Search wanted"
 msgstr "Otsi soovituid"
 
-#: data/interfaces/modern/books.html:211
+#: data/interfaces/modern/books.html:218
 #, fuzzy
 msgid "Scan library folder"
 msgstr "E-raamatute raamatukogu kaust"
 
-#: data/interfaces/modern/books.html:266
+#: data/interfaces/modern/books.html:276
 #: data/interfaces/modern/members.html:197
 msgid "Want"
 msgstr "Soovi"
 
-#: data/interfaces/modern/books.html:308
+#: data/interfaces/modern/books.html:318
 msgid "Search in:"
 msgstr "Otsi kohast:"
 
-#: data/interfaces/modern/books.html:308
+#: data/interfaces/modern/books.html:318
 msgid "Title, author and series"
 msgstr "Pealkiri, autor ja sari"
 
-#: data/interfaces/modern/books.html:310
+#: data/interfaces/modern/books.html:320
 msgid "Title, author, series"
 msgstr "Pealkiri, autor, sari"
 
-#: data/interfaces/modern/books.html:310
+#: data/interfaces/modern/books.html:320
 msgid "Search titles"
 msgstr "Otsi pealkirju"
 
-#: data/interfaces/modern/books.html:311
+#: data/interfaces/modern/books.html:321
 msgid "Search authors"
 msgstr "Otsi autoreid"
 
-#: data/interfaces/modern/books.html:311
+#: data/interfaces/modern/books.html:321
 msgid "Search series"
 msgstr "Otsi sarju"
 
@@ -9353,8 +9354,8 @@ msgstr[0] "%(count)s koomiks"
 msgstr[1] "%(count)s koomiksit"
 
 #: data/interfaces/modern/config.html:333
-#: data/interfaces/modern/config.html:563
-#: data/interfaces/modern/config.html:571
+#: data/interfaces/modern/config.html:572
+#: data/interfaces/modern/config.html:580
 msgid "System"
 msgstr "Süsteem"
 
@@ -9364,7 +9365,7 @@ msgstr "Otsi seadeid"
 
 #: data/interfaces/modern/config.html:344
 #: data/interfaces/modern/config.html:354
-#: data/interfaces/modern/config.html:640
+#: data/interfaces/modern/config.html:649
 msgid "Settings sections"
 msgstr "Seadete jaotised"
 
@@ -9413,24 +9414,24 @@ msgstr "Seadeid ei leitud"
 msgid "Info Sources"
 msgstr "Teabeallikad"
 
-#: data/interfaces/modern/config.html:561
+#: data/interfaces/modern/config.html:570
 msgid "Basics"
 msgstr "Põhiseaded"
 
-#: data/interfaces/modern/config.html:562
+#: data/interfaces/modern/config.html:571
 #: data/interfaces/modern/modern_base.html:517
 msgid "Downloading"
 msgstr "Allalaadimine"
 
-#: data/interfaces/modern/config.html:568
+#: data/interfaces/modern/config.html:577
 msgid "Searching"
 msgstr "Otsimine"
 
-#: data/interfaces/modern/config.html:569
+#: data/interfaces/modern/config.html:578
 msgid "Server and Access"
 msgstr "Server ja juurdepääs"
 
-#: data/interfaces/modern/config.html:575
+#: data/interfaces/modern/config.html:584
 msgid ""
 "How LazyLibrarian looks: its language, colors, the pages in the menu and how "
 "lists and dates are shown."
@@ -9438,7 +9439,7 @@ msgstr ""
 "LazyLibrariani välimus: keel, värvid, menüü lehed ning loendite ja "
 "kuupäevade kuvamine."
 
-#: data/interfaces/modern/config.html:576
+#: data/interfaces/modern/config.html:585
 msgid ""
 "Where your books are kept and how their folders and files are named. Start "
 "here: set the folder of your eBook library, and of your AudioBook library if "
@@ -9448,7 +9449,7 @@ msgstr ""
 "Alustage siit: määrake oma e-raamatute raamatukogu kaust ja audioraamatute "
 "raamatukogu kaust, kui see teil on."
 
-#: data/interfaces/modern/config.html:577
+#: data/interfaces/modern/config.html:586
 msgid ""
 "Where LazyLibrarian gets details about authors and books: titles, series, "
 "covers and descriptions. The defaults work, add an API key only for a source "
@@ -9458,7 +9459,7 @@ msgstr ""
 "sarjad, kaanepildid ja kirjeldused. Vaikeseaded toimivad, lisage API-võti "
 "ainult allikale, mida soovite kasutada."
 
-#: data/interfaces/modern/config.html:578
+#: data/interfaces/modern/config.html:587
 msgid ""
 "Which languages your books are in, how the language of a book is found out "
 "and in which language names and dates are written."
@@ -9466,7 +9467,7 @@ msgstr ""
 "Millistes keeltes on teie raamatud, kuidas raamatu keel tuvastatakse ja mis "
 "keeles nimed ja kuupäevad kirjutatakse."
 
-#: data/interfaces/modern/config.html:579
+#: data/interfaces/modern/config.html:588
 msgid ""
 "How the genres from the info sources are tidied up: renamed, merged or left "
 "out."
@@ -9474,7 +9475,7 @@ msgstr ""
 "Kuidas teabeallikatest saadud žanreid korrastatakse: ümber nimetatakse, "
 "liidetakse või välja jäetakse."
 
-#: data/interfaces/modern/config.html:580
+#: data/interfaces/modern/config.html:589
 msgid ""
 "The places LazyLibrarian searches for books: indexers (Newznab, Torznab, "
 "often through Prowlarr or Jackett), torrent sites, rss feeds and direct "
@@ -9484,7 +9485,7 @@ msgstr ""
 "sageli Prowlarri või Jacketti kaudu), torrentisaidid, RSS-vood ja "
 "otseallalaadimise saidid. Lubage vähemalt üks."
 
-#: data/interfaces/modern/config.html:581
+#: data/interfaces/modern/config.html:590
 msgid ""
 "The programs that download what was found: a usenet client for Newznab "
 "results, a torrent client for torrents. Direct download sites need no "
@@ -9494,7 +9495,7 @@ msgstr ""
 "klient, torrentite jaoks torrentiklient. Otseallalaadimise saidid "
 "allalaadijat ei vaja."
 
-#: data/interfaces/modern/config.html:582
+#: data/interfaces/modern/config.html:591
 msgid ""
 "When LazyLibrarian searches, which books it looks for and how closely a "
 "result must match a book to be downloaded."
@@ -9502,7 +9503,7 @@ msgstr ""
 "Millal LazyLibrarian otsib, milliseid raamatuid see otsib ja kui täpselt "
 "peab tulemus raamatuga ühtima, et see alla laaditaks."
 
-#: data/interfaces/modern/config.html:583
+#: data/interfaces/modern/config.html:592
 msgid ""
 "What is never downloaded: words you do not want, file types, sizes out of "
 "the limits, and which books are left out of the library."
@@ -9510,7 +9511,7 @@ msgstr ""
 "Mida kunagi alla ei laadita: soovimatud sõnad, failitüübid, piirangutest "
 "väljas olevad suurused ning millised raamatud raamatukogust välja jäetakse."
 
-#: data/interfaces/modern/config.html:584
+#: data/interfaces/modern/config.html:593
 msgid ""
 "What happens to a download before it goes into the library: conversions of "
 "eBooks and audiobooks, magazine covers and the programs used for them."
@@ -9519,7 +9520,7 @@ msgstr ""
 "audioraamatute teisendused, ajakirjade kaanepildid ja selleks kasutatavad "
 "programmid."
 
-#: data/interfaces/modern/config.html:585
+#: data/interfaces/modern/config.html:594
 msgid ""
 "A message when a book is found or downloaded: by e-mail, Telegram, Pushover "
 "and many other services through Apprise."
@@ -9527,7 +9528,7 @@ msgstr ""
 "Teade, kui raamat leitakse või alla laaditakse: e-posti, Telegrami, "
 "Pushoveri ja Apprise'i kaudu paljude muude teenuste abil."
 
-#: data/interfaces/modern/config.html:586
+#: data/interfaces/modern/config.html:595
 msgid ""
 "How LazyLibrarian is reached: its address and port, HTTPS, user accounts, "
 "and what it offers other apps (rss feeds, OPDS for e-readers, the API). Most "
@@ -9537,7 +9538,7 @@ msgstr ""
 "mida see teistele rakendustele pakub (RSS-vood, OPDS e-lugeritele, API). "
 "Enamik siinseid muudatusi vajab taaskäivitust."
 
-#: data/interfaces/modern/config.html:587
+#: data/interfaces/modern/config.html:596
 msgid ""
 "Updates, logs, the upkeep of the cache and the database, and anonymous usage "
 "statistics."
@@ -9545,31 +9546,31 @@ msgstr ""
 "Uuendused, logid, vahemälu ja andmebaasi hooldus ning anonüümne "
 "kasutusstatistika."
 
-#: data/interfaces/modern/config.html:660
+#: data/interfaces/modern/config.html:669
 msgid "On this page:"
 msgstr "Sellel lehel:"
 
-#: data/interfaces/modern/config.html:896
+#: data/interfaces/modern/config.html:905
 msgid "Recommended for books in German"
 msgstr "Soovitatav saksakeelsete raamatute jaoks"
 
-#: data/interfaces/modern/config.html:897
+#: data/interfaces/modern/config.html:906
 msgid "Recommended for books in Polish"
 msgstr "Soovitatav poolakeelsete raamatute jaoks"
 
-#: data/interfaces/modern/config.html:898
+#: data/interfaces/modern/config.html:907
 msgid "Recommended for books in Czech and Slovak"
 msgstr "Soovitatav tšehhi- ja slovakikeelsete raamatute jaoks"
 
-#: data/interfaces/modern/config.html:900
+#: data/interfaces/modern/config.html:909
 msgid "For audiobooks"
 msgstr "Audioraamatute jaoks"
 
-#: data/interfaces/modern/config.html:901
+#: data/interfaces/modern/config.html:910
 msgid "For Japanese light novels"
 msgstr "Jaapani kergromaanide jaoks"
 
-#: data/interfaces/modern/config.html:952
+#: data/interfaces/modern/config.html:961
 msgid ""
 "The categories of each Newznab and Torznab provider show here once its "
 "address is saved. Add one under Newznab or Torznab providers above, save, "
@@ -9579,15 +9580,15 @@ msgstr ""
 "aadress on salvestatud. Lisage pakkuja ülal jaotises Newznabi või Torznabi "
 "pakkujad, salvestage ja LazyLibrarian loeb selle kategooriad ise."
 
-#: data/interfaces/modern/config.html:953
+#: data/interfaces/modern/config.html:962
 msgid "Go to the providers"
 msgstr "Mine pakkujate juurde"
 
-#: data/interfaces/modern/config.html:974
+#: data/interfaces/modern/config.html:983
 msgid "Getting started"
 msgstr "Alustamine"
 
-#: data/interfaces/modern/config.html:975
+#: data/interfaces/modern/config.html:984
 msgid ""
 "To find and download books LazyLibrarian needs these three settings, the "
 "rest can stay as it is for now."
@@ -9595,58 +9596,58 @@ msgstr ""
 "Raamatute leidmiseks ja allalaadimiseks vajab LazyLibrarian neid kolme "
 "seadet, ülejäänu võib praegu jääda nii, nagu on."
 
-#: data/interfaces/modern/config.html:976
+#: data/interfaces/modern/config.html:985
 msgid "the folder of your books"
 msgstr "teie raamatute kaust"
 
-#: data/interfaces/modern/config.html:976
+#: data/interfaces/modern/config.html:985
 msgid "at least one place to search"
 msgstr "vähemalt üks otsingukoht"
 
-#: data/interfaces/modern/config.html:977
+#: data/interfaces/modern/config.html:986
 msgid "a download client"
 msgstr "allalaadimisklient"
 
-#: data/interfaces/modern/config.html:977
+#: data/interfaces/modern/config.html:986
 msgid "not needed for direct download sites"
 msgstr "otseallalaadimise saitide jaoks pole vaja"
 
-#: data/interfaces/modern/config.html:1084
+#: data/interfaces/modern/config.html:1093
 msgid "Enabled"
 msgstr "Lubatud"
 
-#: data/interfaces/modern/config.html:1084
+#: data/interfaces/modern/config.html:1093
 msgid "Show or hide details"
 msgstr "Näita või peida üksikasjad"
 
-#: data/interfaces/modern/config.html:1085
+#: data/interfaces/modern/config.html:1094
 msgid "Word Lists"
 msgstr "Sõnaloendid"
 
-#: data/interfaces/modern/config.html:1085
+#: data/interfaces/modern/config.html:1094
 msgid "Size Limits"
 msgstr "Suuruspiirangud"
 
-#: data/interfaces/modern/config.html:1236
+#: data/interfaces/modern/config.html:1245
 msgid "Blocked"
 msgstr "Blokeeritud"
 
-#: data/interfaces/modern/config.html:1236
+#: data/interfaces/modern/config.html:1245
 #: data/interfaces/modern/modern_base.html:771
 msgid "Unblock"
 msgstr "Eemalda blokeering"
 
-#: data/interfaces/modern/config.html:1237
+#: data/interfaces/modern/config.html:1246
 msgid "Other blocked sources"
 msgstr "Muud blokeeritud allikad"
 
-#: data/interfaces/modern/config.html:1237
+#: data/interfaces/modern/config.html:1246
 #: data/interfaces/modern/modern_base.html:771
 #, python-format
 msgid "Blocked for %(time)s"
 msgstr "Blokeeritud %(time)s"
 
-#: data/interfaces/modern/config.html:1238
+#: data/interfaces/modern/config.html:1247
 #: data/interfaces/modern/modern_base.html:773
 #, python-format
 msgid "%(count)s minute"
@@ -9654,7 +9655,7 @@ msgid_plural "%(count)s minutes"
 msgstr[0] "%(count)s minut"
 msgstr[1] "%(count)s minutit"
 
-#: data/interfaces/modern/config.html:1238
+#: data/interfaces/modern/config.html:1247
 #: data/interfaces/modern/modern_base.html:773
 #, python-format
 msgid "%(count)s hour"
@@ -9662,59 +9663,59 @@ msgid_plural "%(count)s hours"
 msgstr[0] "%(count)s tund"
 msgstr[1] "%(count)s tundi"
 
-#: data/interfaces/modern/config.html:1601
+#: data/interfaces/modern/config.html:1610
 msgid "Search and Matching"
 msgstr "Otsing ja vastavus"
 
-#: data/interfaces/modern/config.html:1620
+#: data/interfaces/modern/config.html:1629
 msgid "Maintenance"
 msgstr "Hooldus"
 
-#: data/interfaces/modern/config.html:1624
+#: data/interfaces/modern/config.html:1633
 msgid "Updates"
 msgstr "Uuendused"
 
-#: data/interfaces/modern/config.html:1675
+#: data/interfaces/modern/config.html:1684
 #, python-format
 msgid ""
 "The words of each language are filled in by the language buttons in "
 "%(card)s. The lists can also be edited by hand."
 msgstr ""
 
-#: data/interfaces/modern/config.html:1693
+#: data/interfaces/modern/config.html:1702
 msgid "Language Detection"
 msgstr "Keele tuvastamine"
 
-#: data/interfaces/modern/config.html:1695
+#: data/interfaces/modern/config.html:1704
 msgid "Magazine Titles"
 msgstr "Ajakirjade pealkirjad"
 
-#: data/interfaces/modern/config.html:1696
+#: data/interfaces/modern/config.html:1705
 msgid "Sorting"
 msgstr "Sortimine"
 
-#: data/interfaces/modern/config.html:1738
+#: data/interfaces/modern/config.html:1747
 msgid "Book Databases"
 msgstr "Raamatute andmebaasid"
 
-#: data/interfaces/modern/config.html:1740
+#: data/interfaces/modern/config.html:1749
 msgid "National Libraries"
 msgstr "Rahvusraamatukogud"
 
-#: data/interfaces/modern/config.html:1741
+#: data/interfaces/modern/config.html:1750
 msgid "Audiobooks, Comics and Light Novels"
 msgstr "Audioraamatud, koomiksid ja kergromaanid"
 
-#: data/interfaces/modern/config.html:1783
+#: data/interfaces/modern/config.html:1792
 msgid "Needs user accounts, switch them on under Access Control"
 msgstr ""
 "Vajab kasutajakontosid, lülitage need sisse jaotises Juurdepääsu haldus"
 
-#: data/interfaces/modern/config.html:1818
+#: data/interfaces/modern/config.html:1827
 msgid "Insert at the cursor"
 msgstr "Lisa kursori kohale"
 
-#: data/interfaces/modern/config.html:1819
+#: data/interfaces/modern/config.html:1828
 msgid ""
 "The buttons under the field insert the details of the book at the cursor; "
 "any other text you type stays as it is."
@@ -9722,87 +9723,87 @@ msgstr ""
 "Välja all olevad nupud lisavad raamatu andmed kursori kohale; muu teie "
 "sisestatud tekst jääb nii, nagu on."
 
-#: data/interfaces/modern/config.html:1822
+#: data/interfaces/modern/config.html:1831
 msgid "Author, surname first"
 msgstr "Autor, perekonnanimi esimesena"
 
-#: data/interfaces/modern/config.html:1823
+#: data/interfaces/modern/config.html:1832
 msgid "Title for sorting"
 msgstr "Pealkiri sortimiseks"
 
-#: data/interfaces/modern/config.html:1823
+#: data/interfaces/modern/config.html:1832
 msgid "Series (pattern)"
 msgstr "Sari (muster)"
 
-#: data/interfaces/modern/config.html:1824
+#: data/interfaces/modern/config.html:1833
 msgid "Series name"
 msgstr "Sarja nimi"
 
-#: data/interfaces/modern/config.html:1824
+#: data/interfaces/modern/config.html:1833
 msgid "Series number"
 msgstr "Sarja number"
 
-#: data/interfaces/modern/config.html:1824
+#: data/interfaces/modern/config.html:1833
 msgid "Formatted series name"
 msgstr "Vormindatud sarja nimi"
 
-#: data/interfaces/modern/config.html:1825
+#: data/interfaces/modern/config.html:1834
 msgid "Formatted series number"
 msgstr "Vormindatud sarja number"
 
-#: data/interfaces/modern/config.html:1825
+#: data/interfaces/modern/config.html:1834
 msgid "Padded series number"
 msgstr "Nullidega täidetud sarja number"
 
-#: data/interfaces/modern/config.html:1826
+#: data/interfaces/modern/config.html:1835
 msgid "Publication year"
 msgstr "Ilmumisaasta"
 
-#: data/interfaces/modern/config.html:1826
+#: data/interfaces/modern/config.html:1835
 msgid "Series year"
 msgstr "Sarja aasta"
 
-#: data/interfaces/modern/config.html:1826
+#: data/interfaces/modern/config.html:1835
 msgid "Abridged"
 msgstr "Lühendatud"
 
-#: data/interfaces/modern/config.html:1827
+#: data/interfaces/modern/config.html:1836
 msgid "Part"
 msgstr "Osa"
 
-#: data/interfaces/modern/config.html:1827
+#: data/interfaces/modern/config.html:1836
 msgid "Number of parts"
 msgstr "Osade arv"
 
-#: data/interfaces/modern/config.html:1827
+#: data/interfaces/modern/config.html:1836
 msgid "$ sign"
 msgstr "$-märk"
 
-#: data/interfaces/modern/config.html:1828
+#: data/interfaces/modern/config.html:1837
 msgid "Issue date"
 msgstr "Numbri kuupäev"
 
-#: data/interfaces/modern/config.html:1828
+#: data/interfaces/modern/config.html:1837
 msgid "Year"
 msgstr "Aasta"
 
-#: data/interfaces/modern/config.html:1828
+#: data/interfaces/modern/config.html:1837
 msgid "Volume"
 msgstr "Köide"
 
-#: data/interfaces/modern/config.html:1829
+#: data/interfaces/modern/config.html:1838
 msgid "Issue number"
 msgstr "Numbri number"
 
-#: data/interfaces/modern/config.html:1829
+#: data/interfaces/modern/config.html:1838
 msgid "Month name"
 msgstr "Kuu nimi"
 
-#: data/interfaces/modern/config.html:1829
+#: data/interfaces/modern/config.html:1838
 msgid "Month number"
 msgstr "Kuu number"
 
-#: data/interfaces/modern/config.html:1830
+#: data/interfaces/modern/config.html:1839
 msgid "Day"
 msgstr "Päev"
 
@@ -10135,26 +10136,26 @@ msgid_plural "%(count)s providers blocked"
 msgstr[0] "%(count)s pakkuja on blokeeritud"
 msgstr[1] "%(count)s pakkujat on blokeeritud"
 
-#: data/interfaces/modern/modern_base.html:852
+#: data/interfaces/modern/modern_base.html:846
 #, python-format
 msgid "%(count)s more notification"
 msgid_plural "%(count)s more notifications"
 msgstr[0] "Veel %(count)s teavitus"
 msgstr[1] "Veel %(count)s teavitust"
 
-#: data/interfaces/modern/modern_base.html:1006 lazylibrarian/webServe.py:2227
+#: data/interfaces/modern/modern_base.html:1000 lazylibrarian/webServe.py:2227
 msgid "Add series"
 msgstr "Lisa sari"
 
-#: data/interfaces/modern/modern_base.html:1011
+#: data/interfaces/modern/modern_base.html:1005
 msgid "Series ID or link"
 msgstr "Sarja ID või link"
 
-#: data/interfaces/modern/modern_base.html:1013
+#: data/interfaces/modern/modern_base.html:1007
 msgid "HC12345 / GR12345 / OL12345"
 msgstr "HC12345 / GR12345 / OL12345"
 
-#: data/interfaces/modern/modern_base.html:1014
+#: data/interfaces/modern/modern_base.html:1008
 msgid ""
 "A Hardcover, Goodreads or LibraryThing series ID, or a Goodreads or "
 "LibraryThing series link."
