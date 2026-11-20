@@ -134,6 +134,8 @@ def send_to_calibre(booktype, global_name, folder, data):
                 identifier = f"bn:{bookid}"
             elif data.get("kb_id") == bookid:
                 identifier = f"kb:{bookid}"
+            elif data.get("bne_id") == bookid:
+                identifier = f"bne:{bookid}"
             elif data.get("dbk_id") == bookid:
                 identifier = f"databazeknih:{bookid}"
             elif data.get("ran_id") == bookid:

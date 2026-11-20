@@ -33,7 +33,7 @@ import requests
 import urllib3
 
 import lazylibrarian
-from lazylibrarian import bn, database, dbk, dnb, gb, gr, hc, kb, ol, ran, versioncheck
+from lazylibrarian import bn, bne, database, dbk, dnb, gb, gr, hc, kb, ol, ran, versioncheck
 from lazylibrarian.blockhandler import BLOCKHANDLER
 from lazylibrarian.cache import fetch_url, init_hex_caches
 from lazylibrarian.cleanup import UNBUNDLER
@@ -379,6 +379,12 @@ class StartupLazyLibrarian:
                        'author_link': None, 'author_about': None,
                        # book ids are the KB record number (PPN) with a 'KB' prefix
                        'link_template': 'https://webggc.oclc.org/cbs/DB=2.37/PPN?PPN={}', 'id_prefix': 'KB'},
+                'BNE': {'src': 'BNE', 'author_key': 'authorid', 'book_key': 'bne_id', 'enabled': 'BNE_API',
+                        'api': bne.BNE, 'has_subs': 1,
+                        'author_link': None, 'author_about': None,
+                        # book ids are the Alma record number (MMS id) with a 'BNE' prefix
+                        'link_template': 'https://catalogo.bne.es/discovery/fulldisplay?docid=alma{}'
+                                         '&context=L&vid=34BNE_INST:CATALOGO', 'id_prefix': 'BNE'},
                 'DBK': {'src': 'DBK', 'author_key': 'dbk_id', 'book_key': 'dbk_id', 'enabled': 'DBK_API',
                         'api': dbk.DBK, 'has_subs': 1,
                         'author_link': 'dbk_link', 'author_about': 'dbk_about',

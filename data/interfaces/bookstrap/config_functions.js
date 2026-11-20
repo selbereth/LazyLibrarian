@@ -1125,6 +1125,14 @@
             });
         });
 
+        $('#bne_api').on('click', function() {
+            let status = $("#bne_api").prop("checked") ? 'True' : ''
+            $.get('bne_api_changed', {'status': status},
+            function(data) {
+                location.reload();
+            });
+        });
+
         $('#dbk_api').on('click', function() {
             let status = $("#dbk_api").prop("checked") ? 'True' : ''
             $.get('dbk_api_changed', {'status': status},

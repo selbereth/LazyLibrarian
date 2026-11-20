@@ -34,7 +34,7 @@ LANGUAGES = {
     'de': {'date': '$d.$m.$Y', 'sernum': 'Band $SerNum -$$', 'source': 'DNB_API'},
     'pl': {'date': '$d.$m.$Y', 'sernum': 'Tom $SerNum -$$', 'source': 'BN_API'},
     'fr': {'date': '$d/$m/$Y', 'sernum': 'Tome $SerNum -$$'},
-    'es': {'date': '$d/$m/$Y', 'sernum': 'Libro $SerNum -$$'},
+    'es': {'date': '$d/$m/$Y', 'sernum': 'Libro $SerNum -$$', 'source': 'BNE_API'},
     'it': {'date': '$d/$m/$Y', 'sernum': 'Libro $SerNum -$$'},
     'nl': {'date': '$d-$m-$Y', 'sernum': 'Deel $SerNum -$$', 'source': 'KB_API'},
     'ru': {'date': '$d.$m.$Y', 'sernum': 'Книга $SerNum -$$'},
@@ -66,17 +66,18 @@ COUNTRIES = {
 LANGUAGE_COUNTRY = {'sk': 'SK', 'cs': 'CZ', 'de': 'DE', 'pl': 'PL', 'fr': 'FR', 'es': 'ES', 'it': 'IT',
                     'nl': 'NL', 'ru': 'RU', 'et': 'EE', 'en': 'GB'}
 
-BOOK_APIS = ['OpenLibrary', 'GoodReads', 'GoogleBooks', 'HardCover', 'DNB', 'BN', 'KB', 'DBK', 'RanobeDB']
+BOOK_APIS = ['OpenLibrary', 'GoodReads', 'GoogleBooks', 'HardCover', 'DNB', 'BN', 'KB', 'BNE', 'DBK', 'RanobeDB']
 SOURCE_HELP = {
     'DBK_API': N_('Czech and Slovak book database (databazeknih.cz)'),
     'DNB_API': N_('German National Library (Deutsche Nationalbibliothek)'),
     'BN_API': N_('National Library of Poland (Biblioteka Narodowa)'),
     'KB_API': N_('National Library of the Netherlands (Koninklijke Bibliotheek)'),
+    'BNE_API': N_('National Library of Spain (Biblioteca Nacional de España)'),
 }
 # Book information sources added in a recent update. Existing installs are told about one once, when the
 # user's interface language or a preferred book language is a language it is the source for (LANGUAGES).
 # New installs get it from the wizard
-NEW_SOURCES = ('KB_API',)
+NEW_SOURCES = ('KB_API', 'BNE_API')
 # Providers the wizard can switch on: key, label, help. Hosts and logins are set on the Providers tab.
 SEARCH_PROVIDERS = wizard_providers() + [
     ('ABB', N_('AudioBookBay'), N_('AudioBooks by torrent, needs a torrent client.')),
@@ -454,7 +455,7 @@ def _all_keys() -> frozenset:
 
 WIZARD_KEYS = _all_keys()
 _KIND = {'UI_LANGUAGE': 'choice', 'BOOK_API': 'choice', 'HTTP_LOOK': 'choice', 'GB_COUNTRY': 'choice',
-         'DBK_API': 'bool', 'DNB_API': 'bool', 'BN_API': 'bool', 'KB_API': 'bool',
+         'DBK_API': 'bool', 'DNB_API': 'bool', 'BN_API': 'bool', 'KB_API': 'bool', 'BNE_API': 'bool',
          MONTH_LANGUAGE: 'months', LIBGEN: 'bool'}
 _KIND.update({key: 'bool' for key, _label in TAB_KEYS})
 _KIND.update({key: 'bool' for key, _label, _help in SEARCH_PROVIDERS})
