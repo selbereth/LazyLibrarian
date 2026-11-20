@@ -1425,7 +1425,7 @@ def _should_delete_processed_files(book_path, download_dir) -> "tuple[bool, str]
     # Don't delete if path is the download root directory
     resolved_root = os.path.realpath(os.path.normpath(download_dir))
     resolved_path = os.path.realpath(os.path.normpath(book_path))
-    if resolved_path == resolved_root:
+    if resolved_path == resolved_root or _is_protected_root(resolved_path):
         return False, book_path
 
     # Reject paths outside the download root
@@ -1435,13 +1435,18 @@ def _should_delete_processed_files(book_path, download_dir) -> "tuple[bool, str]
             return False, book_path
         return True, book_path
 
-    # Walk up subdirectories to find the top-level folder to delete
+    # Walk up subdirectories to find the top-level folder to delete. Never climb
+    # into a configured download root, the caller's download_dir can be the
+    # parent of one (a direct download whose download_folder is the root itself)
     if ".unpack" not in deletion_path:
         while os.path.dirname(deletion_path) != resolved_root:
             parent = os.path.dirname(deletion_path)
-            if parent == deletion_path:
+            if parent == deletion_path or _is_protected_root(parent):
                 break
             deletion_path = parent
+
+    if _is_protected_root(deletion_path):
+        return False, book_path
 
     return True, deletion_path
 
@@ -2989,8 +2994,13 @@ def _search_in_known_location(
     book_state.update_candidate(book_state.download_folder)
     logger.debug(f"Candidate folder set to: {book_state.candidate_ptr}")
 
-    # Get parent directory for processing context
-    parent_dir = os.path.dirname(book_state.download_folder.rstrip(os.sep))
+    # Get parent directory for processing context. Direct downloads (libgen etc.)
+    # report the download root itself as their folder, its parent is outside
+    # the download area and cleanup would walk up to and delete the whole root
+    if _is_protected_root(book_state.download_folder):
+        parent_dir = book_state.download_folder
+    else:
+        parent_dir = os.path.dirname(book_state.download_folder.rstrip(os.sep))
     logger.debug(f"Parent directory: {parent_dir}")
 
     # Process the known folder (drill-down uses book_title, extraction, validation)

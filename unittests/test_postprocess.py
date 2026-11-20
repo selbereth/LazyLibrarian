@@ -583,6 +583,30 @@ class PostprocessHelperTest(LLTestCaseWithStartup):
         should_delete, path = _should_delete_processed_files("/downloads", download_dir)
         self.assertFalse(should_delete)
 
+    def test_should_delete_never_climbs_into_download_root(self):
+        """#3128: a libgen download reports the download root as its folder, so the
+        cleanup got the root's parent as download_dir and walked up to delete the
+        whole root, including torrents still seeding there."""
+        with tempfile.TemporaryDirectory() as tmp:
+            root = os.path.join(tmp, "torrents", "books")
+            book_dir = os.path.join(root, "Daniel Suarez Daemon 1Daemon")
+            os.makedirs(book_dir)
+
+            def get_str(key):
+                return root if key == "DOWNLOAD_DIR" else ""
+
+            with mock.patch("lazylibrarian.postprocess.CONFIG.get_str", side_effect=get_str), \
+                    mock.patch("lazylibrarian.postprocess.CONFIG.get_bool", return_value=False):
+                # parent of the root as download_dir: delete only the book folder
+                should_delete, path = _should_delete_processed_files(book_dir, os.path.dirname(root))
+                self.assertTrue(should_delete)
+                self.assertEqual(os.path.normcase(path), os.path.normcase(os.path.realpath(book_dir)))
+
+                # the root itself is never deleted, whatever download_dir is
+                for download_dir in (root, os.path.dirname(root), tmp):
+                    should_delete, _ = _should_delete_processed_files(root, download_dir)
+                    self.assertFalse(should_delete, download_dir)
+
     @mock.patch.object(CONFIG, "get_bool")
     def test_should_delete_with_destination_copy(self, mock_get_bool):
         """Test deletion decision with DESTINATION_COPY enabled"""
