@@ -423,6 +423,8 @@ class BookState:
                           or res['NZBprov'].startswith('libgen')):
                 # these download into first download directory
                 self.download_folder = get_directory('Download')
+                if not res['NZBprov'].startswith('libgen'):
+                    self._use_book_folder(db, res['NZBtitle'])
             elif self.source == "QBITTORRENT" and general_folder:
                 if os.path.isdir(general_folder):
                     # root directory for multi-file torrents
@@ -482,6 +484,32 @@ class BookState:
                 logger.debug(f"BookID {self.book_id} not found in magazines table, assume new")
                 self.book_title = _normalize_title(self.book_id)
         logger.debug(f"IsBook:{self.is_book()} IsMag:{self.is_magazine()} Title:{self.book_title} BookID:{self.book_id}")
+
+    def _use_book_folder(self, db, nzbtitle: str) -> None:
+        """
+        Direct providers such as webshare, mlp and annas save the file as
+        Download/<book name>/<result title>. The result title is often in another
+        language than the book name, so neither name matches the other and the
+        fuzzy search of the download root can't find it. Point straight at the
+        folder, and at the file when it is there, as several results of the same
+        book can share the folder.
+        """
+        from lazylibrarian.webshare import safe_filename
+
+        if not self.book_id:
+            return
+        book = db.match('SELECT BookName from books WHERE BookID=?', (self.book_id,))
+        if not book or not book['BookName']:
+            return
+        folder = os.path.join(get_directory('Download'),
+                              sanitize(book['BookName'], is_folder_or_file=True))
+        if not path_isdir(folder):
+            return
+        self.download_folder = folder
+        for name in (safe_filename(nzbtitle), sanitize(nzbtitle or '')):
+            if name and path_isfile(os.path.join(folder, name)):
+                self.download_title = name
+                break
 
     def __repr__(self) -> str:
         """String representation for debugging."""
@@ -3319,20 +3347,37 @@ def process_dir(reset=False, startdir=None, ignoreclient=False, downloadid=None)
                 f"Marking {book_state.download_title} as Failed: "
                 f"{book_state.processing_stage} - {book_state.failure_reason}"
             )
+            # A direct download is complete on disk once it is snatched, so not finding it
+            # is our problem, not a bad file. Another version would land in the same place
+            # and fail the same way, so don't make the book Wanted to snatch the next one.
+            # soulseek downloads in the background and may never have finished.
+            not_found = (book_state.source == "DIRECT"
+                         and book_state.download_provider != "soulseek"
+                         and book_state.processing_stage == "matching"
+                         and book_state.failure_reason == "No matches")
+            dlresult = f"{book_state.processing_stage}: {book_state.failure_reason}"
+            if not_found:
+                dlresult += ". File not found in the download directory, not trying another version"
+                logger.warning(
+                    f"Could not find the downloaded file for {book_state.download_title}, "
+                    f"leaving {book_state.get_book_type_str()} {book_state.book_id} Skipped "
+                    f"instead of searching for another version. Check the download directory"
+                )
             control_value_dict = {"DownloadID": book_state.download_id, "Status": "Snatched"}
             new_value_dict = {
                 "Status": "Failed",
                 "NZBDate": now(),
-                "DLResult": f"{book_state.processing_stage}: {book_state.failure_reason}"
+                "DLResult": dlresult
             }
             db.upsert("wanted", new_value_dict, control_value_dict)
             book_type_str = book_state.get_book_type_str()
+            newstatus = 'Skipped' if not_found else 'Wanted'
             cmd = ''
             if book_type_str == BookType.EBOOK.value:
-                cmd = "UPDATE books SET status='Wanted' WHERE status='Snatched' and BookID=?"
+                cmd = f"UPDATE books SET status='{newstatus}' WHERE status='Snatched' and BookID=?"
                 failed[0] += 1
             elif book_type_str == BookType.AUDIOBOOK.value:
-                cmd = "UPDATE books SET audiostatus='Wanted' WHERE audiostatus='Snatched' and BookID=?"
+                cmd = f"UPDATE books SET audiostatus='{newstatus}' WHERE audiostatus='Snatched' and BookID=?"
                 failed[1] += 1
             elif book_type_str == BookType.MAGAZINE.value:
                 failed[2] += 1
