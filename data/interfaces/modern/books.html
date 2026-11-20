@@ -216,6 +216,7 @@
         <li><a class="dropdown-item" href="force_search?source=${page}"><i class="fa fa-search fa-fw me-2" aria-hidden="true"></i>${_('Search wanted')}</a></li>
         <li><a class="dropdown-item" href="force_process?source=${page}"><i class="fa fa-cogs fa-fw me-2" aria-hidden="true"></i>${_('Run Post-Processor')}</a></li>
         <li><a class="dropdown-item" href="library_scan?library=${lib}"><i class="fa fa-bolt fa-fw me-2" aria-hidden="true"></i>${_('Scan library folder')}</a></li>
+        ${self.lang_maint_item()}
         %endif
         %if perm&lazylibrarian.perm_force:
         <li><hr class="dropdown-divider"></li>
@@ -233,6 +234,8 @@
       <span x-text="scanText || T.scanning"></span>
     </div>
   </div>
+
+  ${self.lang_maint_bar()}
 
   <div class="llb-grid" :class="'llb-v-' + view">
     <template x-for="b in books" :key="b.id">
@@ -351,7 +354,7 @@ document.addEventListener('alpine:init', function () {
     return {
       T: T, books: [], total: 0, start_: 0, loading: false, done: false, gen: 0,
       q: '', f: '', sort: '2:asc', selecting: false, sel: {}, toastText: '', view: 'grid',
-      scope: 'all', broad: false, scanning: SCANNING, scanText: '', scanTimer: 0,
+      scope: 'all', broad: false, scanning: SCANNING, scanText: '', scanTimer: 0, ...llLangMaint(),
       scopes: [{id: 'all', label: T.everything, placeholder: T.phAll}, {id: 'title', label: T.title, placeholder: T.phTitle},
                {id: 'author', label: T.author, placeholder: T.phAuthor}, {id: 'series', label: T.series, placeholder: T.phSeries}],
       get scopeObj() { var s = this.scope; return this.scopes.filter(function (o) { return o.id === s; })[0] || this.scopes[0]; },
@@ -403,6 +406,7 @@ document.addEventListener('alpine:init', function () {
         new IntersectionObserver(function (e) { if (e[0].isIntersecting) { self.load(); } }, {rootMargin: '400px'})
           .observe(this.$refs.sentinel);
         if (this.scanning) { this.watchScan(); }
+        this.watchLang(true);
         this.load();
       },
 

@@ -129,6 +129,7 @@ ${bk.headIncludes()}
         <li><a class="dropdown-item" href="include_alternate?library=AudioBook"><i class="fa fa-headphones fa-fw me-2" aria-hidden="true"></i>${_('Include AudioBooks')}</a></li>
         %endif
         <li><a class="dropdown-item" href="force_wish?source=books"><i class="fa fa-search fa-fw me-2" aria-hidden="true"></i>${_('WishLists')}</a></li>
+        ${self.lang_maint_item()}
         <li><hr class="dropdown-divider"></li>
         <li><button type="button" class="dropdown-item" @click="tool('import_csv?library=' + encodeURIComponent(LIB), T.csvImport)"><i class="fa fa-download fa-fw me-2" aria-hidden="true"></i>${_('Import CSV')}</button></li>
         <li><button type="button" class="dropdown-item" @click="tool('export_csv?library=' + encodeURIComponent(LIB), T.csvExport)"><i class="fa fa-upload fa-fw me-2" aria-hidden="true"></i>${_('Export CSV')}</button></li>
@@ -148,6 +149,8 @@ ${bk.headIncludes()}
     </div>
     %endif
   </div>
+
+  ${self.lang_maint_bar()}
 
   <div class="llb-grid" :class="'llb-v-' + view">
     <template x-for="b in books" :key="b.id">
@@ -257,7 +260,7 @@ document.addEventListener('alpine:init', function () {
     return {
       T: T, books: [], total: 0, start_: 0, loading: false, done: false, gen: 0,
       q: '', sort: '2:asc', selecting: false, sel: {}, toastText: '', fmt: {eBook: LIB !== 'AudioBook', AudioBook: LIB === 'AudioBook'},
-      resultTitle: '', resultText: '', resultBusy: false, resultButtons: [], view: 'list',
+      resultTitle: '', resultText: '', resultBusy: false, resultButtons: [], view: 'list', ...llLangMaint(),
       views: [{id: 'grid', icon: 'fa-th-large', label: T.grid}, {id: 'compact', icon: 'fa-th', label: T.compact},
               {id: 'list', icon: 'fa-list', label: T.list}],
       get countText() { return this.total || this.done ? llNgettext(T.books, this.total) : ''; },
@@ -272,6 +275,7 @@ document.addEventListener('alpine:init', function () {
         } catch (e) {}
         ['q', 'sort'].forEach(function (k) { self.$watch(k, function () { self.reset(); }); });
         new IntersectionObserver(function (e) { if (e[0].isIntersecting) { self.load(); } }, {rootMargin: '400px'}).observe(this.$refs.sentinel);
+        this.watchLang(true);
         this.load();
       },
       url: function () {

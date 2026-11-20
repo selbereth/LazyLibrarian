@@ -372,6 +372,50 @@
     // get_books rows end with [[provider, reason, library], ...], the providers that found the book
     // but failed to download it; only worth showing while the book is still missing
     var llFoundText = ${_js('Found, but not downloaded')};
+    // Language maintenance (the background job of Settings > Languages) from a books page menu: spread
+    // ...llLangMaint() into the page's Alpine data, which needs toast(m) and reset(); see lang_maint_item()
+    var llLangT = {
+      confirm: ${_js('Re-evaluate languages across candidate books in the database using title, description, and smart language heuristics. This fixes short-title false positives (e.g. English books misclassified as German/French/Spanish), resolves Unknown languages, and restores books falsely marked Ignored due to invalid language. Runs safely as a background job.')},
+      running: ${_js('Running: checked %(checked)s of %(total)s (%(updated)s updated, %(restored)s restored)')},
+      done: ${_js('Done: checked %(total)s, %(updated)s updated, %(restored)s restored')},
+      failed: ${_js('Something went wrong, try again')}
+    };
+    function llLangMaint() {
+      return {
+        langMsg: '', langTimer: 0,
+        langRefresh: function () {
+          var self = this;
+          if (!window.confirm(llLangT.confirm)) { return; }
+          fetch('force_language_refresh', {credentials: 'same-origin'}).then(function (r) { return r.json(); }).then(function (j) {
+            if (j.error) { self.toast(j.error); } else { self.watchLang(false); }
+          }).catch(function () { self.toast(llLangT.failed); });
+        },
+        // quiet: say nothing unless a refresh is running (when the page opens)
+        watchLang: function (quiet) {
+          var self = this;
+          var fmt = function (t, d) {
+            return t.replace('%(checked)s', d.checked).replace('%(total)s', d.total)
+                    .replace('%(updated)s', d.updated).replace('%(restored)s', d.unignored);
+          };
+          var poll = function () {
+            fetch('language_refresh_status', {credentials: 'same-origin', cache: 'no-store'}).then(function (r) { return r.json(); }).then(function (d) {
+              if (d.running) {
+                quiet = false;
+                self.langMsg = fmt(llLangT.running, d);
+                self.langTimer = setTimeout(poll, 2000);
+                return;
+              }
+              self.langTimer = 0;
+              if (quiet) { return; }
+              self.langMsg = fmt(llLangT.done, d);
+              if (d.updated || d.unignored) { self.reset(); }
+              setTimeout(function () { if (!self.langTimer) { self.langMsg = ''; } }, 10000);
+            }).catch(function () { self.langTimer = 0; });
+          };
+          if (!this.langTimer) { poll(); }
+        }
+      };
+    }
     function llFound(r, lib, status) {
       var f = r && r[r.length - 1];
       if (!Array.isArray(f) || ['Open', 'Have', 'Snatched', 'Processed'].indexOf(String(status || '')) >= 0) { return []; }
@@ -986,6 +1030,23 @@
   "Add" on the authors, eBooks and audiobooks pages: one search for an author, a title or an ISBN,
   call add_button() in the toolbar and add_modal() once in the page, both only with perm_search.
 </%doc>
+<%doc>
+  Language maintenance on a books page: lang_maint_item() in its menu (only with perm_force), lang_maint_bar() above
+  the list, ...llLangMaint() in its Alpine data and watchLang(true) in its start(). The label is the one of the
+  same job in Settings, without its colon.
+</%doc>
+<%def name="lang_maint_item()">
+        <li><button type="button" class="dropdown-item" @click="langRefresh()"><i class="fa fa-language fa-fw me-2" aria-hidden="true"></i>${_('Language Maintenance:').rstrip(':').rstrip() | h}</button></li>
+</%def>
+<%def name="lang_maint_bar()">
+  <div x-show="langMsg" x-cloak role="status">
+    <div class="alert alert-info d-flex align-items-center gap-2 py-2 small">
+      <span class="spinner-border spinner-border-sm" aria-hidden="true" x-show="langTimer"></span>
+      <i class="fa fa-language" aria-hidden="true" x-show="!langTimer"></i>
+      <span x-text="langMsg"></span>
+    </div>
+  </div>
+</%def>
 <%def name="add_button()">
     <button type="button" class="btn btn-sm btn-ll rounded-pill ll-top" data-bs-toggle="modal" data-bs-target="#ll-add">
       <i class="fa fa-plus" aria-hidden="true"></i> ${_('Add')}
