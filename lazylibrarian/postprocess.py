@@ -423,6 +423,8 @@ class BookState:
                           or res['NZBprov'].startswith('libgen')):
                 # these download into first download directory
                 self.download_folder = get_directory('Download')
+                if not res['NZBprov'].startswith('libgen'):
+                    self._use_book_folder(db, res['NZBtitle'])
             elif self.source == "QBITTORRENT" and general_folder:
                 if os.path.isdir(general_folder):
                     # root directory for multi-file torrents
@@ -482,6 +484,32 @@ class BookState:
                 logger.debug(f"BookID {self.book_id} not found in magazines table, assume new")
                 self.book_title = _normalize_title(self.book_id)
         logger.debug(f"IsBook:{self.is_book()} IsMag:{self.is_magazine()} Title:{self.book_title} BookID:{self.book_id}")
+
+    def _use_book_folder(self, db, nzbtitle: str) -> None:
+        """
+        Direct providers such as webshare, mlp and annas save the file as
+        Download/<book name>/<result title>. The result title is often in another
+        language than the book name, so neither name matches the other and the
+        fuzzy search of the download root can't find it. Point straight at the
+        folder, and at the file when it is there, as several results of the same
+        book can share the folder.
+        """
+        from lazylibrarian.webshare import safe_filename
+
+        if not self.book_id:
+            return
+        book = db.match('SELECT BookName from books WHERE BookID=?', (self.book_id,))
+        if not book or not book['BookName']:
+            return
+        folder = os.path.join(get_directory('Download'),
+                              sanitize(book['BookName'], is_folder_or_file=True))
+        if not path_isdir(folder):
+            return
+        self.download_folder = folder
+        for name in (safe_filename(nzbtitle), sanitize(nzbtitle or '')):
+            if name and path_isfile(os.path.join(folder, name)):
+                self.download_title = name
+                break
 
     def __repr__(self) -> str:
         """String representation for debugging."""
