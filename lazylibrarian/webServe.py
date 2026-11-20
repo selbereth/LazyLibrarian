@@ -4739,16 +4739,28 @@ class WebInterface:
                 library = 'eBook'
                 bookfile = bookdata["BookFile"]
                 if bookfile and path_isfile(bookfile):
-                    fname, _ = splitext(bookfile)
+                    fname, extn = splitext(bookfile)
+                    valid_types = get_list(CONFIG['EBOOK_TYPE'])
+                    # only formats in EBOOK_TYPE are sent, but found whatever the case of the
+                    # extension (Book.EPUB on a case sensitive disk)
                     types = []
-                    for itm in get_list(CONFIG['EBOOK_TYPE']):
-                        target = fname + '.' + itm
-                        if path_isfile(target):
-                            types.append(itm)
+                    files = {}
+                    for itm in valid_types:
+                        targets = [fname + '.' + itm, fname + '.' + itm.upper()]
+                        if extn[1:].lower() == itm.lower():
+                            targets.insert(0, bookfile)
+                        for target in targets:
+                            if path_isfile(target):
+                                types.append(itm)
+                                files[itm] = target
+                                break
+                    if len(types) == 1:
+                        bookfile = files[types[0]]
                     logger.debug(f'Preftype:{preftype} Available:{str(types)}')
                     if preftype and len(types):
-                        if preftype in types:
-                            bookfile = fname + '.' + preftype
+                        match = [t for t in types if t.lower() == preftype.lower()]
+                        if match:
+                            bookfile = files[match[0]]
                         else:
                             msg = f"{book_name}<br> "
                             typestr = ''
@@ -4787,9 +4799,11 @@ class WebInterface:
                     logger.debug(f'Unable to send {library} {book_name}, no valid types?')
 
                 logger.info(f'Missing {library} {author_name}, {book_name} [{bookfile}]')
-                if library == 'AudioBook':
-                    raise cherrypy.HTTPRedirect("audio")
-                raise cherrypy.HTTPRedirect("books")
+                # say why, instead of quietly landing on the book list
+                msg = f"{book_name}<br>" + i18n.gettext("The file was not found in the library folder")
+                return serve_template(templatename="choosetype.html",
+                                      title=i18n.gettext("Not Available"), pop_message=msg,
+                                      pop_types='', bookid=bookid, valid=[], email=email)
             return self.request_book(library=library, bookid=bookid, redirect=redirect)
 
         if library == 'AudioBook':

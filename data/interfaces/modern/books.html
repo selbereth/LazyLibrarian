@@ -36,6 +36,8 @@
   .llb-sub { font-size: .78rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .llb-sub a { color: inherit; }
   .llb-pill { font-size: .72rem; font-weight: 600; padding: 3px 9px; }
+  .llb-pill-open { text-decoration: none; }
+  .llb-pill-open:hover, .llb-pill-open:focus-visible { filter: brightness(1.15); text-decoration: underline; text-underline-offset: 2px; }
   /* rating: muted row of stars with a gold row clipped to the score on top */
   .llb-stars { position: relative; display: inline-block; font-size: .82rem; line-height: 1; letter-spacing: 1px; color: var(--bs-border-color); white-space: nowrap; }
   .llb-stars::before { content: "\2605\2605\2605\2605\2605"; }
@@ -221,8 +223,14 @@
         %if perm&lazylibrarian.perm_force:
         <li><hr class="dropdown-divider"></li>
         %endif
-        <li><a class="dropdown-item ${'active' if primary else ''}" href="toggle_primary?page=${page}" aria-pressed="${'true' if primary else 'false'}">
-          <i class="fa ${'fa-star' if primary else 'fa-handshake'} fa-fw me-2" aria-hidden="true"></i>${_('Primary Author, or Contributor') | h}</a></li>
+        <li><a class="dropdown-item" href="toggle_primary?page=${page}"
+               title="${_('Books with several contributors (co-author, translator, editor...) can be listed once, under the main author, or once for each contributor') | h}">
+          %if primary:
+          <i class="fa fa-handshake fa-fw me-2" aria-hidden="true"></i>${_('List book under every contributor')}
+          %else:
+          <i class="fa fa-star fa-fw me-2" aria-hidden="true"></i>${_('List book once, under main author')}
+          %endif
+        </a></li>
         ${self.ext_link_items(ext_links, True)}
       </ul>
     </div>
@@ -265,7 +273,15 @@
           <span class="llb-stars" :title="T.rating + ': ' + b.rate" :aria-label="T.rating + ': ' + b.rate"><i :style="'width:' + (b.rate * 20) + '%'"></i></span>
         </template>
         <div class="llb-status d-flex align-items-center gap-2 flex-wrap mt-auto pt-1">
-          <span class="badge rounded-pill llb-pill" :class="pillClass(b.status)" x-text="llStatus(b.status)"></span>
+          <%doc>an "Open" pill opens the file, the rest of the card the book page</%doc>
+          <template x-if="b.status === 'Open'">
+            <a class="badge rounded-pill llb-pill llb-pill-open" :class="pillClass(b.status)" x-text="llStatus(b.status)"
+               :href="'open_book?bookid=' + encodeURIComponent(b.id) + '&library=' + LIB"
+               @click="selecting && $event.preventDefault()" title="${_('Open eBook') if lib == 'eBook' else _('Open AudioBook') | h}"></a>
+          </template>
+          <template x-if="b.status !== 'Open'">
+            <span class="badge rounded-pill llb-pill" :class="pillClass(b.status)" x-text="llStatus(b.status)"></span>
+          </template>
           <template x-for="fp in b.found" :key="fp.lib + fp.name"><span class="badge rounded-pill ll-found" :title="fp.tip"><i class="fa fa-exclamation-triangle me-1" aria-hidden="true"></i><span x-text="fp.name"></span></span></template>
           <template x-if="b.status === 'Wanted'">
             %if perm&lazylibrarian.perm_force:

@@ -232,8 +232,8 @@
     /* the "Selected: N" menu stays put in the corner while the books scroll underneath */
     .ll-main .ll-selmenu { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 1040; order: 0; }
     .ll-main .ll-selmenu > .btn { padding: .45rem 1.1rem; box-shadow: 0 .25rem .9rem rgba(0, 0, 0, .45); }
-    /* the picked item of every toolbar menu (view, status, ...) wears the accent colour */
-    .ll-main .dropdown-menu .dropdown-item.active, .ll-main .dropdown-menu .dropdown-item:active { background: var(--ll-accent); color: var(--ll-accent-contrast); }
+    /* the picked item of every menu (view, status, interface language, ...) wears the accent colour */
+    .dropdown-menu .dropdown-item.active, .dropdown-menu .dropdown-item:active { background: var(--ll-accent); color: var(--ll-accent-contrast); }
     /* icon-only toolbar buttons (view, More, ...) all the same square size */
     .ll-main .d-flex.flex-wrap > .dropdown > .btn:not(.btn-ll):has(> .fa:only-child) { width: 34px; padding-left: 0; padding-right: 0; }
     /* on a phone the opened menu floats over the page instead of pushing it down */
