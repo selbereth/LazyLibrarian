@@ -39,6 +39,8 @@ from lazylibrarian.formatter import check_int, get_list, md5_utf8, plural, sanit
 py310 = sys.version_info >= (3, 10)
 
 WIKIPEDIA_URL = "https://en.wikipedia.org/wiki/Anna%27s_Archive"
+# libgen mirrors that serve ads.php?md5=, all on the same database
+LIBGEN_HOSTS = ['libgen.li', 'libgen.gl', 'libgen.bz', 'libgen.la', 'libgen.vg']
 
 @dataclass(**({"slots": True} if py310 else {}))
 class FileInfo:
@@ -439,11 +441,14 @@ def annas_mirror_download(md5, folder, title, extn):
     if not annas_hosts:
         return False, "No Annas hosts found"
     mirrors = []
+    blocked = False
     for host in annas_hosts:
         base = host if host.startswith('http') else f"https://{host}"
         try:
             response = ANNAS_SESSION.get(urljoin(base, f"/md5/{md5}"), timeout=30)
             if response.status_code != 200:
+                if 'ddos-guard' in response.headers.get('server', '').lower():
+                    blocked = True
                 downloadlogger.debug(f"{host}: book page returned {response.status_code}")
                 continue
             soup = BeautifulSoup(response.text.replace("<!--", "").replace("-->", ""), "html5lib")
@@ -453,8 +458,13 @@ def annas_mirror_download(md5, folder, title, extn):
                 break
         except Exception as e:
             downloadlogger.debug(f"{host}: {e}")
-    if not mirrors:
-        return False, "No Annas secret key set and no mirror links found for this book"
+    direct = not mirrors
+    if direct:
+        # Annas pages are behind a DDoS-Guard browser check without a key, or list no libgen links.
+        # libgen looks books up by md5 itself, so ask its mirrors directly
+        downloadlogger.debug(f"No mirror links from Annas for {md5}{' (DDoS-Guard)' if blocked else ''}, "
+                             f"trying libgen directly")
+        mirrors = [f"https://{host}/ads.php?md5={md5}" for host in LIBGEN_HOSTS]
 
     for mirror in mirrors:
         try:
@@ -469,6 +479,9 @@ def annas_mirror_download(md5, folder, title, extn):
                                 if 'get.php' in a['href']), None)
                 if not dl_link:
                     downloadlogger.debug(f"No get.php link on {mirror}")
+                    if direct:
+                        # the libgen mirrors share one database, the others won't have it either
+                        break
                     continue
                 r = ANNAS_SESSION.get(dl_link, timeout=120)
                 if r.status_code != 200:
@@ -490,6 +503,10 @@ def annas_mirror_download(md5, folder, title, extn):
             return True, dest_filename
         except Exception as e:
             downloadlogger.debug(f"{mirror}: {e}")
+    if direct:
+        reason = ("Annas book page is behind a DDoS-Guard browser check" if blocked
+                  else "Annas lists no mirror links for this book")
+        return False, f"No Annas secret key set, {reason} and libgen does not have it"
     return False, "No Annas secret key set and the mirrors would not give the file"
 
 
