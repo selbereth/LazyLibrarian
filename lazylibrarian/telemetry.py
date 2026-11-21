@@ -148,6 +148,12 @@ class LazyTelemetry:
         elif _config['BOOK_API'] == 'OpenLibrary':
             cfg_telemetry["params"] += "PRIMARY_OL "
         cfg_telemetry["params"] += f"UI_LANG_{_config['UI_LANGUAGE']} "
+        # The setting may be 'auto' or overridden per user, so also record the languages pages were really shown in
+        for lang in i18n.shown_ui_languages():
+            cfg_telemetry["params"] += f"UI_SHOWN_{lang} "
+        # Languages browsers asked for first that have no translation: candidates for new translations
+        for lang in i18n.wanted_ui_languages():
+            cfg_telemetry["params"] += f"UI_WANTED_{lang} "
         cfg_telemetry["params"] += f"UI_LOOK_{_config['HTTP_LOOK']} "
         for look in self.user_looks(_config):
             cfg_telemetry["params"] += f"UI_LOOK_{look} "

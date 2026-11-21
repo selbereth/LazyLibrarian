@@ -10,7 +10,7 @@ import mock
 import logging
 
 from lazylibrarian.config2 import LLConfigHandler
-from lazylibrarian import telemetry, configdefs
+from lazylibrarian import telemetry, configdefs, i18n
 from unittests.unittesthelpers import LLTestCaseWithConfigandDIRS
 
 
@@ -22,6 +22,14 @@ class TelemetryTest(LLTestCaseWithConfigandDIRS):
         cls.CONFIGFILE = './unittests/testdata/testconfig-nondefault.ini'
         super().setUpClass()
         telemetry.TELEMETRY.clear_usage_data()
+
+    def setUp(self):
+        super().setUp()
+        # Other tests may have shown pages; start each test with no languages shown
+        for name in ('_shown_ui_languages', '_wanted_ui_languages'):
+            patcher = mock.patch.object(i18n, name, set())
+            patcher.start()
+            self.addCleanup(patcher.stop)
 
     def _do_ids_match(self):
         self.set_loglevel(logging.INFO)
@@ -97,6 +105,27 @@ class TelemetryTest(LLTestCaseWithConfigandDIRS):
             "NEWZNAB": 1, "TORZNAB": 0, "RSS": 0, "IRC": 0, "GEN": 0, "APPRISE": 1}
         """)
         self.assertEqual(cfg, json_good, "Config not as expected. Check that ini file has not changed")
+
+    def test_set_config_data_shown_languages(self):
+        langs = [lang for lang in i18n.available_languages() if lang != 'en'][:1] + ['en']
+        for lang in langs + ['xx_YY']:  # xx_YY has no translation, so is not recorded
+            i18n.remember_ui_language(lang)
+        t = telemetry.LazyTelemetry()
+        t.set_config_data(self.cfg())
+        params = t.get_config_telemetry()['params']
+        self.assertIn('UI_LANG_auto ', params)
+        for lang in langs:
+            self.assertIn(f'UI_SHOWN_{lang} ', params)
+        self.assertNotIn('UI_SHOWN_xx_YY', params)
+
+    def test_set_config_data_wanted_languages(self):
+        i18n.remember_wanted_language(['xq_yy', 'en'])  # no translation for xq
+        i18n.remember_wanted_language(['en_gb'])  # English is never wanted
+        t = telemetry.LazyTelemetry()
+        t.set_config_data(self.cfg())
+        params = t.get_config_telemetry()['params']
+        self.assertIn('UI_WANTED_xq ', params)
+        self.assertNotIn('UI_WANTED_en', params)
 
     def test_record_usage_data(self):
         t = telemetry.LazyTelemetry()

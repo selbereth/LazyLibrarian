@@ -15,6 +15,7 @@ import gettext as _gettext
 import json
 import logging
 import os
+import re
 import threading
 
 DOMAIN = 'lazylibrarian'
@@ -333,6 +334,8 @@ def language(lang):
 
 # the language the web interface was last shown in, used for notifications when UI_LANGUAGE is auto
 _last_ui_language = ''
+# every language the web interface has been shown in since startup, for telemetry
+_shown_ui_languages = set()
 
 
 def remember_ui_language(lang):
@@ -340,10 +343,49 @@ def remember_ui_language(lang):
     global _last_ui_language
     if lang and lang in available_languages():
         _last_ui_language = lang
+        _shown_ui_languages.add(lang)
 
 
 def last_ui_language():
     return _last_ui_language
+
+
+def shown_ui_languages():
+    """ The languages web pages have actually been shown in since startup, sorted """
+    return sorted(_shown_ui_languages)
+
+
+# languages browsers asked for first that we have no translation for, for telemetry
+_wanted_ui_languages = set()
+
+
+def untranslated_language(requested, languages=None):
+    """ The primary code (like 'sl') of the browser's first choice when we have no translation for it,
+        else ''. requested is a list of codes, most preferred first, as parse_accept_language returns.
+        English and anything that is not a plain 2 or 3 letter code are ignored """
+    if not requested:
+        return ''
+    primary = requested[0].split('_')[0]
+    if primary == DEFAULT_LANGUAGE or not re.fullmatch(r'[a-z]{2,3}', primary):
+        return ''
+    if languages is None:
+        languages = available_languages()
+    lookup = {lang.lower().replace('-', '_') for lang in languages}
+    if primary in lookup or requested[0] in lookup:
+        return ''
+    return primary
+
+
+def remember_wanted_language(requested):
+    """ Note the browser's first choice of language if we can't show the interface in it """
+    lang = untranslated_language(requested)
+    if lang:
+        _wanted_ui_languages.add(lang)
+
+
+def wanted_ui_languages():
+    """ Languages browsers asked for first since startup that have no translation, sorted """
+    return sorted(_wanted_ui_languages)
 
 
 def resolve_notify_language(setting, ui_setting, last_ui=''):

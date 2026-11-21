@@ -136,6 +136,22 @@ class I18nTest(unittest.TestCase):
         for header, expected in data:
             self.assertEqual(i18n.match_accept_language(header, langs), expected, header)
 
+    def test_untranslated_language(self):
+        langs = ['en', 'sk', 'pt_BR']
+        data = [
+            (['de_de', 'de', 'en'], 'de'),  # German first, no translation
+            (['sl'], 'sl'),
+            (['sk_sk'], ''),  # translated
+            (['pt_br'], ''),  # translated, matched case-insensitively
+            (['pt_pt'], 'pt'),  # only pt_BR exists, which the interface would not pick for pt_PT
+            (['en_us', 'de'], ''),  # English first: nothing wanted
+            (['*'], ''),
+            (['1234'], ''),  # not a language code
+            ([], ''),
+        ]
+        for requested, expected in data:
+            self.assertEqual(i18n.untranslated_language(requested, langs), expected, requested)
+
     def test_translation_invite(self):
         langs = ['en', 'sk']
         progress = {'sk': 100}

@@ -440,9 +440,12 @@ def set_request_language():
     browserlang = ''
     if cookie and i18n.BROWSER_COOKIE in list(cookie.keys()):
         browserlang = unquote(cookie[i18n.BROWSER_COOKIE].value)
-    lang = i18n.resolve_language(uilang, cherrypy.request.headers.get('Accept-Language', ''), browserlang)
+    accept = cherrypy.request.headers.get('Accept-Language', '')
+    lang = i18n.resolve_language(uilang, accept, browserlang)
     i18n.set_language(lang)
     i18n.remember_ui_language(lang)
+    # for telemetry: the browser's own first choice, if we have no translation for it
+    i18n.remember_wanted_language(i18n.parse_accept_language(browserlang) or i18n.parse_accept_language(accept))
     cherrypy.request.ui_lang_auto = uilang.strip().lower() in ('', i18n.AUTO)
     return lang
 
