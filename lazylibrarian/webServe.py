@@ -7598,12 +7598,12 @@ class WebInterface:
                 return self.send_file(issue_file, name=f"{bookid} {issue_date}{splitext(issue_file)[1]}",
                                       email=email)
             logger.warning(f"No issue {issue_date} for magazine {bookid}")
-            raise cherrypy.HTTPRedirect("magazines")
-        if len(mag_data) == 0:
-            logger.warning(f"No issues found for magazine {bookid}")
-            raise cherrypy.HTTPRedirect("magazines")
-        # multiple issues, show a list
-        logger.debug(f"{bookid} has {len(mag_data)} {plural(len(mag_data), 'issue')}")
+        elif not mag_data:
+            logger.debug(f"No issues found for magazine {bookid}")
+        else:
+            logger.debug(f"{bookid} has {len(mag_data)} {plural(len(mag_data), 'issue')}")
+        # show the magazine's page, also with no issues (or the file of its one issue missing): a redirect to the
+        # magazines list would only reload the page the user clicked on
         raise cherrypy.HTTPRedirect(f"issue_page?title={quote(bookid)}")
 
     @cherrypy.expose
