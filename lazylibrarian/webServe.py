@@ -2620,6 +2620,7 @@ class WebInterface:
             if admin and admin['password'] == md5_utf8('admin'):
                 adminmsg += i18n.gettext('The default admin user is "admin" and password is "admin"') + '<br>'
                 adminmsg += i18n.gettext("This is insecure, please change it on Config -> User Admin") + '<br>'
+                adminmsg += f'<a href="user_admin">{i18n.gettext("User Admin")}</a><br>'
 
         # store any genre changes
         genre_changes = ''
