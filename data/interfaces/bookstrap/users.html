@@ -179,6 +179,10 @@
             }
           });
       });
+      // with only one account (the default admin) open it for editing, not the empty "add a new user" form
+      if ($('#user option').length === 2) {
+        $('#user').val($('#user option').eq(1).val()).change();
+      }
       // Also check on page load
       if (!$('#userid').val()) {
         $('#test_hc_token').prop('disabled', true);

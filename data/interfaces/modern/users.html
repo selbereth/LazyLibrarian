@@ -298,7 +298,9 @@ document.addEventListener('alpine:init', function () {
         this.$refs.modal.addEventListener('hidden.bs.modal', function () {
           if (self.reloadOnClose) { window.location.reload(); }
         });
-        this.select(this.names.indexOf(last) >= 0 ? last : '');
+        // with only one account (the default admin) open it for editing, not the empty "add a new user" form
+        if (this.names.indexOf(last) < 0) { last = this.names.length === 1 ? this.names[0] : ''; }
+        this.select(last);
       },
       // a value the lists do not have (an old theme, a removed book type) is still shown, so saving keeps it
       keepOption: function (list, value) { if (value && this.opts[list].indexOf(value) < 0) { this.opts[list].push(value); } },
