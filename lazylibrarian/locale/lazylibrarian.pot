@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: LazyLibrarian VERSION\n"
 "Report-Msgid-Bugs-To: "
 "https://gitlab.com/LazyLibrarian/LazyLibrarian/-/issues\n"
-"POT-Creation-Date: 2026-11-21 08:35+0000\n"
+"POT-Creation-Date: 2026-11-21 16:14+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -151,7 +151,7 @@ msgstr ""
 #: data/interfaces/modern/books.html:427 data/interfaces/modern/issues.html:116
 #: data/interfaces/modern/manualsearch.html:71
 #: data/interfaces/modern/members.html:132
-#: data/interfaces/modern/series.html:82 lazylibrarian/i18n.py:401
+#: data/interfaces/modern/series.html:82 lazylibrarian/i18n.py:443
 msgid "All"
 msgstr ""
 
@@ -184,7 +184,7 @@ msgstr ""
 #: data/interfaces/bookstrap/members.html:74
 #: data/interfaces/bookstrap/series.html:78
 #: data/interfaces/bookstrap/series.html:123
-#: data/interfaces/modern/series.html:84 lazylibrarian/i18n.py:401
+#: data/interfaces/modern/series.html:84 lazylibrarian/i18n.py:443
 msgid "Wanted"
 msgstr ""
 
@@ -194,7 +194,7 @@ msgstr ""
 #: data/interfaces/bookstrap/series.html:93
 #: data/interfaces/bookstrap/series.html:112
 #: data/interfaces/modern/comicresults.html:72
-#: data/interfaces/modern/series.html:120 lazylibrarian/i18n.py:401
+#: data/interfaces/modern/series.html:120 lazylibrarian/i18n.py:443
 msgid "Have"
 msgstr ""
 
@@ -209,13 +209,13 @@ msgstr ""
 #: data/interfaces/bookstrap/series.html:124
 #: data/interfaces/modern/author.html:263
 #: data/interfaces/modern/members.html:97 data/interfaces/modern/series.html:84
-#: lazylibrarian/i18n.py:402
+#: lazylibrarian/i18n.py:444
 msgid "Ignored"
 msgstr ""
 
 #: data/interfaces/bookstrap/audio.html:68
 #: data/interfaces/bookstrap/books.html:67
-#: data/interfaces/bookstrap/members.html:75 lazylibrarian/i18n.py:402
+#: data/interfaces/bookstrap/members.html:75 lazylibrarian/i18n.py:444
 msgid "Skipped"
 msgstr ""
 
@@ -230,7 +230,7 @@ msgstr ""
 #: data/interfaces/bookstrap/magazines.html:69
 #: data/interfaces/bookstrap/members.html:75
 #: data/interfaces/modern/editauthor.html:182
-#: data/interfaces/modern/editcomic.html:93 lazylibrarian/i18n.py:403
+#: data/interfaces/modern/editcomic.html:93 lazylibrarian/i18n.py:445
 msgid "Remove"
 msgstr ""
 
@@ -414,7 +414,7 @@ msgstr ""
 #: data/interfaces/modern/editseries.html:51
 #: data/interfaces/modern/members.html:81
 #: data/interfaces/modern/modern_base.html:18 lazylibrarian/setupwizard.py:94
-#: lazylibrarian/webServe.py:2126
+#: lazylibrarian/webServe.py:2129
 msgid "Series"
 msgstr ""
 
@@ -862,7 +862,7 @@ msgstr ""
 #: data/interfaces/bookstrap/series.html:123
 #: data/interfaces/modern/comics.html:110
 #: data/interfaces/modern/magazines.html:116
-#: data/interfaces/modern/series.html:84 lazylibrarian/i18n.py:401
+#: data/interfaces/modern/series.html:84 lazylibrarian/i18n.py:443
 msgid "Paused"
 msgstr ""
 
@@ -876,7 +876,7 @@ msgstr ""
 #: data/interfaces/bookstrap/series.html:123
 #: data/interfaces/modern/comics.html:109
 #: data/interfaces/modern/magazines.html:115
-#: data/interfaces/modern/series.html:84 lazylibrarian/i18n.py:401
+#: data/interfaces/modern/series.html:84 lazylibrarian/i18n.py:443
 msgid "Active"
 msgstr ""
 
@@ -1636,8 +1636,8 @@ msgstr ""
 #: data/interfaces/bookstrap/base.html:424
 #: data/interfaces/bookstrap/config.html:135
 #: data/interfaces/bookstrap/config.html:2550
-#: data/interfaces/modern/modern_base.html:14 lazylibrarian/webServe.py:879
-#: lazylibrarian/webServe.py:950
+#: data/interfaces/modern/modern_base.html:14 lazylibrarian/webServe.py:882
+#: lazylibrarian/webServe.py:953
 msgid "Authors"
 msgstr ""
 
@@ -1647,7 +1647,7 @@ msgstr ""
 #: data/interfaces/bookstrap/config.html:226
 #: data/interfaces/modern/config.html:1117
 #: data/interfaces/modern/modern_base.html:16 lazylibrarian/setupwizard.py:93
-#: lazylibrarian/webServe.py:3772
+#: lazylibrarian/webServe.py:3775
 msgid "eBooks"
 msgstr ""
 
@@ -1661,7 +1661,7 @@ msgstr ""
 #: data/interfaces/bookstrap/config.html:226
 #: data/interfaces/modern/config.html:1117
 #: data/interfaces/modern/modern_base.html:20 lazylibrarian/setupwizard.py:93
-#: lazylibrarian/webServe.py:3747
+#: lazylibrarian/webServe.py:3750
 msgid "AudioBooks"
 msgstr ""
 
@@ -1675,7 +1675,7 @@ msgstr ""
 #: data/interfaces/bookstrap/config.html:2994
 #: data/interfaces/modern/config.html:1118
 #: data/interfaces/modern/modern_base.html:22 lazylibrarian/setupwizard.py:93
-#: lazylibrarian/webServe.py:6972
+#: lazylibrarian/webServe.py:6975
 msgid "Magazines"
 msgstr ""
 
@@ -1685,7 +1685,7 @@ msgstr ""
 #: data/interfaces/bookstrap/config.html:3017
 #: data/interfaces/modern/config.html:1118
 #: data/interfaces/modern/modern_base.html:24 lazylibrarian/setupwizard.py:94
-#: lazylibrarian/webServe.py:6262 lazylibrarian/webServe.py:6623
+#: lazylibrarian/webServe.py:6265 lazylibrarian/webServe.py:6626
 msgid "Comics"
 msgstr ""
 
@@ -1697,7 +1697,7 @@ msgstr ""
 #: data/interfaces/bookstrap/base.html:477
 #: data/interfaces/bookstrap/config.html:226
 #: data/interfaces/modern/modern_base.html:27
-#: data/interfaces/modern/modern_base.html:640 lazylibrarian/webServe.py:8704
+#: data/interfaces/modern/modern_base.html:640 lazylibrarian/webServe.py:8707
 msgid "History"
 msgstr ""
 
@@ -1717,7 +1717,7 @@ msgstr ""
 #: data/interfaces/bookstrap/base.html:487
 #: data/interfaces/bookstrap/base.html:717
 #: data/interfaces/modern/modern_base.html:70
-#: data/interfaces/modern/modern_base.html:504 lazylibrarian/webServe.py:8265
+#: data/interfaces/modern/modern_base.html:504 lazylibrarian/webServe.py:8268
 msgid "What's new"
 msgstr ""
 
@@ -2110,7 +2110,7 @@ msgstr ""
 msgid "Lookup failed - check the logs"
 msgstr ""
 
-#: data/interfaces/bookstrap/books.html:220 lazylibrarian/i18n.py:402
+#: data/interfaces/bookstrap/books.html:220 lazylibrarian/i18n.py:444
 msgid "Snatched"
 msgstr ""
 
@@ -2182,7 +2182,7 @@ msgstr ""
 #: data/interfaces/modern/author.html:319
 #: data/interfaces/modern/config.html:1511
 #: data/interfaces/modern/issues.html:183
-#: data/interfaces/modern/members.html:188 lazylibrarian/i18n.py:402
+#: data/interfaces/modern/members.html:188 lazylibrarian/i18n.py:444
 msgid "Open"
 msgstr ""
 
@@ -6820,7 +6820,7 @@ msgstr ""
 msgid "Updated: %(date)s"
 msgstr ""
 
-#: data/interfaces/bookstrap/config.html:4483 lazylibrarian/webServe.py:8197
+#: data/interfaces/bookstrap/config.html:4483 lazylibrarian/webServe.py:8200
 #, python-format
 msgid "Branch: %(branch)s"
 msgstr ""
@@ -7824,7 +7824,7 @@ msgstr ""
 #: data/interfaces/bookstrap/issues.html:14
 #: data/interfaces/bookstrap/magazines.html:16
 #: data/interfaces/modern/issues.html:150
-#: data/interfaces/modern/magazines.html:141 lazylibrarian/webServe.py:7474
+#: data/interfaces/modern/magazines.html:141 lazylibrarian/webServe.py:7477
 msgid "Past Issues"
 msgstr ""
 
@@ -7866,7 +7866,7 @@ msgid "LazyLibrarian User Login"
 msgstr ""
 
 #: data/interfaces/bookstrap/login.html:30 data/interfaces/modern/login.html:34
-#: data/interfaces/modern/register.html:46 lazylibrarian/webServe.py:751
+#: data/interfaces/modern/register.html:46 lazylibrarian/webServe.py:754
 msgid "Login"
 msgstr ""
 
@@ -8281,7 +8281,7 @@ msgstr ""
 #: data/interfaces/modern/book_detail.html:61
 #: data/interfaces/modern/books.html:218
 #: data/interfaces/modern/history.html:177
-#: data/interfaces/modern/members.html:122 lazylibrarian/i18n.py:404
+#: data/interfaces/modern/members.html:122 lazylibrarian/i18n.py:446
 #: lazylibrarian/notifiers/__init__.py:78
 msgid "eBook"
 msgstr ""
@@ -8293,7 +8293,7 @@ msgstr ""
 #: data/interfaces/modern/book_detail.html:135
 #: data/interfaces/modern/books.html:219
 #: data/interfaces/modern/history.html:177
-#: data/interfaces/modern/members.html:122 lazylibrarian/i18n.py:404
+#: data/interfaces/modern/members.html:122 lazylibrarian/i18n.py:446
 #: lazylibrarian/notifiers/__init__.py:78
 msgid "AudioBook"
 msgstr ""
@@ -8314,7 +8314,7 @@ msgstr ""
 msgid "as"
 msgstr ""
 
-#: data/interfaces/bookstrap/members.html:136 lazylibrarian/webServe.py:4090
+#: data/interfaces/bookstrap/members.html:136 lazylibrarian/webServe.py:4093
 msgid "Manual"
 msgstr ""
 
@@ -8452,7 +8452,7 @@ msgstr ""
 #: data/interfaces/bookstrap/searchresults.html:83
 #: data/interfaces/bookstrap/whatsnew.html:31
 #: data/interfaces/modern/searchresults.html:86
-#: data/interfaces/modern/whatsnew.html:101 lazylibrarian/i18n.py:404
+#: data/interfaces/modern/whatsnew.html:101 lazylibrarian/i18n.py:446
 msgid "Loading"
 msgstr ""
 
@@ -8972,7 +8972,7 @@ msgid "Update book from the web"
 msgstr ""
 
 #: data/interfaces/modern/book_detail.html:202
-#: data/interfaces/modern/modern_base.html:384 lazylibrarian/webServe.py:4123
+#: data/interfaces/modern/modern_base.html:384 lazylibrarian/webServe.py:4126
 msgid "Found, but not downloaded"
 msgstr ""
 
@@ -9688,7 +9688,7 @@ msgid_plural "%(count)s issues"
 msgstr[0] ""
 msgstr[1] ""
 
-#: data/interfaces/modern/login.html:107 lazylibrarian/webServe.py:1843
+#: data/interfaces/modern/login.html:107 lazylibrarian/webServe.py:1846
 msgid "Password reset, check your email"
 msgstr ""
 
@@ -9841,7 +9841,7 @@ msgid_plural "%(count)s more notifications"
 msgstr[0] ""
 msgstr[1] ""
 
-#: data/interfaces/modern/modern_base.html:1085 lazylibrarian/webServe.py:2227
+#: data/interfaces/modern/modern_base.html:1085 lazylibrarian/webServe.py:2230
 msgid "Add series"
 msgstr ""
 
@@ -9860,11 +9860,11 @@ msgid ""
 msgstr ""
 
 #: data/interfaces/modern/profile.html:99
-#: data/interfaces/modern/profile.html:146 lazylibrarian/webServe.py:1292
+#: data/interfaces/modern/profile.html:146 lazylibrarian/webServe.py:1295
 msgid "Passwords do not match"
 msgstr ""
 
-#: data/interfaces/modern/register.html:53 lazylibrarian/webServe.py:1487
+#: data/interfaces/modern/register.html:53 lazylibrarian/webServe.py:1490
 msgid "Message sent to admin, you will receive a reply by email"
 msgstr ""
 
@@ -10297,15 +10297,15 @@ msgstr ""
 msgid "Message from LazyLibrarian"
 msgstr ""
 
-#: lazylibrarian/i18n.py:403
+#: lazylibrarian/i18n.py:445
 msgid "Failed"
 msgstr ""
 
-#: lazylibrarian/i18n.py:403
+#: lazylibrarian/i18n.py:445
 msgid "Processed"
 msgstr ""
 
-#: lazylibrarian/i18n.py:403
+#: lazylibrarian/i18n.py:445
 msgid "Seeding"
 msgstr ""
 
@@ -10828,7 +10828,7 @@ msgstr ""
 msgid "%(name)s login successful"
 msgstr ""
 
-#: lazylibrarian/telemetry.py:278
+#: lazylibrarian/telemetry.py:284
 #, python-format
 msgid ""
 "Server ID: %(id)s\n"
@@ -10837,12 +10837,12 @@ msgid ""
 "%(status)s"
 msgstr ""
 
-#: lazylibrarian/telemetry.py:279
+#: lazylibrarian/telemetry.py:285
 #, python-format
 msgid "Error connecting to server: %(error)s"
 msgstr ""
 
-#: lazylibrarian/telemetry.py:281
+#: lazylibrarian/telemetry.py:287
 msgid "Error connecting to server"
 msgstr ""
 
@@ -10861,807 +10861,807 @@ msgstr ""
 msgid "%(name)s login successful, label not checked"
 msgstr ""
 
-#: lazylibrarian/webServe.py:486
+#: lazylibrarian/webServe.py:489
 msgid "No items were processed."
 msgstr ""
 
-#: lazylibrarian/webServe.py:488
+#: lazylibrarian/webServe.py:491
 #, python-format
 msgid "%(passed)s successful, %(failed)s failed out of %(total)s total item."
 msgid_plural "%(passed)s successful, %(failed)s failed out of %(total)s total items."
 msgstr[0] ""
 msgstr[1] ""
 
-#: lazylibrarian/webServe.py:491
+#: lazylibrarian/webServe.py:494
 #, python-format
 msgid "%(passed)s successful out of %(total)s total item."
 msgid_plural "%(passed)s successful out of %(total)s total items."
 msgstr[0] ""
 msgstr[1] ""
 
-#: lazylibrarian/webServe.py:519
+#: lazylibrarian/webServe.py:522
 msgid "Database upgrade in progress, please wait..."
 msgstr ""
 
-#: lazylibrarian/webServe.py:520
+#: lazylibrarian/webServe.py:523
 msgid "Database Upgrade"
 msgstr ""
 
-#: lazylibrarian/webServe.py:750
+#: lazylibrarian/webServe.py:753
 msgid "Redirected"
 msgstr ""
 
-#: lazylibrarian/webServe.py:882 lazylibrarian/webServe.py:6050
+#: lazylibrarian/webServe.py:885 lazylibrarian/webServe.py:6053
 msgid "Inactive Authors"
 msgstr ""
 
-#: lazylibrarian/webServe.py:884
+#: lazylibrarian/webServe.py:887
 msgid "Ignored Authors"
 msgstr ""
 
-#: lazylibrarian/webServe.py:908
+#: lazylibrarian/webServe.py:911
 msgid "User Profile"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1236
+#: lazylibrarian/webServe.py:1239
 msgid "User Registration / Contact form"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1294
+#: lazylibrarian/webServe.py:1297
 msgid ""
 "Password must be at least 8 characters long\n"
 "and not contain spaces"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1308
+#: lazylibrarian/webServe.py:1311
 msgid "Unable to change username: already exists"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1392 lazylibrarian/webServe.py:1803
+#: lazylibrarian/webServe.py:1395 lazylibrarian/webServe.py:1806
 #, python-format
 msgid "Updated user details: %(fields)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1393 lazylibrarian/webServe.py:1517
-#: lazylibrarian/webServe.py:1805
+#: lazylibrarian/webServe.py:1396 lazylibrarian/webServe.py:1520
+#: lazylibrarian/webServe.py:1808
 msgid "No changes made"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1412
+#: lazylibrarian/webServe.py:1415
 #, python-format
 msgid "IP address [%(ip)s] is blocked"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1456
+#: lazylibrarian/webServe.py:1459
 msgid "Too many failed attempts. Reset password or retry after 1 hour"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1459
+#: lazylibrarian/webServe.py:1462
 #, python-format
 msgid "Wrong password entered. You have %(count)s attempt left"
 msgid_plural "Wrong password entered. You have %(count)s attempts left"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lazylibrarian/webServe.py:1466
+#: lazylibrarian/webServe.py:1469
 msgid "Invalid user or password."
 msgstr ""
 
-#: lazylibrarian/webServe.py:1489
+#: lazylibrarian/webServe.py:1492
 msgid "Message not sent, please try again later"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1490
+#: lazylibrarian/webServe.py:1493
 msgid "No message sent, no return email address"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1508
+#: lazylibrarian/webServe.py:1511
 msgid "Manage User Accounts"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1548
+#: lazylibrarian/webServe.py:1551
 #, python-format
 msgid "Changed %(count)s feed"
 msgid_plural "Changed %(count)s feeds"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lazylibrarian/webServe.py:1601
+#: lazylibrarian/webServe.py:1604
 msgid "Unable to delete last administrator"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1603
+#: lazylibrarian/webServe.py:1606
 #, python-format
 msgid "User %(user)s deleted"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1604
+#: lazylibrarian/webServe.py:1607
 msgid "User not found"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1605
+#: lazylibrarian/webServe.py:1608
 msgid "No user!"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1652
+#: lazylibrarian/webServe.py:1655
 #, python-format
 msgid "New user NOT added: %(reason)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1655
+#: lazylibrarian/webServe.py:1658
 msgid "No username given"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1660 lazylibrarian/webServe.py:1711
+#: lazylibrarian/webServe.py:1663 lazylibrarian/webServe.py:1714
 msgid "Username already exists"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1664
+#: lazylibrarian/webServe.py:1667
 msgid "No fullname given"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1668
+#: lazylibrarian/webServe.py:1671
 msgid "No email given"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1672 lazylibrarian/webServe.py:1729
+#: lazylibrarian/webServe.py:1675 lazylibrarian/webServe.py:1732
 msgid "Invalid email given"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1677
+#: lazylibrarian/webServe.py:1680
 msgid "No permissions or invalid permissions given"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1680
+#: lazylibrarian/webServe.py:1683
 msgid "No password given"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1694
+#: lazylibrarian/webServe.py:1697
 #, python-format
 msgid "New user added: %(user)s: %(perm)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1696
+#: lazylibrarian/webServe.py:1699
 #, python-format
 msgid "Email sent to %(email)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1701
+#: lazylibrarian/webServe.py:1704
 msgid "New user NOT added"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1701 lazylibrarian/webServe.py:1846
+#: lazylibrarian/webServe.py:1704 lazylibrarian/webServe.py:1849
 #, python-format
 msgid "Failed to send email to %(email)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1735
+#: lazylibrarian/webServe.py:1738
 msgid "Invalid sendto email given"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1797
+#: lazylibrarian/webServe.py:1800
 msgid "Unable to remove last administrator"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1826
+#: lazylibrarian/webServe.py:1829
 msgid "Email does not match our records"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1828
+#: lazylibrarian/webServe.py:1831
 msgid "No email address registered"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1830 lazylibrarian/webServe.py:4400
+#: lazylibrarian/webServe.py:1833 lazylibrarian/webServe.py:4403
 msgid "No email address supplied"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1832
+#: lazylibrarian/webServe.py:1835
 msgid "Unknown username"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1834
+#: lazylibrarian/webServe.py:1837
 msgid "Who are you?"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1851
+#: lazylibrarian/webServe.py:1854
 #, python-format
 msgid "Password not reset: %(reason)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:1898
+#: lazylibrarian/webServe.py:1901
 msgid "Edit Series"
 msgstr ""
 
-#: lazylibrarian/webServe.py:2134
+#: lazylibrarian/webServe.py:2137
 #, python-format
 msgid "%(author)s Series"
 msgstr ""
 
-#: lazylibrarian/webServe.py:2231
+#: lazylibrarian/webServe.py:2234
 #, python-format
 msgid ""
 "Not a series id or link: \"%(series)s\". Use an id like HC12345, GR12345 "
 "or OL12345, or a Goodreads or LibraryThing series link."
 msgstr ""
 
-#: lazylibrarian/webServe.py:2237
+#: lazylibrarian/webServe.py:2240
 #, python-format
 msgid "Series %(series)s was not found at %(source)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:2240
+#: lazylibrarian/webServe.py:2243
 #, python-format
 msgid ""
 "Added series \"%(series)s\". Its books are being fetched in the "
 "background and will appear on the Series page when they are imported."
 msgstr ""
 
-#: lazylibrarian/webServe.py:2378
+#: lazylibrarian/webServe.py:2381
 #, python-format
 msgid "Mark Series '%(action)s' completed."
 msgstr ""
 
-#: lazylibrarian/webServe.py:2575
+#: lazylibrarian/webServe.py:2578
 msgid "Settings"
 msgstr ""
 
-#: lazylibrarian/webServe.py:2591
+#: lazylibrarian/webServe.py:2594
 msgid "Please set a contact email so users can make requests"
 msgstr ""
 
-#: lazylibrarian/webServe.py:2594
+#: lazylibrarian/webServe.py:2597
 msgid "Contact email looks invalid, please check"
 msgstr ""
 
-#: lazylibrarian/webServe.py:2598
+#: lazylibrarian/webServe.py:2601
 msgid "The default admin user is \"admin\" and password is \"admin\""
 msgstr ""
 
-#: lazylibrarian/webServe.py:2599
+#: lazylibrarian/webServe.py:2602
 msgid "This is insecure, please change it on Config -> User Admin"
 msgstr ""
 
-#: lazylibrarian/webServe.py:2832
+#: lazylibrarian/webServe.py:2835
 msgid "User Accounts"
 msgstr ""
 
-#: lazylibrarian/webServe.py:2919
+#: lazylibrarian/webServe.py:2922
 #, python-format
 msgid "Search Results: \"%(query)s\""
 msgstr ""
 
-#: lazylibrarian/webServe.py:3023
+#: lazylibrarian/webServe.py:3026
 #, python-format
 msgid "Mark Authors '%(action)s' completed."
 msgstr ""
 
-#: lazylibrarian/webServe.py:3448
+#: lazylibrarian/webServe.py:3451
 msgid "No library is enabled"
 msgstr ""
 
-#: lazylibrarian/webServe.py:3507
+#: lazylibrarian/webServe.py:3510
 msgid "Scan started"
 msgstr ""
 
-#: lazylibrarian/webServe.py:3510
+#: lazylibrarian/webServe.py:3513
 msgid "Unable to start the scan, check the log"
 msgstr ""
 
-#: lazylibrarian/webServe.py:3514
+#: lazylibrarian/webServe.py:3517
 #, python-format
 msgid "Author folder not found: %(dir)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:3659
+#: lazylibrarian/webServe.py:3662
 #, python-format
 msgid "%(library)s Search Results: \"%(query)s\""
 msgstr ""
 
-#: lazylibrarian/webServe.py:4353
+#: lazylibrarian/webServe.py:4356
 msgid "Request Error"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4392
+#: lazylibrarian/webServe.py:4395
 msgid "Message sent"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4393
+#: lazylibrarian/webServe.py:4396
 msgid "You will receive a reply by email"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4396
+#: lazylibrarian/webServe.py:4399
 msgid "Message not sent"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4397
+#: lazylibrarian/webServe.py:4400
 msgid "Please try again later"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4399
+#: lazylibrarian/webServe.py:4402
 msgid "Unable to send message"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4402
+#: lazylibrarian/webServe.py:4405
 msgid "Unknown user"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4405
+#: lazylibrarian/webServe.py:4408
 msgid "Nobody logged in?"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4718
+#: lazylibrarian/webServe.py:4721
 msgid "Please select which part to email"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4720
+#: lazylibrarian/webServe.py:4723
 msgid "Please select which part to download"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4776
+#: lazylibrarian/webServe.py:4779
 #, python-format
 msgid "Not available as %(type)s, only %(types)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4779 lazylibrarian/webServe.py:4810
+#: lazylibrarian/webServe.py:4782 lazylibrarian/webServe.py:4813
 msgid "Not Available"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4785
+#: lazylibrarian/webServe.py:4788
 msgid "Please select format to email"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4787
+#: lazylibrarian/webServe.py:4790
 msgid "Please select format to download"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4794
+#: lazylibrarian/webServe.py:4797
 msgid "Choose Type"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4808
+#: lazylibrarian/webServe.py:4811
 msgid "The file was not found in the library folder"
 msgstr ""
 
-#: lazylibrarian/webServe.py:4844
+#: lazylibrarian/webServe.py:4847
 msgid "Edit Author"
 msgstr ""
 
-#: lazylibrarian/webServe.py:5329
+#: lazylibrarian/webServe.py:5332
 msgid "Edit Book"
 msgstr ""
 
-#: lazylibrarian/webServe.py:5663
+#: lazylibrarian/webServe.py:5666
 #, python-format
 msgid "Mark Results '%(action)s' completed."
 msgstr ""
 
-#: lazylibrarian/webServe.py:5892
+#: lazylibrarian/webServe.py:5895
 #, python-format
 msgid "Mark Books '%(action)s' completed."
 msgstr ""
 
-#: lazylibrarian/webServe.py:5943 lazylibrarian/webServe.py:5987
-#: lazylibrarian/webServe.py:6014 lazylibrarian/webServe.py:6096
-#: lazylibrarian/webServe.py:6121
+#: lazylibrarian/webServe.py:5946 lazylibrarian/webServe.py:5990
+#: lazylibrarian/webServe.py:6017 lazylibrarian/webServe.py:6099
+#: lazylibrarian/webServe.py:6124
 #, python-format
 msgid "%(title)s (Top %(count)s)"
 msgstr ""
 
-#: lazylibrarian/webServe.py:6000
+#: lazylibrarian/webServe.py:6003
 msgid "Recently Downloaded Books"
 msgstr ""
 
-#: lazylibrarian/webServe.py:6003
+#: lazylibrarian/webServe.py:6006
 msgid "Recently Added Books"
 msgstr ""
 
-#: lazylibrarian/webServe.py:6047
+#: lazylibrarian/webServe.py:6050
 msgid "Active/Wanted Authors"
 msgstr ""
 
-#: lazylibrarian/webServe.py:6092
+#: lazylibrarian/webServe.py:6095
 msgid "Recent AudioBooks"
 msgstr ""
 
-#: lazylibrarian/webServe.py:6163
+#: lazylibrarian/webServe.py:6166
 msgid "Edit Comic"
 msgstr ""
 
-#: lazylibrarian/webServe.py:6989
+#: lazylibrarian/webServe.py:6992
 #, python-format
 msgid "Rename Magazine %(title)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:7008
+#: lazylibrarian/webServe.py:7011
 msgid "Insufficient information, need Old and New Title"
 msgstr ""
 
-#: lazylibrarian/webServe.py:7010
+#: lazylibrarian/webServe.py:7013
 #, python-format
 msgid "Title for %(title)s unchanged"
 msgstr ""
 
-#: lazylibrarian/webServe.py:7014
+#: lazylibrarian/webServe.py:7017
 msgid "Invalid new title, unable to rename"
 msgstr ""
 
-#: lazylibrarian/webServe.py:7019
+#: lazylibrarian/webServe.py:7022
 #, python-format
 msgid "Title %(title)s already exists, unable to rename"
 msgstr ""
 
-#: lazylibrarian/webServe.py:7031
+#: lazylibrarian/webServe.py:7034
 #, python-format
 msgid "Renamed %(old)s to %(new)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:7076
+#: lazylibrarian/webServe.py:7079
 msgid "Rename completed."
 msgstr ""
 
-#: lazylibrarian/webServe.py:7208
+#: lazylibrarian/webServe.py:7211
 msgid "Edit Issue"
 msgstr ""
 
-#: lazylibrarian/webServe.py:7823 lazylibrarian/webServe.py:8068
+#: lazylibrarian/webServe.py:7826 lazylibrarian/webServe.py:8071
 #, python-format
 msgid "Operation '%(action)s' completed."
 msgstr ""
 
-#: lazylibrarian/webServe.py:8179
+#: lazylibrarian/webServe.py:8182
 msgid "LazyLibrarian status is unknown"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8183
+#: lazylibrarian/webServe.py:8186
 msgid "LazyLibrarian is up to date"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8185
+#: lazylibrarian/webServe.py:8188
 #, python-format
 msgid "LazyLibrarian is behind by %(count)s commit"
 msgid_plural "LazyLibrarian is behind by %(count)s commits"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lazylibrarian/webServe.py:8191
+#: lazylibrarian/webServe.py:8194
 msgid "Update needs manual installation"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8193
+#: lazylibrarian/webServe.py:8196
 msgid "LazyLibrarian version is unknown"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8194
+#: lazylibrarian/webServe.py:8197
 #, python-format
 msgid "Your version (%(version)s) is not recognized at %(repo)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8314
+#: lazylibrarian/webServe.py:8317
 msgid "LazyLibrarian is updating..."
 msgstr ""
 
-#: lazylibrarian/webServe.py:8315
+#: lazylibrarian/webServe.py:8318
 msgid "Updating"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8505
+#: lazylibrarian/webServe.py:8508
 #, python-format
 msgid "Importing csv (background task) from %(file)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8509
+#: lazylibrarian/webServe.py:8512
 #, python-format
 msgid "No %(library)s CSV file in [%(folder)s]"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8513
+#: lazylibrarian/webServe.py:8516
 #, python-format
 msgid "Unable to complete the import: %(error)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8517
+#: lazylibrarian/webServe.py:8520
 msgid "CSV import is already running"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8540
+#: lazylibrarian/webServe.py:8543
 msgid "LazyLibrarian is closed"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8541
+#: lazylibrarian/webServe.py:8544
 msgid "Close library"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8551
+#: lazylibrarian/webServe.py:8554
 msgid "LazyLibrarian is reopening..."
 msgstr ""
 
-#: lazylibrarian/webServe.py:8552
+#: lazylibrarian/webServe.py:8555
 msgid "Reopen library"
 msgstr ""
 
-#: lazylibrarian/webServe.py:8661
+#: lazylibrarian/webServe.py:8664
 msgid "Log"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9015
+#: lazylibrarian/webServe.py:9018
 msgid "BookID not found"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9017
+#: lazylibrarian/webServe.py:9020
 msgid "No Description"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9029
+#: lazylibrarian/webServe.py:9032
 #, python-format
 msgid "Reason: %(reason)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9041
+#: lazylibrarian/webServe.py:9044
 #, python-format
 msgid "Title: %(value)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9042
+#: lazylibrarian/webServe.py:9045
 #, python-format
 msgid "Type: %(value)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9043
+#: lazylibrarian/webServe.py:9046
 #, python-format
 msgid "Date: %(value)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9044
+#: lazylibrarian/webServe.py:9047
 #, python-format
 msgid "Size: %(value)s Mb"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9045
+#: lazylibrarian/webServe.py:9048
 #, python-format
 msgid "Provider: %(value)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9046
+#: lazylibrarian/webServe.py:9049
 #, python-format
 msgid "Downloader: %(value)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9047
+#: lazylibrarian/webServe.py:9050
 #, python-format
 msgid "DownloadID: %(value)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9048
+#: lazylibrarian/webServe.py:9051
 #, python-format
 msgid "URL: %(value)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9052
+#: lazylibrarian/webServe.py:9055
 #, python-format
 msgid "File: %(value)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9056
+#: lazylibrarian/webServe.py:9059
 #, python-format
 msgid "Error: %(value)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9267
+#: lazylibrarian/webServe.py:9270
 msgid "Switched on, you can turn it off again in the config"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9386
+#: lazylibrarian/webServe.py:9389
 #, python-format
 msgid "%(name)s test FAILED, bad parameter: %(param)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9395
+#: lazylibrarian/webServe.py:9398
 #, python-format
 msgid "%(name)s test FAILED: %(reason)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9398
+#: lazylibrarian/webServe.py:9401
 #, python-format
 msgid "%(name)s test FAILED, check debug log"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9400
+#: lazylibrarian/webServe.py:9403
 #, python-format
 msgid "%(name)s test PASSED"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9406
+#: lazylibrarian/webServe.py:9409
 #, python-format
 msgid "%(name)s test PASSED, found %(result)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9409
+#: lazylibrarian/webServe.py:9412
 msgid "Invalid or missing name in testprovider"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9421
+#: lazylibrarian/webServe.py:9424
 #, python-format
 msgid "Cleared %(count)s blocked provider"
 msgid_plural "Cleared %(count)s blocked providers"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lazylibrarian/webServe.py:9512
+#: lazylibrarian/webServe.py:9515
 #, python-format
 msgid "Deleted download counter for %(count)s provider"
 msgid_plural "Deleted download counter for %(count)s providers"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lazylibrarian/webServe.py:9533
+#: lazylibrarian/webServe.py:9536
 msgid "No downloads"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9541
+#: lazylibrarian/webServe.py:9544
 msgid "Calibre Sync is already running"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9550
+#: lazylibrarian/webServe.py:9553
 msgid "No userid found"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9773 lazylibrarian/webServe.py:9839
-#: lazylibrarian/webServe.py:9861 lazylibrarian/webServe.py:9888
-#: lazylibrarian/webServe.py:9925 lazylibrarian/webServe.py:9952
-#: lazylibrarian/webServe.py:9979 lazylibrarian/webServe.py:10006
-#: lazylibrarian/webServe.py:10032 lazylibrarian/webServe.py:10290
-#: lazylibrarian/webServe.py:10386 lazylibrarian/webServe.py:10424
-#: lazylibrarian/webServe.py:10460 lazylibrarian/webServe.py:10503
-#: lazylibrarian/webServe.py:10544 lazylibrarian/webServe.py:10583
-#: lazylibrarian/webServe.py:10619 lazylibrarian/webServe.py:10637
-#: lazylibrarian/webServe.py:10673 lazylibrarian/webServe.py:10695
-#: lazylibrarian/webServe.py:10708
+#: lazylibrarian/webServe.py:9776 lazylibrarian/webServe.py:9842
+#: lazylibrarian/webServe.py:9864 lazylibrarian/webServe.py:9891
+#: lazylibrarian/webServe.py:9928 lazylibrarian/webServe.py:9955
+#: lazylibrarian/webServe.py:9982 lazylibrarian/webServe.py:10009
+#: lazylibrarian/webServe.py:10035 lazylibrarian/webServe.py:10293
+#: lazylibrarian/webServe.py:10389 lazylibrarian/webServe.py:10427
+#: lazylibrarian/webServe.py:10463 lazylibrarian/webServe.py:10506
+#: lazylibrarian/webServe.py:10547 lazylibrarian/webServe.py:10586
+#: lazylibrarian/webServe.py:10622 lazylibrarian/webServe.py:10640
+#: lazylibrarian/webServe.py:10676 lazylibrarian/webServe.py:10698
+#: lazylibrarian/webServe.py:10711
 #, python-format
 msgid "%(name)s failed, bad parameter: %(param)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9796
+#: lazylibrarian/webServe.py:9799
 msgid "Key verification successful"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9797
+#: lazylibrarian/webServe.py:9800
 msgid "Unable to verify key"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9798
+#: lazylibrarian/webServe.py:9801
 msgid "No key provided"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9807
+#: lazylibrarian/webServe.py:9810
 msgid "Tweet successful, check your twitter to make sure it worked"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9808
+#: lazylibrarian/webServe.py:9811
 msgid "Error sending tweet"
-msgstr ""
-
-#: lazylibrarian/webServe.py:9837 lazylibrarian/webServe.py:9950
-#: lazylibrarian/webServe.py:9977 lazylibrarian/webServe.py:10004
-#, python-format
-msgid "Test %(name)s notice sent successfully"
 msgstr ""
 
 #: lazylibrarian/webServe.py:9840 lazylibrarian/webServe.py:9953
 #: lazylibrarian/webServe.py:9980 lazylibrarian/webServe.py:10007
 #, python-format
+msgid "Test %(name)s notice sent successfully"
+msgstr ""
+
+#: lazylibrarian/webServe.py:9843 lazylibrarian/webServe.py:9956
+#: lazylibrarian/webServe.py:9983 lazylibrarian/webServe.py:10010
+#, python-format
 msgid "Test %(name)s notice failed"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9859 lazylibrarian/webServe.py:9886
-#: lazylibrarian/webServe.py:9923 lazylibrarian/webServe.py:10034
+#: lazylibrarian/webServe.py:9862 lazylibrarian/webServe.py:9889
+#: lazylibrarian/webServe.py:9926 lazylibrarian/webServe.py:10037
 #, python-format
 msgid "%(name)s notification successful"
 msgstr ""
 
-#: lazylibrarian/webServe.py:9862 lazylibrarian/webServe.py:9889
-#: lazylibrarian/webServe.py:9926 lazylibrarian/webServe.py:10030
+#: lazylibrarian/webServe.py:9865 lazylibrarian/webServe.py:9892
+#: lazylibrarian/webServe.py:9929 lazylibrarian/webServe.py:10033
 #, python-format
 msgid "%(name)s notification failed"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10053
+#: lazylibrarian/webServe.py:10056
 msgid "Custom notification failed"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10055
+#: lazylibrarian/webServe.py:10058
 #, python-format
 msgid "Custom notification failed, bad parameter: %(param)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10057
+#: lazylibrarian/webServe.py:10060
 msgid "Custom notification successful"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10115
+#: lazylibrarian/webServe.py:10118
 msgid "Email notification failed"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10117
+#: lazylibrarian/webServe.py:10120
 #, python-format
 msgid "Email notification failed, bad parameter: %(param)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10119
+#: lazylibrarian/webServe.py:10122
 msgid "Email notification successful, check your email"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10247
+#: lazylibrarian/webServe.py:10250
 msgid "Manage AudioBooks"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10247
+#: lazylibrarian/webServe.py:10250
 msgid "Manage eBooks"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10311
+#: lazylibrarian/webServe.py:10314
 msgid "Deluge: Daemon connection successful"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10317
+#: lazylibrarian/webServe.py:10320
 msgid "Deluge daemon seems to have no labels set"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10327
+#: lazylibrarian/webServe.py:10330
 #, python-format
 msgid "Label [%(label)s] was added"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10331
+#: lazylibrarian/webServe.py:10334
 #, python-format
 msgid "Label [%(label)s] is valid"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10337
+#: lazylibrarian/webServe.py:10340
 msgid "Deluge: Daemon connection FAILED"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10340
+#: lazylibrarian/webServe.py:10343
 msgid "Check Deluge daemon HOST and PORT settings"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10342
+#: lazylibrarian/webServe.py:10345
 msgid "Invalid USERNAME or PASSWORD"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10657 lazylibrarian/webServe.py:10680
+#: lazylibrarian/webServe.py:10660 lazylibrarian/webServe.py:10683
 #, python-format
 msgid "Found %(name)s version %(version)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10660 lazylibrarian/webServe.py:10682
+#: lazylibrarian/webServe.py:10663 lazylibrarian/webServe.py:10685
 #, python-format
 msgid "%(command)s failed: %(error)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10713
+#: lazylibrarian/webServe.py:10716
 #, python-format
 msgid "Preprocessor returned %(rc)s: res[%(res)s] err[%(err)s]"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10716
+#: lazylibrarian/webServe.py:10719
 msgid "No preprocessor set in config"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10770
+#: lazylibrarian/webServe.py:10773
 #, python-format
 msgid "Emailed file %(file)s to %(addresses)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10774
+#: lazylibrarian/webServe.py:10777
 #, python-format
 msgid "Failed to email file %(file)s to %(addresses)s"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10776
+#: lazylibrarian/webServe.py:10779
 msgid "Send file"
 msgstr ""
 
-#: lazylibrarian/webServe.py:10832
+#: lazylibrarian/webServe.py:10835
 msgid "Thank you for enabling Telemetry"
 msgstr ""
 
