@@ -356,6 +356,23 @@ def make_dirs(dest_path, new=False) -> bool:
     return True
 
 
+def _hardlink(src: str, dst: str) -> bool:
+    """ Try to hard link src to dst instead of copying. Return True on success.
+        Return False (caller falls back to a normal copy) if src and dst are on
+        different filesystems or the filesystem can't hard link """
+    logger = logging.getLogger(__name__)
+    try:
+        if os.path.lexists(syspath(dst)):
+            if os.path.samefile(syspath(src), syspath(dst)):
+                return True
+            os.remove(syspath(dst))  # copyfile would overwrite, so do the same
+        os.link(syspath(src), syspath(dst))
+        return True
+    except (OSError, NotImplementedError) as e:
+        logger.debug(f"Hard link failed ({e}), falling back to copy")
+        return False
+
+
 def safe_move(src, dst, action='move'):
     """ Move or copy or symlink src to dst
         Retry without accents if unicode error as some file systems can't handle (some) accents
@@ -371,7 +388,8 @@ def safe_move(src, dst, action='move'):
     while action:  # might have more than one problem...
         try:
             if action == 'copy':
-                shutil.copyfile(syspath(src), syspath(dst))
+                if not (DIRS.config['DESTINATION_HARDLINK'] and _hardlink(src, dst)):
+                    shutil.copyfile(syspath(src), syspath(dst))
             elif action == 'symlink':
                 os.symlink(syspath(src), syspath(dst))
             elif path_isdir(src) and dst.startswith(src):

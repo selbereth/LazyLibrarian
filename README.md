@@ -64,3 +64,10 @@ LinuxServer docker is multi-arch and works on X86_64, armhf and aarch64 (calibre
 The dockers can be upgraded using the lazylibrarian internal upgrade mechanism
 
 [![Buy Me a Coffee](https://img.icons8.com/?size=24&id=gEtADbEGxPM2&format=png&color=000000) Buy Me a Coffee](https://buymeacoffee.com/philbormang)
+
+## selbereth fork
+
+Fork of the upstream GitLab project (https://gitlab.com/LazyLibrarian/LazyLibrarian), branch `selbereth`, with:
+
+- **Hard link instead of copy** (`DESTINATION_HARDLINK`, Config > Processing, bookstrap UI, next to "Keep original files"). With "Keep original files" on, post-processing hard links the book into the library instead of copying it: no extra disk space, and the torrent keeps seeding. Falls back to a normal copy across filesystems.
+- Docker image `ghcr.io/selbereth/lazylibrarian`: the linuxserver.io image with this source copied over `/app/lazylibrarian`, built by GitHub Actions on push to `selbereth`.

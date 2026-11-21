@@ -239,6 +239,7 @@ BASE_DEFAULTS: list[ConfigItem] = [
     ConfigStr('NZBGet', 'NZBGET_REMOTE', ''),
     ConfigStr('NZBGet', 'NZBGET_LOCAL', ''),
     ConfigBool('General', 'DESTINATION_COPY', 0),
+    ConfigBool('General', 'DESTINATION_HARDLINK', 0),
     ConfigStr('General', 'EBOOK_DIR', ''),
     ConfigStr('General', 'AUDIO_DIR', ''),
     ConfigStr('General', 'ALTERNATE_DIR', ''),

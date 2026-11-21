@@ -2802,6 +2802,13 @@
                     <span class="help-block">${_('Copies downloads into the library instead of moving them, the downloader keeps its files (to go on seeding, for example).')}</span>
                   </div>
                   <div class="checkbox">
+                    <% checked = 'checked="checked"' if CONFIG['DESTINATION_HARDLINK'] else '' %>
+                    <label for="destination_hardlink">
+                      <input type="checkbox" id="destination_hardlink" name="destination_hardlink" value="1" ${checked} />
+                      ${_('Hard link instead of copy')}</label>
+                    <span class="help-block">${_('Only used with Keep original files. Links the book into the library instead of copying it, so it takes no extra disk space. Falls back to a normal copy if the library is on a different filesystem.')}</span>
+                  </div>
+                  <div class="checkbox">
                     <% checked = 'checked="checked"' if CONFIG['ONE_FORMAT'] else '' %>
                     <label for="one_format">
                       <input type="checkbox" id="one_format" name="one_format" value="1" ${checked} />
