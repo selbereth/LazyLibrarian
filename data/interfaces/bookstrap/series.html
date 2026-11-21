@@ -85,6 +85,17 @@
             %endfor
           </select>
         </div>
+        %if len(languages) > 1:
+        <div class="form-group">
+          <label for="chooselanguage" class="control-label">${_('Language')}</label>
+          <select class="form-control input-sm" name="chooselanguage" id="chooselanguage">
+            <option value="">${_('All')}</option>
+            %for language in languages:
+            <option value="${language['BookLang'] | h}">${language['label'] | h}</option>
+            %endfor
+          </select>
+        </div>
+        %endif
       </div>
       %if CONFIG['TOGGLES']:
         <div class="toggles col-xs-12 col-sm-7 text-right">
@@ -170,12 +181,21 @@
           if (event.key === "Enter") { reveal(); }
         });
 
-        $('#whichStatus').change(function(){
+        var booklang = ${js(booklang or '')};
+        function seriesUrl(status, lang) {
+            var url = 'series?which_status=' + encodeURIComponent(status) + '&active=${active}';
             %if authorid != None:
-               window.location = 'series?authorid=${authorid}&which_status=' + $(this).val() + '&active=${active}'
-            %else:
-               window.location = 'series?which_status=' + $(this).val() + '&active=${active}'
+            url += '&authorid=${authorid}';
             %endif
+            if (lang) { url += '&booklang=' + encodeURIComponent(lang); }
+            return url;
+        }
+        $('#whichStatus').change(function(){
+            window.location = seriesUrl($(this).val(), booklang);
+        })
+        $('#chooselanguage').val(booklang);
+        $('#chooselanguage').change(function(){
+            window.location = seriesUrl($('#whichStatus').val(), $(this).val());
         })
 
         var oTable = $('#book_table').DataTable(
@@ -246,7 +266,7 @@
                 "sPaginationType": "full_numbers",
                 "aaSorting": [[3, 'desc']],
                 "bServerSide": true,
-                "sAjaxSource": 'get_series?whichStatus=${whichStatus}&AuthorID=${authorid}&active=${active}',
+                "sAjaxSource": 'get_series?whichStatus=${whichStatus}&AuthorID=${authorid}&active=${active}&booklang=' + encodeURIComponent(booklang),
                 "bFilter": true,
                 "aLengthMenu": [[5, 10, 15, 25, 50, 100, 500, 1000, 5000, -1], [5, 10, 15, 25, 50, 100, 500, 1000, 5000, ${_js('All')}]],
                 "iDisplayLength": ${CONFIG['DISPLAYLENGTH']},

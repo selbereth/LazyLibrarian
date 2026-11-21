@@ -2013,6 +2013,14 @@ class WebInterface:
                 cmd += " and seriesauthors.AuthorID=?"
                 args.append(author_id)
 
+            # series with at least one book in the chosen language(s)
+            lang_cond, lang_args = None, []
+            booklang = kwargs.get('booklang') or ''
+            if booklang and booklang != 'None':
+                lang_cond, lang_args = language_filter_sql(booklang, 'books.BookLang')
+                cmd += f" and member.BookID IN (SELECT BookID FROM books WHERE {lang_cond})"
+                args.extend(lang_args)
+
             myseries = []
             db = database.DBConnection()
             if userid and userprefs & lazylibrarian.pref_myseries:
@@ -2092,11 +2100,13 @@ class WebInterface:
                 db = database.DBConnection()
                 try:
                     for row in rows:
+                        # with a language filter, the covers of the books in that language
                         res = db.select("SELECT BookImg FROM member,books WHERE member.BookID=books.BookID "
                                         "AND member.SeriesID=? AND BookImg IS NOT NULL AND BookImg != '' "
                                         "AND BookImg NOT LIKE '%nocover%' "
+                                        + (f"AND {lang_cond} " if lang_cond else "") +
                                         "ORDER BY SeriesNum IS NULL OR SeriesNum = '', CAST(SeriesNum AS REAL) LIMIT 3",
-                                        (row[0],))
+                                        (row[0], *lang_args))
                         row.append([r['BookImg'] for r in res])
                 finally:
                     db.close()
@@ -2124,22 +2134,32 @@ class WebInterface:
 
     @cherrypy.expose
     @require_auth()
-    def series(self, authorid=None, which_status=None, active=False):
+    def series(self, authorid=None, which_status=None, active=False, booklang=None):
         self.check_permitted(lazylibrarian.perm_series, redirect_unauth=True)
         title = i18n.gettext('Series')
-        if authorid:
-            db = database.DBConnection()
-            try:
+        if not booklang or booklang == 'None':
+            booklang = None
+        match = None
+        db = database.DBConnection()
+        try:
+            if authorid:
                 match = db.match('SELECT AuthorName from authors WHERE AuthorID=?', (authorid,))
-            finally:
-                db.close()
+                langs = db.select("SELECT DISTINCT BookLang FROM books,member,seriesauthors WHERE "
+                                  "books.BookID=member.BookID AND member.SeriesID=seriesauthors.SeriesID "
+                                  "AND seriesauthors.AuthorID=?", (authorid,))
+            else:
+                langs = db.select("SELECT DISTINCT BookLang FROM books,member WHERE books.BookID=member.BookID")
+        finally:
+            db.close()
+        languages = language_filter_options(langs)
+        if authorid:
             if match:
                 title = i18n.gettext('%(author)s Series') % {'author': match['AuthorName']}
             if '&' in title and '&amp;' not in title:
                 title = title.replace('&', '&amp;')
 
         return serve_template(templatename="series.html", title=title, authorid=authorid, series=[],
-                              whichStatus=which_status, active=active)
+                              whichStatus=which_status, active=active, languages=languages, booklang=booklang)
 
     @cherrypy.expose
     @require_auth()
