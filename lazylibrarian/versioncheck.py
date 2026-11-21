@@ -17,11 +17,13 @@ import os
 import platform
 import re
 import subprocess
+import sys
 import tarfile
 import tempfile
 import threading
 import time
 from shutil import move, rmtree
+from urllib.parse import quote
 
 from curl_cffi import requests
 
@@ -315,6 +317,40 @@ def git_commits(*logs: list, branch: str = '') -> list | None:
     return None
 
 
+def remote_python_requirement(branch: str) -> tuple[int, int] | None:
+    """ Minimum python (major, minor) the remote branch declares in pyproject.toml requires-python,
+        or None if it can't be read """
+    logger = logging.getLogger(__name__)
+    url = (f"{whatsnew.project_url()}/repository/files/pyproject.toml/raw"
+           f"?ref={quote(branch, safe='')}")
+    try:
+        timeout = CONFIG.get_int('HTTP_TIMEOUT') or 30
+        verify = (CONFIG['SSL_CERTS'] or True) if CONFIG.get_bool('SSL_VERIFY') else False
+        r = requests.get(url, timeout=timeout, proxies=proxy_list(), impersonate='chrome', verify=verify)
+        if r.status_code != 200:
+            logger.debug(f"Reading requires-python: {url} returned {r.status_code}")
+            return None
+        match = re.search(r'^\s*requires-python\s*=\s*[\"\']\s*>=\s*(\d+)\.(\d+)', r.text, re.MULTILINE)
+        if match:
+            return int(match.group(1)), int(match.group(2))
+        logger.debug(f"No requires-python found in {url}")
+    except Exception as err:
+        logger.debug(f"Reading requires-python from {url} failed, {type(err).__name__}: {err}")
+    return None
+
+
+def python_too_old_for_update() -> str:
+    """ A message if the running python is older than the update needs, else empty.
+        Updating anyway would leave an install that crashes at startup and can't update itself again.
+        If the requirement can't be read we don't block the update """
+    required = remote_python_requirement(git_remote_branch())
+    if required and sys.version_info[:2] < required:
+        return (f"Update needs Python {required[0]}.{required[1]} or later, "
+                f"this is Python {sys.version_info[0]}.{sys.version_info[1]}. "
+                f"Please upgrade Python before updating LazyLibrarian")
+    return ''
+
+
 def check_for_updates():
     """ Called at startup, from webserver with thread name WEBSERVER, or as a cron job """
     logger = logging.getLogger(__name__)
@@ -357,6 +393,12 @@ def check_for_updates():
             if not suppress and '** MANUAL **' in lazylibrarian.COMMIT_LIST:
                 suppress = True
                 logger.warning('Suppressed auto-update as manual install needed')
+
+            if not suppress:
+                msg = python_too_old_for_update()
+                if msg:
+                    suppress = True
+                    logger.warning(f'Suppressed auto-update: {msg}')
 
             if not suppress:
                 plural = ''
@@ -582,6 +624,11 @@ def update():
             msg += ' please rebuild your docker container instead'
             upgradelog.write(f"{time.ctime()} {msg}\n")
             logger.info(msg)
+            return False
+        msg = python_too_old_for_update()
+        if msg:
+            upgradelog.write(f"{time.ctime()} {msg}\n")
+            logger.warning(msg)
             return False
         try:
             # try to create a backup in case the upgrade is faulty...
