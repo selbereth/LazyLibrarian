@@ -333,6 +333,8 @@ def language(lang):
 
 # the language the web interface was last shown in, used for notifications when UI_LANGUAGE is auto
 _last_ui_language = ''
+# every language the web interface has been shown in since startup, for telemetry
+_shown_ui_languages = set()
 
 
 def remember_ui_language(lang):
@@ -340,10 +342,16 @@ def remember_ui_language(lang):
     global _last_ui_language
     if lang and lang in available_languages():
         _last_ui_language = lang
+        _shown_ui_languages.add(lang)
 
 
 def last_ui_language():
     return _last_ui_language
+
+
+def shown_ui_languages():
+    """ The languages web pages have actually been shown in since startup, sorted """
+    return sorted(_shown_ui_languages)
 
 
 def resolve_notify_language(setting, ui_setting, last_ui=''):
