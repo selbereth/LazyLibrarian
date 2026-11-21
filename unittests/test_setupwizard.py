@@ -316,3 +316,19 @@ class SetupWizardTest(LLTestCaseWithConfigandDIRS):
         self.assertEqual(setupwizard.new_source_news('', self.config)['key'], 'BNE_API')
         self.config.set_bool('BNE_API', True)
         self.assertIsNone(setupwizard.new_source_news('es', self.config))
+
+    def test_french_wizard_offers_bnf(self):
+        sources = next(step for step in presets_for('FR', config=self.config) if any(
+            row['key'] == 'BOOK_API' for row in step['rows']))
+        row = next(row for row in sources['rows'] if row['key'] == 'BNF_API')
+        self.assertTrue(row['proposed'])
+
+    def test_new_source_news_french(self):
+        self.config.set_bool('BNF_API', False)
+        self.config.set_csv('IMP_PREFLANG', 'en, eng, English')
+        self.assertIsNone(setupwizard.new_source_news('en', self.config))
+        self.assertEqual(setupwizard.new_source_news('fr', self.config)['key'], 'BNF_API')
+        self.config.set_csv('IMP_PREFLANG', 'en, French')
+        self.assertEqual(setupwizard.new_source_news('', self.config)['key'], 'BNF_API')
+        self.config.set_bool('BNF_API', True)
+        self.assertIsNone(setupwizard.new_source_news('fr', self.config))

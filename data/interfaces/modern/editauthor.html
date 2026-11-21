@@ -62,7 +62,7 @@
     title_search = 'search?' + urlencode({'searchfor': v('AuthorName')})
     title_sources = [(key, label) for key, label in (('GB_API', _('Search Google Books')), ('DNB_API', _('Search DNB')),
                                                     ('BN_API', _('Search BN')), ('KB_API', _('Search KB')),
-                                                    ('BNE_API', _('Search BNE')))
+                                                    ('BNE_API', _('Search BNE')), ('BNF_API', _('Search BnF')))
                      if CONFIG[key]]
 %>
 <div class="lle" x-data="llEditAuthor">
