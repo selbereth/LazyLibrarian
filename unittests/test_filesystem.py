@@ -9,6 +9,7 @@ import sys
 import tempfile
 import mock
 import unittest
+import unittest.mock
 import logging
 
 from unittests.unittesthelpers import LLTestCaseWithConfigandDIRS
@@ -235,6 +236,68 @@ class FilesystemTest(LLTestCaseWithConfigandDIRS):
         filesystem.safe_move(file1, file2)
         self.assertFalse(filesystem.path_isfile(file1), 'File1 must not exist after moving to file2')
         self.assertTrue(filesystem.path_isfile(file2), 'File2 must exist after move')
+
+    def _hardlink_setup(self, enabled):
+        """ Make a source file in the tmp dir and set DESTINATION_HARDLINK; restore it on cleanup """
+        old = DIRS.config['DESTINATION_HARDLINK']
+        self.addCleanup(DIRS.config.set_bool, 'DESTINATION_HARDLINK', old)
+        DIRS.config.set_bool('DESTINATION_HARDLINK', enabled)
+        src = DIRS.get_tmpfilename('tst-hl-src')
+        with open(src, 'w') as f:
+            f.write('hello')
+        self.addCleanup(filesystem.remove_file, src)
+        return src
+
+    def test_safe_copy_hardlink(self):
+        src = self._hardlink_setup(True)
+        dst = DIRS.get_tmpfilename('tst-hl-dst')
+        self.addCleanup(filesystem.remove_file, dst)
+        self.assertEqual(filesystem.safe_copy(src, dst), dst)
+        self.assertTrue(os.path.samefile(src, dst), 'Expected dst to be a hard link to src')
+        self.assertEqual(os.stat(src).st_nlink, 2)
+
+        # copying again over an existing link must work and leave one link
+        filesystem.safe_copy(src, dst)
+        self.assertTrue(os.path.samefile(src, dst))
+        self.assertEqual(os.stat(src).st_nlink, 2)
+
+    def test_safe_copy_hardlink_replaces_existing_file(self):
+        src = self._hardlink_setup(True)
+        dst = DIRS.get_tmpfilename('tst-hl-existing')
+        self.addCleanup(filesystem.remove_file, dst)
+        with open(dst, 'w') as f:
+            f.write('old content')
+        filesystem.safe_copy(src, dst)
+        self.assertTrue(os.path.samefile(src, dst))
+        with open(dst) as f:
+            self.assertEqual(f.read(), 'hello')
+
+    def test_safe_copy_hardlink_disabled(self):
+        src = self._hardlink_setup(False)
+        dst = DIRS.get_tmpfilename('tst-hl-off')
+        self.addCleanup(filesystem.remove_file, dst)
+        filesystem.safe_copy(src, dst)
+        self.assertFalse(os.path.samefile(src, dst), 'Expected a real copy when hard links are disabled')
+        with open(dst) as f:
+            self.assertEqual(f.read(), 'hello')
+
+    def test_safe_copy_hardlink_falls_back_to_copy(self):
+        src = self._hardlink_setup(True)
+        dst = DIRS.get_tmpfilename('tst-hl-fallback')
+        self.addCleanup(filesystem.remove_file, dst)
+        with unittest.mock.patch('os.link', side_effect=OSError(18, 'Invalid cross-device link')):
+            filesystem.safe_copy(src, dst)
+        self.assertFalse(os.path.samefile(src, dst), 'Expected a real copy when linking fails')
+        with open(dst) as f:
+            self.assertEqual(f.read(), 'hello')
+
+    def test_safe_move_ignores_hardlink_setting(self):
+        src = self._hardlink_setup(True)
+        dst = DIRS.get_tmpfilename('tst-hl-move')
+        self.addCleanup(filesystem.remove_file, dst)
+        filesystem.safe_move(src, dst)
+        self.assertFalse(filesystem.path_isfile(src), 'Move must remove the source')
+        self.assertEqual(os.stat(dst).st_nlink, 1)
 
     def test_any_file(self):
         anyfile = filesystem.any_file(get_directory("Testdata"), 'ini')
