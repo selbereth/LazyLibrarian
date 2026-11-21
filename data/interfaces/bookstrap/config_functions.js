@@ -1133,6 +1133,14 @@
             });
         });
 
+        $('#bnf_api').on('click', function() {
+            let status = $("#bnf_api").prop("checked") ? 'True' : ''
+            $.get('bnf_api_changed', {'status': status},
+            function(data) {
+                location.reload();
+            });
+        });
+
         $('#dbk_api').on('click', function() {
             let status = $("#dbk_api").prop("checked") ? 'True' : ''
             $.get('dbk_api_changed', {'status': status},

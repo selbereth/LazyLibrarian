@@ -138,6 +138,7 @@ class EbookMetadata(BookMetadata):
     bn_id: str = ""
     kb_id: str = ""
     bne_id: str = ""
+    bnf_id: str = ""
     dbk_id: str = ""
     ran_id: str = ""
 
@@ -307,7 +308,7 @@ def prepare_book_metadata(book_id: str, book_type: str, db) -> EbookMetadata | N
     query = (
         "SELECT AuthorName,BookName,BookDesc,BookIsbn,BookImg,BookDate,BookLang,BookPub,BookRate,"
         "Requester,AudioRequester,BookGenre,Narrator,"
-        "books.gr_id,books.ol_id,books.gb_id,books.hc_id,books.dnb_id,books.bn_id,books.kb_id,books.bne_id,books.dbk_id,books.ran_id "
+        "books.gr_id,books.ol_id,books.gb_id,books.hc_id,books.dnb_id,books.bn_id,books.kb_id,books.bne_id,books.bnf_id,books.dbk_id,books.ran_id "
         "from books,authors WHERE BookID=? and books.AuthorID = authors.AuthorID"
     )
     result = db.match(query, (book_id,))
@@ -363,6 +364,7 @@ def prepare_book_metadata(book_id: str, book_type: str, db) -> EbookMetadata | N
         bn_id=book_data.get("bn_id", ""),
         kb_id=book_data.get("kb_id", ""),
         bne_id=book_data.get("bne_id", ""),
+        bnf_id=book_data.get("bnf_id", ""),
         dbk_id=book_data.get("dbk_id", ""),
         ran_id=book_data.get("ran_id", ""),
     )

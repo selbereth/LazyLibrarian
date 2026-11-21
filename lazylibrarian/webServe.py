@@ -977,7 +977,7 @@ class WebInterface:
             displaylength = int(iDisplayLength)
             CONFIG.set_int('DISPLAYLENGTH', displaylength)
 
-            # Sources that expose a per-author ID (unlike GoogleBooks/DNB/BN/KB/BNE, which are
+            # Sources that expose a per-author ID (unlike GoogleBooks/DNB/BN/KB/BNE/BNF, which are
             # book-search-only - their author_key is the plain 'authorid' placeholder,
             # not a real per-source column). Derived from INFOSOURCES so a new such
             # source needs no change here or in the badge fallback below.
@@ -3164,7 +3164,7 @@ class WebInterface:
         # dnb_id even though those aren't author-linkable sources), counted in Python
         # rather than one SQL query per source since per-author book counts are small.
         # Column list is derived from INFOSOURCES (single source of truth, see !1850
-        # review) instead of a hand-duplicated tuple. DNB/BN/KB/BNE are excluded from the *count*
+        # review) instead of a hand-duplicated tuple. DNB/BN/KB/BNE/BNF are excluded from the *count*
         # loop below (but stay in book_source_cols for overlap) because they have no
         # dedicated row in author_detail.html - unlike GoogleBooks, which also has no
         # author entity of its own but does get a row, so it stays in both.
@@ -3173,7 +3173,7 @@ class WebInterface:
         book_rows = db.select(
             f"SELECT {','.join(book_source_cols)} from books WHERE AuthorID=?", (authorid,))
         source_book_counts = {}
-        for col in (c for c in book_source_cols if c not in ('dnb_id', 'bn_id', 'kb_id', 'bne_id')):
+        for col in (c for c in book_source_cols if c not in ('dnb_id', 'bn_id', 'kb_id', 'bne_id', 'bnf_id')):
             count = 0
             overlap = 0
             for row in book_rows:
@@ -3325,7 +3325,7 @@ class WebInterface:
     def book_refresh_source_priority():
         """ Priority order for picking which single source to refresh a book from -
         author-linkable sources (INFOSOURCES's author_key, richer/more curated data)
-        before book-search-only ones (GoogleBooks/DNB/BN/KB/BNE), each group in INFOSOURCES'
+        before book-search-only ones (GoogleBooks/DNB/BN/KB/BNE/BNF), each group in INFOSOURCES'
         own order. Every source implements the same add_bookid_to_db(bookid,
         bookstatus, audiostatus, reason) interface (see bookdict.py's docstring), so
         this can dispatch generically rather than needing per-source logic.
@@ -3344,7 +3344,7 @@ class WebInterface:
         self.check_permitted(lazylibrarian.perm_force)
         logger = logging.getLogger(__name__)
         db = database.DBConnection()
-        book = db.match("SELECT BookName,Manual,gr_id,ol_id,hc_id,ran_id,dnb_id,bn_id,kb_id,bne_id,dbk_id,gb_id FROM books WHERE BookID=?",
+        book = db.match("SELECT BookName,Manual,gr_id,ol_id,hc_id,ran_id,dnb_id,bn_id,kb_id,bne_id,bnf_id,dbk_id,gb_id FROM books WHERE BookID=?",
                         (bookid,))
         db.close()
         if not book:
@@ -7598,12 +7598,12 @@ class WebInterface:
                 return self.send_file(issue_file, name=f"{bookid} {issue_date}{splitext(issue_file)[1]}",
                                       email=email)
             logger.warning(f"No issue {issue_date} for magazine {bookid}")
-            raise cherrypy.HTTPRedirect("magazines")
-        if len(mag_data) == 0:
-            logger.warning(f"No issues found for magazine {bookid}")
-            raise cherrypy.HTTPRedirect("magazines")
-        # multiple issues, show a list
-        logger.debug(f"{bookid} has {len(mag_data)} {plural(len(mag_data), 'issue')}")
+        elif not mag_data:
+            logger.debug(f"No issues found for magazine {bookid}")
+        else:
+            logger.debug(f"{bookid} has {len(mag_data)} {plural(len(mag_data), 'issue')}")
+        # show the magazine's page, also with no issues (or the file of its one issue missing): a redirect to the
+        # magazines list would only reload the page the user clicked on
         raise cherrypy.HTTPRedirect(f"issue_page?title={quote(bookid)}")
 
     @cherrypy.expose
@@ -9151,7 +9151,7 @@ class WebInterface:
         if (not CONFIG.get_bool('HC_API') and not bool(CONFIG.get_str('GR_API'))
                 and not bool(CONFIG.get_str('GB_API')) and not CONFIG.get_bool('DNB_API')
                 and not CONFIG.get_bool('BN_API') and not CONFIG.get_bool('KB_API')
-                and not CONFIG.get_bool('BNE_API')
+                and not CONFIG.get_bool('BNE_API') and not CONFIG.get_bool('BNF_API')
                 and not CONFIG.get_bool('DBK_API') and not CONFIG.get_bool('RAN_API')):
             # ensure at least one option is available
             CONFIG.set_bool('OL_API', True)
@@ -9170,7 +9170,7 @@ class WebInterface:
         if (not CONFIG.get_bool('HC_API') and not bool(CONFIG.get_str('GR_API'))
                 and not bool(CONFIG.get_str('GB_API')) and not CONFIG.get_bool('DNB_API')
                 and not CONFIG.get_bool('BN_API') and not CONFIG.get_bool('KB_API')
-                and not CONFIG.get_bool('BNE_API')
+                and not CONFIG.get_bool('BNE_API') and not CONFIG.get_bool('BNF_API')
                 and not CONFIG.get_bool('DBK_API') and not CONFIG.get_bool('RAN_API')):
             # ensure at least one option is available
             CONFIG.set_bool('OL_API', True)
@@ -9189,7 +9189,7 @@ class WebInterface:
         if (not CONFIG.get_bool('HC_API') and not bool(CONFIG.get_str('GR_API'))
                 and not bool(CONFIG.get_str('GB_API')) and not CONFIG.get_bool('DNB_API')
                 and not CONFIG.get_bool('BN_API') and not CONFIG.get_bool('KB_API')
-                and not CONFIG.get_bool('BNE_API')
+                and not CONFIG.get_bool('BNE_API') and not CONFIG.get_bool('BNF_API')
                 and not CONFIG.get_bool('DBK_API') and not CONFIG.get_bool('RAN_API')):
             # ensure at least one option is available
             CONFIG.set_bool('OL_API', True)
@@ -9208,7 +9208,26 @@ class WebInterface:
         if (not CONFIG.get_bool('HC_API') and not bool(CONFIG.get_str('GR_API'))
                 and not bool(CONFIG.get_str('GB_API')) and not CONFIG.get_bool('DNB_API')
                 and not CONFIG.get_bool('BN_API') and not CONFIG.get_bool('KB_API')
-                and not CONFIG.get_bool('BNE_API')
+                and not CONFIG.get_bool('BNE_API') and not CONFIG.get_bool('BNF_API')
+                and not CONFIG.get_bool('DBK_API') and not CONFIG.get_bool('RAN_API')):
+            # ensure at least one option is available
+            CONFIG.set_bool('OL_API', True)
+            CONFIG.set_str('BOOK_API', 'OpenLibrary')
+        return kwargs['status']
+
+    @cherrypy.expose
+    @require_auth()
+    def bnf_api_changed(self, **kwargs):
+        # bnf_api is true/false, not an api key
+        if kwargs['status']:
+            CONFIG.set_bool('BNF_API', True)
+            CONFIG.set_str('BOOK_API', 'BNF')
+        else:
+            CONFIG.set_bool('BNF_API', False)
+        if (not CONFIG.get_bool('HC_API') and not bool(CONFIG.get_str('GR_API'))
+                and not bool(CONFIG.get_str('GB_API')) and not CONFIG.get_bool('DNB_API')
+                and not CONFIG.get_bool('BN_API') and not CONFIG.get_bool('KB_API')
+                and not CONFIG.get_bool('BNE_API') and not CONFIG.get_bool('BNF_API')
                 and not CONFIG.get_bool('DBK_API') and not CONFIG.get_bool('RAN_API')):
             # ensure at least one option is available
             CONFIG.set_bool('OL_API', True)
@@ -9227,7 +9246,7 @@ class WebInterface:
         if (not CONFIG.get_bool('HC_API') and not bool(CONFIG.get_str('GR_API'))
                 and not bool(CONFIG.get_str('GB_API')) and not CONFIG.get_bool('DNB_API')
                 and not CONFIG.get_bool('BN_API') and not CONFIG.get_bool('KB_API')
-                and not CONFIG.get_bool('BNE_API')
+                and not CONFIG.get_bool('BNE_API') and not CONFIG.get_bool('BNF_API')
                 and not CONFIG.get_bool('DBK_API') and not CONFIG.get_bool('RAN_API')):
             # ensure at least one option is available
             CONFIG.set_bool('OL_API', True)
@@ -9259,7 +9278,7 @@ class WebInterface:
         if (not CONFIG.get_bool('HC_API') and not bool(CONFIG.get_str('GR_API'))
                 and not bool(CONFIG.get_str('GB_API')) and not CONFIG.get_bool('DNB_API')
                 and not CONFIG.get_bool('BN_API') and not CONFIG.get_bool('KB_API')
-                and not CONFIG.get_bool('BNE_API')
+                and not CONFIG.get_bool('BNE_API') and not CONFIG.get_bool('BNF_API')
                 and not CONFIG.get_bool('DBK_API') and not CONFIG.get_bool('RAN_API')):
             # ensure at least one option is available
             CONFIG.set_bool('OL_API', True)
@@ -9278,7 +9297,7 @@ class WebInterface:
         if (not CONFIG.get_bool('HC_API') and not bool(CONFIG.get_str('GR_API'))
                 and not bool(CONFIG.get_str('GB_API')) and not CONFIG.get_bool('DNB_API')
                 and not CONFIG.get_bool('BN_API') and not CONFIG.get_bool('KB_API')
-                and not CONFIG.get_bool('BNE_API')
+                and not CONFIG.get_bool('BNE_API') and not CONFIG.get_bool('BNF_API')
                 and not CONFIG.get_bool('DBK_API') and not CONFIG.get_bool('RAN_API')):
             # ensure at least one option is available
             CONFIG.set_bool('OL_API', True)
@@ -9297,7 +9316,7 @@ class WebInterface:
         if (not CONFIG.get_bool('HC_API') and not bool(CONFIG.get_str('GR_API'))
                 and not bool(CONFIG.get_str('GB_API')) and not CONFIG.get_bool('DNB_API')
                 and not CONFIG.get_bool('BN_API') and not CONFIG.get_bool('KB_API')
-                and not CONFIG.get_bool('BNE_API')
+                and not CONFIG.get_bool('BNE_API') and not CONFIG.get_bool('BNF_API')
                 and not CONFIG.get_bool('DBK_API') and not CONFIG.get_bool('RAN_API')):
             # ensure at least one option is available
             CONFIG.set_bool('OL_API', True)
@@ -9314,7 +9333,7 @@ class WebInterface:
         if (not CONFIG.get_bool('HC_API') and not bool(CONFIG.get_str('GR_API'))
                 and not bool(CONFIG.get_str('GB_API')) and not CONFIG.get_bool('DNB_API')
                 and not CONFIG.get_bool('BN_API') and not CONFIG.get_bool('KB_API')
-                and not CONFIG.get_bool('BNE_API')
+                and not CONFIG.get_bool('BNE_API') and not CONFIG.get_bool('BNF_API')
                 and not CONFIG.get_bool('DBK_API') and not CONFIG.get_bool('RAN_API')):
             # ensure at least one option is available
             CONFIG.set_bool('OL_API', True)
@@ -9331,7 +9350,7 @@ class WebInterface:
         if (not CONFIG.get_bool('HC_API') and not bool(CONFIG.get_str('GR_API'))
                 and not bool(CONFIG.get_str('GB_API')) and not CONFIG.get_bool('DNB_API')
                 and not CONFIG.get_bool('BN_API') and not CONFIG.get_bool('KB_API')
-                and not CONFIG.get_bool('BNE_API')
+                and not CONFIG.get_bool('BNE_API') and not CONFIG.get_bool('BNF_API')
                 and not CONFIG.get_bool('DBK_API') and not CONFIG.get_bool('RAN_API')):
             # ensure at least one option is available
             CONFIG.set_bool('OL_API', True)

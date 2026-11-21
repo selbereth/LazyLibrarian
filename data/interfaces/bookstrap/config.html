@@ -719,6 +719,7 @@
                     bn_selected = ''
                     kb_selected = ''
                     bne_selected = ''
+                    bnf_selected = ''
                     dbk_selected = ''
                     ran_selected = ''
                     if CONFIG['BOOK_API'] == "GoodReads":
@@ -737,6 +738,8 @@
                         kb_selected = 'selected="selected"'
                     if CONFIG['BOOK_API'] == "BNE":
                         bne_selected = 'selected="selected"'
+                    if CONFIG['BOOK_API'] == "BNF":
+                        bnf_selected = 'selected="selected"'
                     if CONFIG['BOOK_API'] == "DBK":
                         dbk_selected = 'selected="selected"'
                     if CONFIG['BOOK_API'] == "RanobeDB":
@@ -764,6 +767,9 @@
                       %endif
                       %if CONFIG['BNE_API']:
                         <option value = "BNE" ${bne_selected}>Biblioteca Nacional de España</option>
+                      %endif
+                      %if CONFIG['BNF_API']:
+                        <option value = "BNF" ${bnf_selected}>Bibliothèque nationale de France</option>
                       %endif
                       %if CONFIG['DBK_API']:
                         <option value = "DBK" ${dbk_selected}>Databáze knih</option>
@@ -856,6 +862,16 @@
                     <label for="bne_api">
                       <input type="checkbox" id="bne_api" name="bne_api" value="1" ${checked} />
                       ${_('Enable Biblioteca Nacional de España (National Library of Spain) api for book information')}
+                    </label>
+                  </div>
+                  </fieldset>
+                  <fieldset id="bnf_options">
+                  <label class="control-label">${_('Bibliothèque nationale de France API:')}</label>
+                  <div class="checkbox">
+                    <% checked = 'checked="checked"' if CONFIG['BNF_API'] else '' %>
+                    <label for="bnf_api">
+                      <input type="checkbox" id="bnf_api" name="bnf_api" value="1" ${checked} />
+                      ${_('Enable Bibliothèque nationale de France (National Library of France) api for book information')}
                     </label>
                   </div>
                   </fieldset>

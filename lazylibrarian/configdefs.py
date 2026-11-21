@@ -538,6 +538,7 @@ BASE_DEFAULTS: list[ConfigItem] = [
     ConfigBool('API', 'BN_API', 0),
     ConfigBool('API', 'KB_API', 0),
     ConfigBool('API', 'BNE_API', 0),
+    ConfigBool('API', 'BNF_API', 0),
     ConfigBool('API', 'DBK_API', 0),
     ConfigBool('API', 'RAN_API', 0),
     ConfigBool('API', 'HC_API', 0),
