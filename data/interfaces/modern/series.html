@@ -102,6 +102,26 @@
       <span class="input-group-text rounded-start-pill bg-transparent"><i class="fa fa-filter" aria-hidden="true"></i></span>
       <input type="search" id="lls-q" class="form-control " x-model.debounce.300ms="q"
              placeholder="${_('Filter series') | h}" autocomplete="off" aria-label="${_('Filter series') | h}">
+      %if len(languages) > 1:
+      <div class="dropdown llb-lang">
+        <button type="button" id="lls-lang" class="btn btn-sm btn-outline-secondary border-start-0 dropdown-toggle" data-bs-toggle="dropdown"
+                data-bs-auto-close="outside" aria-expanded="false" title="${_('Language') | h}" aria-label="${_('Language') | h}">
+          <i class="fa fa-language" aria-hidden="true"></i> <span x-text="langText"></span></button>
+        <ul class="dropdown-menu dropdown-menu-end">
+          <li><label class="dropdown-item d-flex align-items-center gap-2">
+            <input type="checkbox" class="form-check-input mt-0" :checked="langs.length === 0" @change="langs = []">
+            <span>${_('All')}</span>
+          </label></li>
+          <li><hr class="dropdown-divider"></li>
+          <template x-for="l in langOpts" :key="l.value">
+            <li><label class="dropdown-item d-flex align-items-center gap-2">
+              <input type="checkbox" class="form-check-input mt-0" :checked="langs.indexOf(l.value) >= 0" @change="toggleLang(l.value)">
+              <span x-text="l.label"></span>
+            </label></li>
+          </template>
+        </ul>
+      </div>
+      %endif
       <div class="dropdown llb-status">
         <button type="button" class="btn btn-sm btn-outline-secondary rounded-end-pill border-start-0" data-bs-toggle="dropdown" aria-expanded="false"
                 title="${_('Status') | h}" aria-label="${_('Status') | h}">
@@ -109,7 +129,7 @@
         </button>
         <ul class="dropdown-menu dropdown-menu-end">
           %for st, label in chips:
-          <li><a class="dropdown-item ${'active' if st == status_now else ''}" href="${chip_url(st) | h}">${label}</a></li>
+          <li><a class="dropdown-item ${'active' if st == status_now else ''}" href="${chip_url(st) | h}" :href="withLang(${js(chip_url(st)) | h})">${label}</a></li>
           %endfor
         </ul>
       </div>
@@ -241,12 +261,15 @@ document.addEventListener('alpine:init', function () {
   var QUERY = 'whichStatus=' + encodeURIComponent(${js(status_now)}) + '&AuthorID=' + encodeURIComponent(${js(str(authorid or ''))}) +
               '&active=' + encodeURIComponent(${js(str(active))}) + '&covers=1';
   var REDIRECT = ${js(str(authorid or ''))};
+  var booklang = ${js(booklang or '')};
+  var LANGS = ${js([{'value': lg['BookLang'], 'label': lg['label']} for lg in languages])};
   var SOURCES = {HC: 'HardCover', OL: 'OpenLibrary', GB: 'GoogleBooks', GR: 'GoodReads', LT: 'LibraryThing', DB: 'Databáze knih'};
   var T = {
     select: ${_js('Select')}, done: ${_js('Done')}, allShown: ${_js('That is all')},
     pickFirst: ${_js('Select at least one series first')}, failed: ${_js('Something went wrong, try again')},
     selected: ${_jsn('%(count)s selected', '%(count)s selected')},
-    series: ${_jsn('%(count)s series', '%(count)s series')},
+    series: ${_jsn('%(count)s series', '%(count)s series')}, all: ${_js('All')},
+    languages: ${_jsn('%(count)s language', '%(count)s languages')},
     booksOf: ${_jsn('%(have)s of %(count)s book', '%(have)s of %(count)s books')}
   };
   function hue(s) { var h = 0; for (var i = 0; i < s.length; i++) { h = (h * 31 + s.charCodeAt(i)) % 360; } return h; }
@@ -267,6 +290,24 @@ document.addEventListener('alpine:init', function () {
     return {
       T: T, series: [], total: 0, start_: 0, loading: false, done: false, gen: 0,
       q: '', sort: '2:asc', view: 'grid', selecting: false, sel: {}, toastText: '',
+      langs: booklang ? booklang.split(',').filter(Boolean) : [], langOpts: LANGS,
+      get langText() {
+        var l = this.langs;
+        if (!l.length) { return T.all; }
+        if (l.length === 1) {
+          var o = LANGS.filter(function (x) { return x.value === l[0]; })[0];
+          return o ? o.label : l[0];
+        }
+        return llNgettext(T.languages, l.length);
+      },
+      toggleLang: function (v) {
+        var i = this.langs.indexOf(v);
+        this.langs = i >= 0 ? this.langs.filter(function (x) { return x !== v; }) : this.langs.concat([v]);
+      },
+      // keep the language filter on links that reload the page
+      withLang: function (url) {
+        return this.langs.length ? url + '&booklang=' + encodeURIComponent(this.langs.join(',')) : url;
+      },
       get countText() { return this.total || this.done ? llNgettext(T.series, this.total) : ''; },
       get selCount() { return Object.keys(this.sel).length; },
       start: function () {
@@ -277,13 +318,22 @@ document.addEventListener('alpine:init', function () {
           if (saved) { this.q = saved.q || ''; this.sort = saved.sort || this.sort; }
         } catch (e) {}
         ['q', 'sort'].forEach(function (k) { self.$watch(k, function () { self.reset(); }); });
+        this.$watch('langs', function () {
+          try {
+            var u = new URL(window.location.href);
+            if (self.langs.length) { u.searchParams.set('booklang', self.langs.join(',')); } else { u.searchParams.delete('booklang'); }
+            history.replaceState(null, '', u);
+          } catch (e) {}
+          self.reset();
+        });
         new IntersectionObserver(function (e) { if (e[0].isIntersecting) { self.load(); } }, {rootMargin: '400px'}).observe(this.$refs.sentinel);
         this.load();
       },
       url: function () {
         var p = this.sort.split(':');
         return 'get_series?' + QUERY + '&iDisplayStart=' + this.start_ + '&iDisplayLength=' + PAGE + '&iSortCol_0=' + p[0] +
-          '&sSortDir_0=' + p[1] + '&sSearch=' + encodeURIComponent(this.q) + '&_=' + Date.now();
+          '&sSortDir_0=' + p[1] + '&sSearch=' + encodeURIComponent(this.q) +
+          '&booklang=' + encodeURIComponent(this.langs.join(',')) + '&_=' + Date.now();
       },
       load: function () {
         if (this.loading || this.done) { return; }
