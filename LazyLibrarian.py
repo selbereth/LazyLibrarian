@@ -21,16 +21,18 @@ import signal
 import sys
 import time
 
-import lazylibrarian
-from lazylibrarian import startup, webServe, webStart
-from lazylibrarian.formatter import thread_name
-from lazylibrarian.cleanup import UNBUNDLER
-
-MIN_PYTHON_VERSION = (3, 8)
+# Keep in step with requires-python in pyproject.toml. Checked before importing the rest of lazylibrarian,
+# which uses newer syntax and would otherwise fail with a TypeError instead of this message
+MIN_PYTHON_VERSION = (3, 10)
 
 if sys.version_info < MIN_PYTHON_VERSION:
     sys.stderr.write("This version of Lazylibrarian requires Python %d.%d or later.\n" % MIN_PYTHON_VERSION)
     exit(0)
+
+import lazylibrarian  # noqa: E402
+from lazylibrarian import startup, webServe, webStart  # noqa: E402
+from lazylibrarian.formatter import thread_name  # noqa: E402
+from lazylibrarian.cleanup import UNBUNDLER  # noqa: E402
 
 
 # args required for issue #2547, we get passed (signum, stack) but don't use them
