@@ -1679,46 +1679,65 @@ def isbn_from_words(words):
             db.close()
             return res['ISBN']
 
-        if BLOCKHANDLER.is_blocked('googleapis') or BLOCKHANDLER.is_blocked('ISBN'):
-            logger.debug(f"Skipping Google search ISBN lookup for '{words}': Google is blocked")
-            db.close()
-            return None
-
-        baseurl = "http://www.google.com/search?q=ISBN+"
-        search_url = baseurl + quote(words.replace(' ', '+'))
-
-        headers = {'User-Agent': 'w3m/0.5.3',
-                   'Content-Type': 'text/plain; charset="UTF-8"',
-                   'Content-Transfer-Encoding': 'Quoted-Printable',
-                   }
-        content, _ = fetch_url(search_url, headers=headers)
         # noinspection Annotator
         re_isbn13 = re.compile(r'97[89](?:-?\d){10,16}|97[89][- 0-9]{10,16}')
         re_isbn10 = re.compile(r'ISBN\x20(?=.{13}$)\d{1,5}([- ])\d{1,7}\1\d{1,6}\1(\d|X)$|[- 0-9X]{10,16}')
 
-        # take the first valid looking answer
-        res = re_isbn13.findall(content)
-        logger.debug(f'Found {len(res)} ISBN13 for {words}')
-        for item in res:
-            if len(item) > 13:
-                item = item.replace('-', '').replace(' ', '')
-            if len(item) == 13:
-                db.action("INSERT into isbn (Words, ISBN) VALUES (?, ?)", (words, item))
-                db.close()
-                return item
+        if BLOCKHANDLER.is_blocked('googleapis') or BLOCKHANDLER.is_blocked('ISBN'):
+            logger.debug(f"Skipping Google search ISBN lookup for '{words}': Google is blocked")
+        else:
+            baseurl = "http://www.google.com/search?q=ISBN+"
+            search_url = baseurl + quote(words.replace(' ', '+'))
 
-        res = re_isbn10.findall(content)
-        logger.debug(f'Found {len(res)} ISBN10 for {words}')
-        for item in res:
-            if len(item) > 10:
-                item = item.replace('-', '').replace(' ', '')
-            if len(item) == 10:
-                db.action("INSERT into isbn (Words, ISBN) VALUES (?, ?)", (words, item))
-                db.close()
-                return item
+            headers = {'User-Agent': 'w3m/0.5.3',
+                       'Content-Type': 'text/plain; charset="UTF-8"',
+                       'Content-Transfer-Encoding': 'Quoted-Printable',
+                       }
+            content, _ = fetch_url(search_url, headers=headers)
+
+            # take the first valid looking answer
+            res = re_isbn13.findall(content)
+            if res:
+                logger.debug(f'GoogleISBN {len(res)} ISBN13 for {words}')
+            for item in res:
+                if len(item) > 13:
+                    item = item.replace('-', '').replace(' ', '')
+                if len(item) == 13:
+                    db.action("INSERT into isbn (Words, ISBN) VALUES (?, ?)", (words, item))
+                    db.close()
+                    return item
+
+            res = re_isbn10.findall(content)
+            if res:
+                logger.debug(f'GoogleISBN {len(res)} ISBN10 for {words}')
+            for item in res:
+                if len(item) > 10:
+                    item = item.replace('-', '').replace(' ', '')
+                if len(item) == 10:
+                    db.action("INSERT into isbn (Words, ISBN) VALUES (?, ?)", (words, item))
+                    db.close()
+                    return item
+
+        # nothing from google, or google blocked, try thingTITLE
+        if not BLOCKHANDLER.is_blocked('LibraryThing') and CONFIG['LT_DEVKEY']:
+            search_url = f"{CONFIG['LT_URL']}/api/{CONFIG['LT_DEVKEY']}/thingTitle/{words}"
+            content, _ = fetch_url(search_url, impersonate='chrome')
+            # thingISBN only returns isbn10
+            res = re_isbn10.findall(content)
+            if res:
+                logger.debug(f'thingTitle {len(res)} ISBN10 for {words}')
+            for item in res:
+                if len(item) > 10:
+                    item = item.replace('-', '').replace(' ', '')
+                if len(item) == 10:
+                    db.action("INSERT into isbn (Words, ISBN) VALUES (?, ?)", (words, item))
+                    db.close()
+                    return item
+
     except Exception as e:
         logger.error(str(e))
     db.close()
+    return None
 
     logger.debug(f'No valid ISBN found for {words}')
     return None

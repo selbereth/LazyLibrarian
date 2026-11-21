@@ -430,7 +430,7 @@ def get_book_cover(bookid=None, src=None, ignore=''):
         ignore += ', '
     ignore += force_ignore
 
-    logger.debug(f"Getting cover for {bookid}, ignore [{ignore}], src {src}")
+    logger.debug(f"Getting cover for {bookid}, ignore=[{ignore}], src={src}")
     db = database.DBConnection()
     # noinspection PyBroadException
     try:
@@ -537,7 +537,7 @@ def get_book_cover(bookid=None, src=None, ignore=''):
                     coverlink = cache_bookimg(img, bookid, src, suffix='_hc', imgid=imgid)
                     if coverlink:
                         return coverlink, 'hardcover'
-                logger.debug(f"No img in hardcover bookdict {bookdict}")
+                logger.debug(f"No img in hardcover bookdict for {item['hc_id']}")
             if src:
                 return None, src
 
@@ -564,7 +564,7 @@ def get_book_cover(bookid=None, src=None, ignore=''):
                 # 1388267702i/16304._UY475_SS475_.jpg"/>
                 # to get the cover
                 booklink = '/'.join([CONFIG['GR_URL'], 'book', 'show', item['gr_id']])
-                result, success = fetch_url(booklink)
+                result, success = fetch_url(booklink, impersonate='chrome')
                 if success:
                     try:
                         img = result.split('id="coverImage"')[1].split('src="')[1].split('"')[0]

@@ -128,13 +128,10 @@ def fetch_url(url: str, headers: dict | None = None, retry=True, timeout=True,
     logger = logging.getLogger(__name__)
     cachelogger = logging.getLogger('special.cache')
     http.client.HTTPConnection.debuglevel = 1 if lazylibrarian.REQUESTSLOG else 0
-    # for key in logging.Logger.manager.loggerDict:
-    #     print(key)
     logging.getLogger('chardet').setLevel(logging.CRITICAL)
     logging.getLogger('urllib3.connectionpool').setLevel(logging.CRITICAL)
 
     url = make_unicode(url)
-
     url_lower = url.lower()
     if ('googleapis' in url_lower or 'books.google.' in url_lower or 'google.com/search' in url_lower) and \
             (BLOCKHANDLER.is_blocked('googleapis') or BLOCKHANDLER.is_blocked('ISBN')):
@@ -143,7 +140,7 @@ def fetch_url(url: str, headers: dict | None = None, retry=True, timeout=True,
 
     blk = service_for_url(url)
     if blk and BLOCKHANDLER.is_blocked(blk):
-        return 'Blocked', False
+        return 'Blocked by earlier request', False
 
     if not headers:
         headers = {}
@@ -238,16 +235,7 @@ def fetch_url(url: str, headers: dict | None = None, retry=True, timeout=True,
     except Exception:
         msg = f"Error {r.status_code}"
 
-    if '503' in msg:
-        to_block = service_for_url(url)
-        if to_block:
-            delay = 10
-            logger.debug(f'Request denied, {r.status_code}, blocking {to_block} for {delay} seconds')
-            BLOCKHANDLER.replace_provider_entry(to_block, delay, msg)
-        else:
-            logger.debug(f"Error {r.status_code} url={url}")
-
-    elif 'googleapis' in url or 'google.com/search?q=isbn' in url.lower():
+    if 'googleapis' in url or 'google.com/search?q=isbn' in url.lower():
         # could be search?q=isbn or googleapis?q=isbn
         prov = 'ISBN' if 'q=isbn' in url else 'googleapis'
         # Google's actual wording for a daily-quota block is "Quota exceeded for quota metric
@@ -274,6 +262,16 @@ def fetch_url(url: str, headers: dict | None = None, retry=True, timeout=True,
         logmethod = logger.warning if delay > 300 else logger.debug
         logmethod(f'Request denied, {r.status_code}, blocking {prov} for {delay} seconds: {msg}')
         BLOCKHANDLER.replace_provider_entry(prov, delay, msg)
+
+    elif '503' in msg or '403' in msg:
+        to_block = service_for_url(url)
+        if to_block:
+            delay = 10 if '503' in msg else 120
+            logger.warning(f'Request denied, {r.status_code}. Blocking {to_block} for {delay} seconds')
+            logger.debug(f'Blocked by {url}, impersonate={impersonate}')
+            BLOCKHANDLER.replace_provider_entry(to_block, delay, msg)
+        else:
+            logger.debug(f"Error {r.status_code} url={url}")
     else:
         logger.debug(f"Error {r.status_code} url={url}")
 
