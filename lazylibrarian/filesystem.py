@@ -10,6 +10,7 @@ import logging
 import ntpath
 import os
 import shutil
+import stat
 import sys
 import traceback
 from datetime import datetime
@@ -356,6 +357,17 @@ def make_dirs(dest_path, new=False) -> bool:
     return True
 
 
+def unshare(path: str):
+    """ Remove path if it is a hard linked file, so that writing to that name
+        can't change the other names, eg a download we are still seeding """
+    try:
+        st = os.lstat(syspath(path))
+        if stat.S_ISREG(st.st_mode) and st.st_nlink > 1:
+            os.remove(syspath(path))
+    except FileNotFoundError:
+        pass
+
+
 def _hardlink(src: str, dst: str) -> bool:
     """ Try to hard link src to dst instead of copying. Return True on success.
         Return False (caller falls back to a normal copy) if src and dst are on
@@ -387,9 +399,13 @@ def safe_move(src, dst, action='move'):
     logger.debug(f"{action}:[{src}]:[{dst}]")
     while action:  # might have more than one problem...
         try:
-            if action == 'copy':
-                if not (DIRS.config['DESTINATION_HARDLINK'] and _hardlink(src, dst)):
-                    shutil.copyfile(syspath(src), syspath(dst))
+            if action == 'hardlink' and _hardlink(src, dst):
+                return dst
+            # never overwrite a hard linked file in place
+            if path_exists(src) and not (path_exists(dst) and os.path.samefile(syspath(src), syspath(dst))):
+                unshare(dst)
+            if action in ['copy', 'hardlink']:
+                shutil.copyfile(syspath(src), syspath(dst))
             elif action == 'symlink':
                 os.symlink(syspath(src), syspath(dst))
             elif path_isdir(src) and dst.startswith(src):
@@ -429,6 +445,19 @@ def safe_move(src, dst, action='move'):
 
 def safe_copy(src, dst):
     return safe_move(src, dst, action='copy')
+
+
+def _use_hardlink(filename: str) -> bool:
+    """ Only book files are linked. Metadata and images get rewritten, so are always copied """
+    if not DIRS.config['DESTINATION_HARDLINK']:
+        return False
+    extn = os.path.splitext(filename)[1].lstrip('.').lower()
+    return extn in DIRS.config.get_all_types_list()
+
+
+def link_or_copy(src, dst):
+    """ safe_copy for book files from a download: hard link if configured and possible """
+    return safe_move(src, dst, action='hardlink' if _use_hardlink(src) else 'copy')
 
 
 def any_file(search_dir: str, extn: str) -> str:
@@ -617,7 +646,7 @@ def get_directory(dirname):
     return make_unicode(usedir)
 
 
-def copy_tree(src_dir, dest_dir):
+def copy_tree(src_dir, dest_dir, link=False):
     # rolled our own copytree using walk and copyfile as odd permission errors from the library version
     # This should hopefully just work, or if not at least it will show what's going on
     failed = 0
@@ -633,8 +662,12 @@ def copy_tree(src_dir, dest_dir):
                 err.append([src, dst, "Failed to create destination folder"])
                 continue  # try next file
             try:
-                shutil.copyfile(src, dst)
-                logger.debug(f"Copied {f}")
+                if link and _use_hardlink(src) and _hardlink(src, dst):
+                    logger.debug(f"Linked {f}")
+                else:
+                    unshare(dst)
+                    shutil.copyfile(src, dst)
+                    logger.debug(f"Copied {f}")
             except Exception as e:
                 msg = f"Failed to copy {src} to {dst}: {e}"
                 err.append([src, dst, f"Copy failed: {e}"])

@@ -29,6 +29,7 @@ from lazylibrarian.filesystem import (
     safe_move,
     setperm,
     splitext,
+    unshare,
 )
 from lazylibrarian.formatter import (
     check_float,
@@ -486,6 +487,7 @@ def preprocess_audio(bookfolder, bookid='', authorname='', bookname='', merge=No
                 logger.debug(f"Dropping output bitrate to {highest_bitrate}k")
         params.extend(options)
         params.append('-y')
+        unshare(os.path.join(bookfolder, outfile))
         params.append(os.path.join(bookfolder, outfile))
         if postprocesslogger.isEnabledFor(logging.DEBUG):
             params.append('-report')

@@ -56,6 +56,7 @@ from lazylibrarian.filesystem import (
     copy_tree,
     get_directory,
     jpg_file,
+    link_or_copy,
     listdir,
     make_dirs,
     path_exists,
@@ -645,7 +646,7 @@ def _transfer_matching_files(
                 logger.debug(f"Trying to {'copy' if copy else 'move'} {srcfile} to {dstfile}")
 
                 if copy:
-                    dstfile = safe_copy(srcfile, dstfile)
+                    dstfile = link_or_copy(srcfile, dstfile)
                     setperm(dstfile)
                     logger.debug(f"Copied {ourfile} to subdirectory")
                 else:
@@ -1055,7 +1056,7 @@ def _extract_best_match_from_collection(
                 shutil.copytree(source, target_dir, dirs_exist_ok=True)
             else:
                 dest = os.path.join(target_dir, f)
-                shutil.copyfile(source, dest)
+                link_or_copy(source, dest)
 
     return target_dir, False, ""
 
@@ -4197,7 +4198,7 @@ def _process_destination(
     ):
         dest_dir = f"{book_path}.unpack"
         logger.debug(f"Copying to target {dest_dir}")
-        failed, err = copy_tree(book_path, dest_dir)
+        failed, err = copy_tree(book_path, dest_dir, link=True)
         if not failed:
             book_path = dest_dir
         else:
@@ -4295,7 +4296,7 @@ def _process_destination(
         copied_to[destfile] = fname
 
         try:
-            destfile = safe_copy(srcfile, destfile)
+            destfile = link_or_copy(srcfile, destfile)
             setperm(destfile)
             copied_count += 1
             logger.info(f"File copied to {destfile}")

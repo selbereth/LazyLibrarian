@@ -862,6 +862,41 @@ class PostprocessFileOperationsTest(LLTestCaseWithStartup):
             self.assertTrue(any("would overwrite" in m for m in logs.output))
 
 
+    def test_seeding_import_links_library_file_to_download(self):
+        """A whole import: library book file is the seeded file, sidecars are copies."""
+        for keep, mode in ((True, ""), (False, "torrent")):
+            for key, value in (("DESTINATION_HARDLINK", True), ("DESTINATION_COPY", keep),
+                               ("KEEP_SEEDING", True)):
+                self.addCleanup(CONFIG.set_bool, key, CONFIG.get_bool(key))
+                CONFIG.set_bool(key, value)
+            with tempfile.TemporaryDirectory() as root:
+                src = os.path.join(root, "download")
+                dest = os.path.join(root, "library")
+                os.makedirs(src)
+                for name in ("issue.pdf", "issue.opf"):
+                    with open(os.path.join(src, name), "w") as f:
+                        f.write(name)
+                metadata = mock.Mock(book_type="magazine", book_id="Raspberry Pi", dest_path=dest,
+                                     global_name="Raspberry Pi 163")
+                metadata.get_processing_fields.return_value = dict.fromkeys(
+                    ("authorname", "bookname", "issueid", "title", "issuedate", "mag_genres", "cover"), "")
+                with mock.patch("lazylibrarian.postprocess._handle_magazine_comic_metadata"), \
+                        mock.patch("lazylibrarian.postprocess._should_use_calibre", return_value=False):
+                    success, _, _ = _process_destination(metadata, src, logging.getLogger("test"),
+                                                         mode=mode, preprocess=False)
+                self.assertTrue(success)
+                self.assertTrue(os.path.isdir(f"{src}.unpack"), "expected the staging copy step")
+                book = os.path.join(src, "issue.pdf")
+                self.assertTrue(os.path.samefile(book, os.path.join(dest, "Raspberry Pi 163.pdf")))
+                for name in os.listdir(dest):
+                    if not name.endswith(".pdf"):
+                        self.assertEqual(os.stat(os.path.join(dest, name)).st_nlink, 1, name)
+                self.assertEqual(os.stat(os.path.join(src, "issue.opf")).st_nlink, 1)
+                # removing the staging folder leaves the two names of the one file
+                shutil.rmtree(f"{src}.unpack")
+                self.assertEqual(os.stat(book).st_nlink, 2)
+
+
 class PostprocessIntegrationTest(LLTestCaseWithStartup):
     """Integration tests for postprocess workflows"""
 
